@@ -4,8 +4,8 @@
   "country": "BR",
   "year": 2017,
   "length": 4220,
-  "pitentry": 0.95,
-  "pitexit": 0.195,
+  "pitentry": 0,
+  "pitexit": 0.069,
   "turn": [
     {
       "start": 0.045,
@@ -101,6 +101,20 @@
     {
       "marker": 1.0,
       "name": "5"
+    }
+  ],
+  "time": [
+    {
+      "lmp3": [
+        {
+          "name": "pit",
+          "time": 49
+        },
+        {
+          "name": "dt",
+          "time": 8
+        }
+      ]
     }
   ]
 }

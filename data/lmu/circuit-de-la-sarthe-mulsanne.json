@@ -3,8 +3,8 @@
   "trackId": "circuit de la sarthe mulsanne",
   "country": "FR",
   "length": 1360,
-  "pitentry": 0.99,
-  "pitexit": 0.03,
+  "pitentry": 0.989,
+  "pitexit": 0.029,
   "turn": [
     {
       "number": 1,
@@ -233,11 +233,11 @@
       "hyp": [
         {
           "name": "dt",
-          "time": 32
+          "time": 23
         },
         {
           "name": "pit",
-          "time": 87
+          "time": 65
         }
       ]
     }

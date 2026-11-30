@@ -3,8 +3,8 @@
   "trackId": "limerock 2019 gp",
   "country": "US",
   "length": 2340,
-  "pitentry": 0.9,
-  "pitexit": 0.046,
+  "pitentry": 0.925,
+  "pitexit": 0.038,
   "turn": [
     {
       "start": 0.077,
@@ -80,6 +80,20 @@
     {
       "marker": 1.0,
       "name": "4"
+    }
+  ],
+  "time": [
+    {
+      "gr86": [
+        {
+          "name": "pit",
+          "time": 57
+        },
+        {
+          "name": "dt",
+          "time": 17
+        }
+      ]
     }
   ]
 }

@@ -24,5 +24,21 @@
       "marker": 1,
       "name": "5"
     }
-  ]
+  ],
+  "time": [
+    {
+      "gr86": [
+        {
+          "name": "pit",
+          "time": 27
+        },
+        {
+          "name": "dt",
+          "time": 23
+        }
+      ]
+    }
+  ],
+  "pitentry": 0.953,
+  "pitexit": 0.041
 }

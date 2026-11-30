@@ -3,8 +3,8 @@
   "trackId": "sebring international",
   "country": "US",
   "length": 5954,
-  "pitentry": 0.962,
-  "pitexit": 0.08,
+  "pitentry": 0.973,
+  "pitexit": 0.048,
   "turn": [
     {
       "name": "Turn One",
@@ -158,7 +158,31 @@
       "gt3": [
         {
           "name": "dt",
-          "time": 25
+          "time": 14
+        },
+        {
+          "name": "pit",
+          "time": 30
+        }
+      ],
+      "gtp": [
+        {
+          "name": "pit",
+          "time": 33
+        },
+        {
+          "name": "dt",
+          "time": 16
+        }
+      ],
+      "lmp2": [
+        {
+          "name": "pit",
+          "time": 32
+        },
+        {
+          "name": "dt",
+          "time": 15
         }
       ]
     }
