@@ -3,8 +3,8 @@
   "trackId": "circuit de spa-francorchamps endurance",
   "country": "BE",
   "length": 6981,
-  "pitentry": 0.97,
-  "pitexit": 0.11,
+  "pitentry": 0.973,
+  "pitexit": 0.119,
   "turn": [
     {
       "number": 1,
@@ -208,11 +208,11 @@
       "gt3": [
         {
           "name": "dt",
-          "time": 60
+          "time": 38
         },
         {
           "name": "pit",
-          "time": 114
+          "time": 86
         }
       ],
       "gte": [
@@ -238,11 +238,11 @@
       "hyp": [
         {
           "name": "dt",
-          "time": 60
+          "time": 40
         },
         {
           "name": "pit",
-          "time": 115
+          "time": 90
         }
       ]
     }

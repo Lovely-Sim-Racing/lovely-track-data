@@ -244,6 +244,16 @@
           "name": "pit",
           "time": 78
         }
+      ],
+      "lmp3": [
+        {
+          "name": "pit",
+          "time": 72
+        },
+        {
+          "name": "dt",
+          "time": 15
+        }
       ]
     }
   ]

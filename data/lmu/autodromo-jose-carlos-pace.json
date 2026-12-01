@@ -3,7 +3,7 @@
   "trackId": "autódromo josé carlos pace",
   "country": "BR",
   "length": 4273,
-  "pitentry": 0.984,
+  "pitentry": 0.985,
   "pitexit": 0.078,
   "turn": [
     {
@@ -188,7 +188,7 @@
         },
         {
           "name": "pit",
-          "time": 65
+          "time": 66
         }
       ],
       "hyp": [
