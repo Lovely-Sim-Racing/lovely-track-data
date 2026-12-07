@@ -3,8 +3,8 @@
   "trackId": "bathurst",
   "country": "AU",
   "length": 6140,
-  "pitentry": 0.95,
-  "pitexit": 0.072,
+  "pitentry": 0.001,
+  "pitexit": 0.05,
   "turn": [
     {
       "start": 0.046,
@@ -116,6 +116,20 @@
     {
       "marker": 1.0,
       "name": "6"
+    }
+  ],
+  "time": [
+    {
+      "gt3": [
+        {
+          "name": "pit",
+          "time": 38
+        },
+        {
+          "name": "dt",
+          "time": 14
+        }
+      ]
     }
   ]
 }

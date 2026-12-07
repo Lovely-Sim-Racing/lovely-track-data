@@ -85,6 +85,16 @@
           "name": "dt",
           "time": 40
         }
+      ],
+      "gtp": [
+        {
+          "name": "pit",
+          "time": 62
+        },
+        {
+          "name": "dt",
+          "time": 18
+        }
       ]
     }
   ],
@@ -95,5 +105,7 @@
       "rotation": 52,
       "scale": 1.5
     }
-  ]
+  ],
+  "pitentry": 0.959,
+  "pitexit": 0.099
 }

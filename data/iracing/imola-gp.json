@@ -2,8 +2,8 @@
   "name": "Imola",
   "trackId": "imola gp",
   "country": "IT",
-  "pitentry": 0.908,
-  "pitexit": 0.068,
+  "pitentry": 0.933,
+  "pitexit": 0.046,
   "length": 4909,
   "year": 2021,
   "turn": [
@@ -134,6 +134,26 @@
         {
           "name": "dt",
           "time": 43
+        }
+      ],
+      "f296": [
+        {
+          "name": "pit",
+          "time": 67
+        },
+        {
+          "name": "dt",
+          "time": 18
+        }
+      ],
+      "f4": [
+        {
+          "name": "pit",
+          "time": 25
+        },
+        {
+          "name": "dt",
+          "time": 18
         }
       ]
     }

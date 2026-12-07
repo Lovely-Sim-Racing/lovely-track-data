@@ -70,17 +70,27 @@
       "gt3": [
         {
           "name": "pit",
-          "time": 48
+          "time": 33
         },
         {
           "name": "dt",
-          "time": 43
+          "time": 13
         }
       ],
       "lmp3": [
         {
           "name": "pit",
           "time": 44
+        },
+        {
+          "name": "dt",
+          "time": 13
+        }
+      ],
+      "lmp2": [
+        {
+          "name": "pit",
+          "time": 32
         },
         {
           "name": "dt",

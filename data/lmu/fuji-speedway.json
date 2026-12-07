@@ -174,7 +174,7 @@
         },
         {
           "name": "pit",
-          "time": 64
+          "time": 77
         }
       ],
       "gte": [
@@ -190,11 +190,11 @@
       "lmp2": [
         {
           "name": "dt",
-          "time": 29
+          "time": 23
         },
         {
           "name": "pit",
-          "time": 87
+          "time": 42
         }
       ],
       "hyp": [

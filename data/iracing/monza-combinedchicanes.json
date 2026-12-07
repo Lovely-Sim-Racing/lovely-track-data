@@ -32,5 +32,21 @@
       "marker": 1,
       "name": "7"
     }
-  ]
+  ],
+  "time": [
+    {
+      "gt3": [
+        {
+          "name": "pit",
+          "time": 37
+        },
+        {
+          "name": "dt",
+          "time": 13
+        }
+      ]
+    }
+  ],
+  "pitentry": 0.99,
+  "pitexit": 0.033
 }

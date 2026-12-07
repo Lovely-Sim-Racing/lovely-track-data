@@ -3,8 +3,8 @@
   "trackId": "oschersleben gp",
   "country": "DE",
   "length": 3610,
-  "pitentry": 0.89,
-  "pitexit": 0.144,
+  "pitentry": 0.983,
+  "pitexit": 0.074,
   "turn": [
     {
       "start": 0.1,
@@ -77,6 +77,20 @@
     {
       "marker": 1.0,
       "name": "3"
+    }
+  ],
+  "time": [
+    {
+      "cup": [
+        {
+          "name": "pit",
+          "time": 46
+        },
+        {
+          "name": "dt",
+          "time": 14
+        }
+      ]
     }
   ]
 }

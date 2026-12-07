@@ -123,11 +123,11 @@
       "gt3": [
         {
           "name": "pit",
-          "time": 78
+          "time": 105
         },
         {
           "name": "dt",
-          "time": 43
+          "time": 9
         }
       ]
     }
@@ -147,5 +147,7 @@
       "rotation": -40,
       "scale": 1.13
     }
-  ]
+  ],
+  "pitentry": 0.005,
+  "pitexit": 0.053
 }
