@@ -4,8 +4,8 @@
   "country": "United Arab Emirates",
   "year": 2021,
   "length": 5280,
-  "pitentry": 0.9521,
-  "pitexit": 0.1581,
+  "pitentry": 0.997,
+  "pitexit": 0.062,
   "sector": [
     {
       "marker": 0.2295,
@@ -148,6 +148,20 @@
       "direction": 1,
       "scale": 3,
       "name": "T16"
+    }
+  ],
+  "time": [
+    {
+      "f1": [
+        {
+          "name": "pit",
+          "time": 16
+        },
+        {
+          "name": "dt",
+          "time": 10
+        }
+      ]
     }
   ]
 }

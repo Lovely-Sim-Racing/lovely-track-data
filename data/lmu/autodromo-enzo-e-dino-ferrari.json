@@ -3,8 +3,8 @@
   "trackId": "autodromo enzo e dino ferrari",
   "country": "IT",
   "length": 4900,
-  "pitentry": 0.93,
-  "pitexit": 0.04,
+  "pitentry": 0.933,
+  "pitexit": 0.045,
   "turn": [
     {
       "number": 1,
@@ -193,11 +193,11 @@
       "gt3": [
         {
           "name": "dt",
-          "time": 33
+          "time": 24
         },
         {
           "name": "pit",
-          "time": 87
+          "time": 73
         }
       ],
       "gte": [
@@ -213,11 +213,11 @@
       "lmp2": [
         {
           "name": "dt",
-          "time": 33
+          "time": 25
         },
         {
           "name": "pit",
-          "time": 91
+          "time": 88
         }
       ],
       "hyp": [

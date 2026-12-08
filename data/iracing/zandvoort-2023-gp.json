@@ -105,6 +105,16 @@
           "name": "dt",
           "time": 14
         }
+      ],
+      "cup": [
+        {
+          "name": "pit",
+          "time": 72
+        },
+        {
+          "name": "dt",
+          "time": 11
+        }
       ]
     }
   ]

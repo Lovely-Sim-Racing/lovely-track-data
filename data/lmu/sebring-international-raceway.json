@@ -186,7 +186,7 @@
         },
         {
           "name": "pit",
-          "time": 75
+          "time": 74
         }
       ],
       "gte": [
@@ -217,6 +217,16 @@
         {
           "name": "pit",
           "time": 88
+        }
+      ],
+      "lmp3": [
+        {
+          "name": "pit",
+          "time": 66
+        },
+        {
+          "name": "dt",
+          "time": 22
         }
       ]
     }
