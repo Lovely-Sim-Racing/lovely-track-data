@@ -256,11 +256,21 @@
       "hyp": [
         {
           "name": "dt",
-          "time": 32
+          "time": 23
         },
         {
           "name": "pit",
-          "time": 87
+          "time": 69
+        }
+      ],
+      "lmp3": [
+        {
+          "name": "pit",
+          "time": 68
+        },
+        {
+          "name": "dt",
+          "time": 21
         }
       ]
     }
