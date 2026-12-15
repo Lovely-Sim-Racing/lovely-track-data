@@ -3,8 +3,8 @@
   "trackId": "lusail international circuit",
   "country": "QA",
   "length": 5405,
-  "pitentry": 0.98,
-  "pitexit": 0.08,
+  "pitentry": 0.983,
+  "pitexit": 0.076,
   "turn": [
     {
       "number": 1,
@@ -161,11 +161,11 @@
       "gt3": [
         {
           "name": "dt",
-          "time": 30
+          "time": 22
         },
         {
           "name": "pit",
-          "time": 84
+          "time": 61
         }
       ],
       "gte": [

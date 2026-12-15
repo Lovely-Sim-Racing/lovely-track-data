@@ -212,7 +212,7 @@
         },
         {
           "name": "pit",
-          "time": 70
+          "time": 72
         }
       ],
       "gte": [
@@ -238,17 +238,17 @@
       "hyp": [
         {
           "name": "dt",
-          "time": 23
+          "time": 16
         },
         {
           "name": "pit",
-          "time": 78
+          "time": 51
         }
       ],
       "lmp3": [
         {
           "name": "pit",
-          "time": 75
+          "time": 72
         },
         {
           "name": "dt",

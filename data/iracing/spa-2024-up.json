@@ -117,7 +117,7 @@
       "gt4": [
         {
           "name": "pit",
-          "time": 65
+          "time": 61
         },
         {
           "name": "dt",
@@ -127,11 +127,31 @@
       "mx5": [
         {
           "name": "pit",
-          "time": 66
+          "time": 59
         },
         {
           "name": "dt",
           "time": 9
+        }
+      ],
+      "cup": [
+        {
+          "name": "pit",
+          "time": 33
+        },
+        {
+          "name": "dt",
+          "time": 12
+        }
+      ],
+      "f296": [
+        {
+          "name": "pit",
+          "time": 35
+        },
+        {
+          "name": "dt",
+          "time": 12
         }
       ]
     }

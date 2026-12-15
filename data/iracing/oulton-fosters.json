@@ -20,5 +20,21 @@
       "marker": 1,
       "name": "4"
     }
-  ]
+  ],
+  "time": [
+    {
+      "mx5": [
+        {
+          "name": "pit",
+          "time": 31
+        },
+        {
+          "name": "dt",
+          "time": 11
+        }
+      ]
+    }
+  ],
+  "pitentry": 0.987,
+  "pitexit": 0.068
 }

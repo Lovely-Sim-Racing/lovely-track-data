@@ -107,6 +107,26 @@
           "name": "dt",
           "time": 16
         }
+      ],
+      "cup": [
+        {
+          "name": "pit",
+          "time": 27
+        },
+        {
+          "name": "dt",
+          "time": 19
+        }
+      ],
+      "gt3": [
+        {
+          "name": "pit",
+          "time": 81
+        },
+        {
+          "name": "dt",
+          "time": 17
+        }
       ]
     }
   ]

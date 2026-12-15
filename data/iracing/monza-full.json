@@ -70,7 +70,7 @@
       "gt3": [
         {
           "name": "pit",
-          "time": 33
+          "time": 34
         },
         {
           "name": "dt",
@@ -90,7 +90,17 @@
       "lmp2": [
         {
           "name": "pit",
-          "time": 32
+          "time": 33
+        },
+        {
+          "name": "dt",
+          "time": 13
+        }
+      ],
+      "f296": [
+        {
+          "name": "pit",
+          "time": 29
         },
         {
           "name": "dt",

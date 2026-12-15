@@ -3,8 +3,8 @@
   "trackId": "watkinsglen 2021 fullcourse",
   "country": "US",
   "length": 5410,
-  "pitentry": 0.947,
-  "pitexit": 0.078,
+  "pitentry": 0.953,
+  "pitexit": 0.041,
   "turn": [
     {
       "start": 0.045,
@@ -92,11 +92,11 @@
       "gt3": [
         {
           "name": "pit",
-          "time": 78
+          "time": 73
         },
         {
           "name": "dt",
-          "time": 43
+          "time": 20
         }
       ]
     }

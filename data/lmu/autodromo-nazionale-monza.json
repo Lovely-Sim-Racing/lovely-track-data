@@ -137,21 +137,21 @@
       "gte": [
         {
           "name": "dt",
-          "time": 25
+          "time": 19
         },
         {
           "name": "pit",
-          "time": 71
+          "time": 84
         }
       ],
       "lmp2": [
         {
           "name": "dt",
-          "time": 25
+          "time": 19
         },
         {
           "name": "pit",
-          "time": 83
+          "time": 66
         }
       ],
       "hyp": [

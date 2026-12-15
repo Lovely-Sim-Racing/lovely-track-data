@@ -87,11 +87,21 @@
       "gr86": [
         {
           "name": "pit",
-          "time": 57
+          "time": 47
         },
         {
           "name": "dt",
-          "time": 17
+          "time": 12
+        }
+      ],
+      "f296": [
+        {
+          "name": "pit",
+          "time": 28
+        },
+        {
+          "name": "dt",
+          "time": 13
         }
       ]
     }

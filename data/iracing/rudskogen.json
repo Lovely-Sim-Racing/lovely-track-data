@@ -4,8 +4,8 @@
   "country": "NO",
   "year": 2012,
   "length": 3150,
-  "pitentry": 0.907,
-  "pitexit": 0.132,
+  "pitentry": 0.962,
+  "pitexit": 0.088,
   "turn": [
     {
       "start": 0.092,
@@ -94,6 +94,30 @@
     {
       "marker": 1.0,
       "name": "4"
+    }
+  ],
+  "time": [
+    {
+      "gr86": [
+        {
+          "name": "pit",
+          "time": 64
+        },
+        {
+          "name": "dt",
+          "time": 20
+        }
+      ],
+      "mx5": [
+        {
+          "name": "pit",
+          "time": 78
+        },
+        {
+          "name": "dt",
+          "time": 20
+        }
+      ]
     }
   ]
 }
