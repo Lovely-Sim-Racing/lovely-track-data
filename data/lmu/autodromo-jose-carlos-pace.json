@@ -4,7 +4,7 @@
   "country": "BR",
   "length": 4273,
   "pitentry": 0.985,
-  "pitexit": 0.077,
+  "pitexit": 0.078,
   "turn": [
     {
       "number": 1,
@@ -174,11 +174,11 @@
       "gte": [
         {
           "name": "dt",
-          "time": 23
+          "time": 17
         },
         {
           "name": "pit",
-          "time": 69
+          "time": 59
         }
       ],
       "lmp2": [
@@ -188,7 +188,7 @@
         },
         {
           "name": "pit",
-          "time": 66
+          "time": 67
         }
       ],
       "hyp": [
@@ -198,7 +198,7 @@
         },
         {
           "name": "pit",
-          "time": 62
+          "time": 61
         }
       ]
     }

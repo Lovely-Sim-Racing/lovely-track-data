@@ -3,8 +3,8 @@
   "trackId": "oulton inthislop",
   "country": "UK",
   "length": 4280,
-  "pitentry": 0.971,
-  "pitexit": 0.081,
+  "pitentry": 0.992,
+  "pitexit": 0.042,
   "turn": [
     {
       "name": "Old Hall Corner",
@@ -117,6 +117,20 @@
     {
       "name": "7",
       "marker": 1
+    }
+  ],
+  "time": [
+    {
+      "cat": [
+        {
+          "name": "pit",
+          "time": 21
+        },
+        {
+          "name": "dt",
+          "time": 12
+        }
+      ]
     }
   ]
 }

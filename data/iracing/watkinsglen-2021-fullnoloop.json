@@ -36,6 +36,16 @@
           "name": "dt",
           "time": 23
         }
+      ],
+      "lmp2": [
+        {
+          "name": "pit",
+          "time": 35
+        },
+        {
+          "name": "dt",
+          "time": 19
+        }
       ]
     }
   ],

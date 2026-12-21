@@ -3,7 +3,7 @@
   "trackId": "nurburgring nordschleife",
   "country": "DE",
   "length": 20640,
-  "pitentry": 0.993,
+  "pitentry": 1,
   "pitexit": 0.006,
   "turn": [
     {
@@ -241,6 +241,20 @@
     {
       "name": "10",
       "marker": 1
+    }
+  ],
+  "time": [
+    {
+      "sr10": [
+        {
+          "name": "pit",
+          "time": 55
+        },
+        {
+          "name": "dt",
+          "time": 6
+        }
+      ]
     }
   ]
 }

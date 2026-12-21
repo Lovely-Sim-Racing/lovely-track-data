@@ -4,7 +4,7 @@
   "country": "US",
   "length": 6410,
   "pitentry": 0.954,
-  "pitexit": 0.055,
+  "pitexit": 0.054,
   "turn": [
     {
       "start": 0.08,
@@ -132,7 +132,7 @@
         },
         {
           "name": "dt",
-          "time": 21
+          "time": 22
         }
       ]
     }
