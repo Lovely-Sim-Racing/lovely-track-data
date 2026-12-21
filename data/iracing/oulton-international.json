@@ -3,8 +3,8 @@
   "trackId": "oulton international",
   "country": "UK",
   "length": 4290,
-  "pitentry": 0.968,
-  "pitexit": 0.081,
+  "pitentry": 0.992,
+  "pitexit": 0.042,
   "turn": [
     {
       "name": "Old Hall Corner",
@@ -122,6 +122,20 @@
     {
       "name": "7",
       "marker": 1
+    }
+  ],
+  "time": [
+    {
+      "f4": [
+        {
+          "name": "pit",
+          "time": 25
+        },
+        {
+          "name": "dt",
+          "time": 14
+        }
+      ]
     }
   ]
 }

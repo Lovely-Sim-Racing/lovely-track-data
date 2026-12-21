@@ -4,8 +4,8 @@
   "country": "Austria",
   "year": 2022,
   "length": 4323,
-  "pitentry": 0.8988,
-  "pitexit": 0.1303,
+  "pitentry": 0.987,
+  "pitexit": 0.06,
   "sector": [
     {
       "marker": 0.2787,
@@ -100,6 +100,20 @@
       "direction": 1,
       "scale": 2,
       "name": "Red Bull Mobile"
+    }
+  ],
+  "time": [
+    {
+      "f1": [
+        {
+          "name": "pit",
+          "time": 21
+        },
+        {
+          "name": "dt",
+          "time": 9
+        }
+      ]
     }
   ]
 }

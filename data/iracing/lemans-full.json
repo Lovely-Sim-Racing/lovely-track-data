@@ -167,6 +167,16 @@
           "name": "dt",
           "time": 20
         }
+      ],
+      "gte": [
+        {
+          "name": "pit",
+          "time": 37
+        },
+        {
+          "name": "dt",
+          "time": 20
+        }
       ]
     }
   ]

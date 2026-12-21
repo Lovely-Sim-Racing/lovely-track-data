@@ -3,8 +3,8 @@
   "trackId": "montreal",
   "country": "CA",
   "length": 4310,
-  "pitentry": 0.896,
-  "pitexit": 0.073,
+  "pitentry": 0.925,
+  "pitexit": 0.035,
   "turn": [
     {
       "start": 0.037,
@@ -85,6 +85,20 @@
       "left": -420,
       "rotation": -78,
       "scale": 2
+    }
+  ],
+  "time": [
+    {
+      "sup": [
+        {
+          "name": "pit",
+          "time": 41
+        },
+        {
+          "name": "dt",
+          "time": 14
+        }
+      ]
     }
   ]
 }

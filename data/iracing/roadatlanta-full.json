@@ -101,7 +101,7 @@
       "gr86": [
         {
           "name": "pit",
-          "time": 47
+          "time": 45
         },
         {
           "name": "dt",
@@ -121,7 +121,17 @@
       "gt3": [
         {
           "name": "pit",
-          "time": 81
+          "time": 79
+        },
+        {
+          "name": "dt",
+          "time": 17
+        }
+      ],
+      "gt4": [
+        {
+          "name": "pit",
+          "time": 50
         },
         {
           "name": "dt",

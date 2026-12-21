@@ -77,11 +77,21 @@
       "f4": [
         {
           "name": "pit",
-          "time": 17
+          "time": 16
         },
         {
           "name": "dt",
           "time": 10
+        }
+      ],
+      "gt4": [
+        {
+          "name": "pit",
+          "time": 46
+        },
+        {
+          "name": "dt",
+          "time": 7
         }
       ]
     }
