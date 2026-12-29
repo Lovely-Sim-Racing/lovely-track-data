@@ -2,9 +2,54 @@
   "tracks": {
     "assettocorsa": [
       {
+        "trackName": "Autodromo Enzo e Dino Ferrari",
+        "trackId": "imola",
+        "path": "assettocorsa/imola.json"
+      },
+      {
+        "trackName": "Circuit de Barcelona-Catalunya",
+        "trackId": "ks_barcelona",
+        "path": "assettocorsa/ks-barcelona.json"
+      },
+      {
+        "trackName": "Nürburgring Nordschleife - Endurance",
+        "trackId": "ks_nordschleife",
+        "path": "assettocorsa/ks-nordschleife.json"
+      },
+      {
+        "trackName": "Nürburgring",
+        "trackId": "ks_nurburgring",
+        "path": "assettocorsa/ks-nurburgring.json"
+      },
+      {
+        "trackName": "Silverstone Circuit - 1967",
+        "trackId": "ks_silverstone1967",
+        "path": "assettocorsa/ks-silverstone1967.json"
+      },
+      {
+        "trackName": "Autodromo Vallelunga",
+        "trackId": "ks_vallelunga",
+        "path": "assettocorsa/ks-vallelunga.json"
+      },
+      {
+        "trackName": "Autodromo Nazionale Monza",
+        "trackId": "monza",
+        "path": "assettocorsa/monza.json"
+      },
+      {
+        "trackName": "Autodromo Internazionale del Mugello",
+        "trackId": "mugello",
+        "path": "assettocorsa/mugello.json"
+      },
+      {
         "trackName": "Lime Rock Park",
         "trackId": "rt_lime_rock_park",
         "path": "assettocorsa/rt-lime-rock-park.json"
+      },
+      {
+        "trackName": "Circuit de Spa-Francorchamps",
+        "trackId": "spa",
+        "path": "assettocorsa/spa.json"
       }
     ],
     "assettocorsacompetizione": [

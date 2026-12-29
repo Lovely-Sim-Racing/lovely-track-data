@@ -1,0 +1,163 @@
+{
+  "name": "Nürburgring",
+  "trackId": "ks_nurburgring",
+  "country": "DE",
+  "length": 5080,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.117,
+      "marker": 0.13,
+      "end": 0.145,
+      "direction": 1,
+      "scale": 1,
+      "name": "Mercedes-Arena"
+    },
+    {
+      "number": 2,
+      "start": 0.149,
+      "marker": 0.169,
+      "end": 0.189,
+      "direction": 0,
+      "scale": 1,
+      "name": "Mercedes-Arena"
+    },
+    {
+      "number": 3,
+      "start": 0.189,
+      "marker": 0.217,
+      "end": 0.225,
+      "direction": 0,
+      "scale": 1,
+      "name": "Mercedes-Arena"
+    },
+    {
+      "number": 4,
+      "start": 0.227,
+      "marker": 0.235,
+      "end": 0.25,
+      "direction": 1,
+      "scale": 3,
+      "name": "Mercedes-Arena"
+    },
+    {
+      "number": 5,
+      "start": 0.256,
+      "marker": 0.264,
+      "end": 0.274
+    },
+    {
+      "number": 6,
+      "start": 0.315,
+      "marker": 0.334,
+      "end": 0.346,
+      "direction": 0,
+      "scale": 4,
+      "name": "Valvoline-Kurve"
+    },
+    {
+      "number": 7,
+      "start": 0.349,
+      "marker": 0.362,
+      "end": 0.379,
+      "direction": 1,
+      "scale": 2,
+      "name": "Ford-Kurve"
+    },
+    {
+      "number": 8,
+      "start": 0.464,
+      "marker": 0.48,
+      "end": 0.502,
+      "direction": 1,
+      "scale": 2,
+      "name": "Dunlop-Kehre"
+    },
+    {
+      "number": 9,
+      "start": 0.542,
+      "marker": 0.552,
+      "end": 0.571,
+      "direction": 0,
+      "scale": 5,
+      "name": "Michael-Schumacher-S"
+    },
+    {
+      "number": 10,
+      "start": 0.575,
+      "marker": 0.583,
+      "end": 0.596,
+      "direction": 1,
+      "scale": 5,
+      "name": "Michael-Schumacher-S"
+    },
+    {
+      "number": 11,
+      "start": 0.655,
+      "marker": 0.669,
+      "end": 0.683,
+      "direction": 0,
+      "scale": 3,
+      "name": "Michelin-Kurve"
+    },
+    {
+      "number": 12,
+      "start": 0.688,
+      "marker": 0.708,
+      "end": 0.727,
+      "direction": 1,
+      "scale": 4,
+      "name": "Warsteiner-Kurve"
+    },
+    {
+      "number": 13,
+      "start": 0.779,
+      "marker": 0.791,
+      "end": 0.81,
+      "direction": 1,
+      "scale": 6,
+      "name": "ADVAN-Bogen"
+    },
+    {
+      "number": 14,
+      "start": 0.874,
+      "marker": 0.882,
+      "end": 0.886,
+      "direction": 0,
+      "scale": 1,
+      "name": "NGK-Schikane"
+    },
+    {
+      "number": 15,
+      "start": 0.887,
+      "marker": 0.89,
+      "end": 0.908,
+      "direction": 1,
+      "scale": 2,
+      "name": "NGK-Schikane"
+    },
+    {
+      "number": 16,
+      "start": 0.93,
+      "marker": 0.947,
+      "end": 0.968,
+      "direction": 1,
+      "scale": 3,
+      "name": "Coca-Cola-Kurve"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.287
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.646
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

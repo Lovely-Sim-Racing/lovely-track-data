@@ -1,0 +1,136 @@
+{
+  "name": "Autodromo Vallelunga",
+  "trackId": "ks_vallelunga",
+  "country": "IT",
+  "length": 4043,
+  "turn": [
+    {
+      "number": 2,
+      "start": 0.091,
+      "marker": 0.112,
+      "end": 0.147,
+      "direction": 1,
+      "scale": 6,
+      "name": "Curva Grande"
+    },
+    {
+      "number": 3,
+      "start": 0.159,
+      "marker": 0.165,
+      "end": 0.18,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 4,
+      "start": 0.238,
+      "marker": 0.254,
+      "end": 0.269,
+      "direction": 1,
+      "scale": 3,
+      "name": "Cimini 1"
+    },
+    {
+      "number": 5,
+      "start": 0.269,
+      "marker": 0.284,
+      "end": 0.301,
+      "direction": 1,
+      "scale": 3,
+      "name": "Cimini 2"
+    },
+    {
+      "number": 6,
+      "start": 0.31,
+      "marker": 0.324,
+      "end": 0.338,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 7,
+      "start": 0.464,
+      "marker": 0.489,
+      "end": 0.52,
+      "direction": 1,
+      "scale": 3,
+      "name": "Campagnano"
+    },
+    {
+      "number": 8,
+      "start": 0.581,
+      "marker": 0.595,
+      "end": 0.608,
+      "direction": 0,
+      "scale": 1,
+      "name": "Soratte"
+    },
+    {
+      "number": 9,
+      "start": 0.621,
+      "marker": 0.643,
+      "end": 0.661,
+      "direction": 0,
+      "scale": 5
+    },
+    {
+      "number": 11,
+      "start": 0.685,
+      "marker": 0.711,
+      "end": 0.741,
+      "direction": 1,
+      "scale": 2,
+      "name": "Semaforo"
+    },
+    {
+      "number": 12,
+      "start": 0.746,
+      "marker": 0.765,
+      "end": 0.778,
+      "direction": 0,
+      "scale": 1,
+      "name": "Tornantino"
+    },
+    {
+      "number": 13,
+      "start": 0.796,
+      "marker": 0.813,
+      "end": 0.823,
+      "direction": 0,
+      "scale": 3,
+      "name": "Esse"
+    },
+    {
+      "number": 14,
+      "start": 0.825,
+      "marker": 0.835,
+      "end": 0.857,
+      "direction": 1,
+      "scale": 4,
+      "name": "Esse"
+    },
+    {
+      "number": 15,
+      "start": 0.89,
+      "marker": 0.913,
+      "end": 0.958,
+      "direction": 1,
+      "scale": 3,
+      "name": "Roma"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.435
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.756
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

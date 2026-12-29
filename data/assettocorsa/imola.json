@@ -1,0 +1,188 @@
+{
+  "name": "Autodromo Enzo e Dino Ferrari",
+  "trackId": "imola",
+  "country": "IT",
+  "length": 4864,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.004,
+      "marker": 0.008,
+      "end": 0.012,
+      "direction": 1,
+      "scale": 6
+    },
+    {
+      "number": 2,
+      "start": 0.14,
+      "marker": 0.142,
+      "end": 0.145,
+      "direction": 0,
+      "scale": 2,
+      "name": "Variante Tamburello"
+    },
+    {
+      "number": 3,
+      "start": 0.152,
+      "marker": 0.154,
+      "end": 0.158,
+      "direction": 1,
+      "scale": 2,
+      "name": "Variante Tamburello"
+    },
+    {
+      "number": 4,
+      "start": 0.177,
+      "marker": 0.18,
+      "end": 0.186,
+      "direction": 0,
+      "scale": 3,
+      "name": "Variante Tamburello"
+    },
+    {
+      "number": 5,
+      "start": 0.269,
+      "marker": 0.272,
+      "end": 0.275,
+      "direction": 0,
+      "scale": 3,
+      "name": "Variante Villeneuve"
+    },
+    {
+      "number": 6,
+      "start": 0.286,
+      "marker": 0.288,
+      "end": 0.292,
+      "direction": 1,
+      "scale": 3,
+      "name": "Variante Villeneuve"
+    },
+    {
+      "number": 7,
+      "start": 0.336,
+      "marker": 0.351,
+      "end": 0.358,
+      "direction": 0,
+      "scale": 1,
+      "name": "Tosa"
+    },
+    {
+      "number": 8,
+      "start": 0.426,
+      "marker": 0.441,
+      "end": 0.443,
+      "direction": 1,
+      "scale": 5
+    },
+    {
+      "number": 9,
+      "start": 0.469,
+      "marker": 0.475,
+      "end": 0.482,
+      "direction": 0,
+      "scale": 2,
+      "name": "Piratella"
+    },
+    {
+      "number": 10,
+      "start": 0.498,
+      "marker": 0.516,
+      "end": 0.519,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "number": 11,
+      "start": 0.556,
+      "marker": 0.558,
+      "end": 0.561,
+      "direction": 1,
+      "scale": 3,
+      "name": "Acque Minerali"
+    },
+    {
+      "number": 12,
+      "start": 0.579,
+      "marker": 0.582,
+      "end": 0.583,
+      "direction": 1,
+      "scale": 2,
+      "name": "Acque Minerali"
+    },
+    {
+      "number": 13,
+      "start": 0.59,
+      "marker": 0.593,
+      "end": 0.598,
+      "direction": 0,
+      "scale": 3,
+      "name": "Acque Minerali"
+    },
+    {
+      "number": 14,
+      "start": 0.681,
+      "marker": 0.684,
+      "end": 0.686,
+      "direction": 1,
+      "scale": 2,
+      "name": "Variante Alta"
+    },
+    {
+      "number": 15,
+      "start": 0.688,
+      "marker": 0.69,
+      "end": 0.692,
+      "direction": 0,
+      "scale": 2,
+      "name": "Variante Alta"
+    },
+    {
+      "number": 16,
+      "start": 0.798,
+      "marker": 0.808,
+      "end": 0.814,
+      "direction": 1,
+      "scale": 6
+    },
+    {
+      "number": 17,
+      "start": 0.839,
+      "marker": 0.843,
+      "end": 0.847,
+      "direction": 0,
+      "scale": 2,
+      "name": "Rivazza"
+    },
+    {
+      "number": 18,
+      "start": 0.864,
+      "marker": 0.869,
+      "end": 0.874,
+      "direction": 0,
+      "scale": 2,
+      "name": "Rivazza"
+    },
+    {
+      "number": 19,
+      "start": 0.926,
+      "marker": 0.939,
+      "end": 0.949,
+      "direction": 1,
+      "scale": 5
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.316
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.678
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

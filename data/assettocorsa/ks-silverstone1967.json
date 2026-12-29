@@ -1,0 +1,86 @@
+{
+  "name": "Silverstone Circuit - 1967",
+  "trackId": "ks_silverstone1967",
+  "country": "GB",
+  "length": 4749,
+  "turn": [
+    {
+      "start": 0.088,
+      "marker": 0.106,
+      "end": 0.128,
+      "direction": 1,
+      "scale": 4,
+      "name": "Copse"
+    },
+    {
+      "start": 0.2,
+      "marker": 0.219,
+      "end": 0.233,
+      "direction": 0,
+      "scale": 6,
+      "name": "Maggotts"
+    },
+    {
+      "start": 0.279,
+      "marker": 0.3,
+      "end": 0.329,
+      "direction": 1,
+      "scale": 4,
+      "name": "Becketts"
+    },
+    {
+      "start": 0.34,
+      "marker": 0.364,
+      "end": 0.379,
+      "direction": 0,
+      "scale": 6,
+      "name": "Chapel"
+    },
+    {
+      "start": 0.53,
+      "marker": 0.558,
+      "end": 0.572,
+      "direction": 1,
+      "scale": 4,
+      "name": "Stowe"
+    },
+    {
+      "start": 0.674,
+      "marker": 0.696,
+      "end": 0.709,
+      "direction": 1,
+      "scale": 4,
+      "name": "Club"
+    },
+    {
+      "start": 0.779,
+      "marker": 0.794,
+      "end": 0.817,
+      "direction": 0,
+      "scale": 6,
+      "name": "Abbey"
+    },
+    {
+      "start": 0.93,
+      "marker": 0.954,
+      "end": 0.999,
+      "direction": 1,
+      "scale": 6,
+      "name": "Woodcote"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.389
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.749
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

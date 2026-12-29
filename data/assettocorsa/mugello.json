@@ -1,0 +1,157 @@
+{
+  "name": "Autodromo Internazionale del Mugello",
+  "trackId": "mugello",
+  "country": "IT",
+  "length": 5197,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.121,
+      "marker": 0.144,
+      "end": 0.167,
+      "direction": 1,
+      "scale": 3,
+      "name": "San Donato"
+    },
+    {
+      "number": 2,
+      "start": 0.172,
+      "marker": 0.187,
+      "end": 0.195,
+      "direction": 0,
+      "scale": 4,
+      "name": "Luco"
+    },
+    {
+      "number": 3,
+      "start": 0.197,
+      "marker": 0.208,
+      "end": 0.229,
+      "direction": 1,
+      "scale": 4,
+      "name": "Poggio Secco"
+    },
+    {
+      "number": 4,
+      "start": 0.276,
+      "marker": 0.29,
+      "end": 0.297,
+      "direction": 0,
+      "scale": 4,
+      "name": "Materassi"
+    },
+    {
+      "number": 5,
+      "start": 0.299,
+      "marker": 0.309,
+      "end": 0.323,
+      "direction": 1,
+      "scale": 4,
+      "name": "Borgo San Lorenzo"
+    },
+    {
+      "number": 6,
+      "start": 0.363,
+      "marker": 0.377,
+      "end": 0.386,
+      "direction": 1,
+      "scale": 4,
+      "name": "Casanova"
+    },
+    {
+      "number": 7,
+      "start": 0.389,
+      "marker": 0.406,
+      "end": 0.428,
+      "direction": 0,
+      "scale": 5,
+      "name": "Savelli"
+    },
+    {
+      "number": 8,
+      "start": 0.437,
+      "marker": 0.468,
+      "end": 0.49,
+      "direction": 1,
+      "scale": 5,
+      "name": "Arrabbiata 1"
+    },
+    {
+      "number": 9,
+      "start": 0.49,
+      "marker": 0.516,
+      "end": 0.533,
+      "direction": 1,
+      "scale": 5,
+      "name": "Arrabbiata 2"
+    },
+    {
+      "number": 10,
+      "start": 0.571,
+      "marker": 0.585,
+      "end": 0.594,
+      "direction": 1,
+      "scale": 4,
+      "name": "Scarperia"
+    },
+    {
+      "number": 11,
+      "start": 0.596,
+      "marker": 0.606,
+      "end": 0.623,
+      "direction": 0,
+      "scale": 4,
+      "name": "Palagio"
+    },
+    {
+      "number": 12,
+      "start": 0.669,
+      "marker": 0.694,
+      "end": 0.726,
+      "direction": 1,
+      "scale": 3,
+      "name": "Correntaio"
+    },
+    {
+      "number": 13,
+      "start": 0.73,
+      "marker": 0.744,
+      "end": 0.751,
+      "direction": 0,
+      "scale": 5,
+      "name": "Biondetti 1"
+    },
+    {
+      "number": 14,
+      "start": 0.754,
+      "marker": 0.76,
+      "end": 0.775,
+      "direction": 1,
+      "scale": 5,
+      "name": "Biondetti 2"
+    },
+    {
+      "number": 15,
+      "start": 0.835,
+      "marker": 0.861,
+      "end": 0.9,
+      "direction": 0,
+      "scale": 4,
+      "name": "Bucine"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.25
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.557
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

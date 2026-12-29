@@ -1,0 +1,428 @@
+{
+  "name": "Nürburgring Nordschleife - Endurance",
+  "trackId": "ks_nordschleife",
+  "country": "DE",
+  "length": 25161,
+  "turn": [
+    {
+      "start": 0.0235,
+      "marker": 0.0261,
+      "end": 0.0268,
+      "direction": 1,
+      "scale": 1,
+      "name": "Yokohama-S"
+    },
+    {
+      "start": 0.027,
+      "marker": 0.0282,
+      "end": 0.0326,
+      "direction": 0,
+      "scale": 1,
+      "name": "Yokohama-S"
+    },
+    {
+      "start": 0.0435,
+      "marker": 0.0472,
+      "end": 0.0495,
+      "direction": 0,
+      "scale": 4,
+      "name": "Valvoline-Kurve"
+    },
+    {
+      "start": 0.0504,
+      "marker": 0.0534,
+      "end": 0.0562,
+      "direction": 1,
+      "scale": 2,
+      "name": "Ford-Kurve"
+    },
+    {
+      "start": 0.0736,
+      "marker": 0.0769,
+      "end": 0.0811,
+      "direction": 1,
+      "scale": 2,
+      "name": "Dunlop-Kehre"
+    },
+    {
+      "start": 0.0893,
+      "marker": 0.0916,
+      "end": 0.095,
+      "direction": 0,
+      "scale": 5,
+      "name": "Michael-Schumacher-S"
+    },
+    {
+      "start": 0.0958,
+      "marker": 0.0975,
+      "end": 0.0999,
+      "direction": 1,
+      "scale": 6,
+      "name": "Michael-Schumacher-S"
+    },
+    {
+      "start": 0.1121,
+      "marker": 0.1148,
+      "end": 0.1173,
+      "direction": 0,
+      "scale": 3,
+      "name": "Michelin-Kurve"
+    },
+    {
+      "start": 0.1186,
+      "marker": 0.1227,
+      "end": 0.1266,
+      "direction": 1,
+      "scale": 4,
+      "name": "Warsteiner-Kurve"
+    },
+    {
+      "start": 0.1371,
+      "marker": 0.1404,
+      "end": 0.1431,
+      "direction": 1,
+      "scale": 6,
+      "name": "ADVAN-Bogen"
+    },
+    {
+      "start": 0.1568,
+      "marker": 0.1591,
+      "end": 0.16,
+      "direction": 0,
+      "scale": 4,
+      "name": "NGK-Schikane"
+    },
+    {
+      "start": 0.1605,
+      "marker": 0.1615,
+      "end": 0.165,
+      "direction": 1,
+      "scale": 4,
+      "name": "NGK-Schikane"
+    },
+    {
+      "start": 0.167,
+      "marker": 0.1708,
+      "end": 0.1728,
+      "direction": 0,
+      "scale": 2,
+      "name": "Coca-Cola-Kurve"
+    },
+    {
+      "start": 0.1753,
+      "marker": 0.1776,
+      "end": 0.1808,
+      "direction": 0,
+      "scale": 1,
+      "name": "Sabine-Schmitz-Kurve"
+    },
+    {
+      "start": 0.1823,
+      "marker": 0.192,
+      "end": 0.1951,
+      "direction": 1,
+      "scale": 5,
+      "name": "Hatzenbachbogen"
+    },
+    {
+      "start": 0.1978,
+      "marker": 0.2093,
+      "end": 0.2233,
+      "name": "Hatzenbach"
+    },
+    {
+      "start": 0.2247,
+      "marker": 0.2282,
+      "end": 0.2358,
+      "name": "Hocheichen"
+    },
+    {
+      "start": 0.2438,
+      "marker": 0.2506,
+      "end": 0.2574,
+      "name": "Quiddelbacher Höhe"
+    },
+    {
+      "start": 0.2583,
+      "marker": 0.2612,
+      "end": 0.2678,
+      "direction": 1,
+      "scale": 5,
+      "name": "Flugplatz"
+    },
+    {
+      "start": 0.3042,
+      "marker": 0.311,
+      "end": 0.3163,
+      "direction": 0,
+      "scale": 6,
+      "name": "Schwedenkreuz"
+    },
+    {
+      "start": 0.3194,
+      "marker": 0.3226,
+      "end": 0.3275,
+      "direction": 1,
+      "scale": 3,
+      "name": "Aremberg"
+    },
+    {
+      "start": 0.3383,
+      "marker": 0.3512,
+      "end": 0.3633,
+      "name": "Fuchsröhre"
+    },
+    {
+      "start": 0.3675,
+      "marker": 0.3757,
+      "end": 0.3823,
+      "name": "Adenauer Forst"
+    },
+    {
+      "start": 0.4025,
+      "marker": 0.4059,
+      "end": 0.4092,
+      "direction": 0,
+      "scale": 5,
+      "name": "Metzgesfeld"
+    },
+    {
+      "start": 0.412,
+      "marker": 0.414,
+      "end": 0.4162,
+      "direction": 0,
+      "scale": 3,
+      "name": "Metzgesfeld"
+    },
+    {
+      "start": 0.4225,
+      "marker": 0.4259,
+      "end": 0.4289,
+      "direction": 1,
+      "scale": 3,
+      "name": "Kallenhard"
+    },
+    {
+      "start": 0.431,
+      "marker": 0.4369,
+      "end": 0.4382,
+      "direction": 0,
+      "scale": 5,
+      "name": "Spiegelkurve"
+    },
+    {
+      "start": 0.4429,
+      "marker": 0.4479,
+      "end": 0.4531,
+      "direction": 1,
+      "scale": 5,
+      "name": "Dreifach-Rechts"
+    },
+    {
+      "start": 0.4607,
+      "marker": 0.4629,
+      "end": 0.4641,
+      "direction": 0,
+      "scale": 1,
+      "name": "Wehrseifen"
+    },
+    {
+      "start": 0.4799,
+      "marker": 0.4826,
+      "end": 0.4882,
+      "direction": 0,
+      "scale": 3,
+      "name": "Breidscheid"
+    },
+    {
+      "start": 0.4888,
+      "marker": 0.4907,
+      "end": 0.4933,
+      "direction": 1,
+      "scale": 3,
+      "name": "Ex-Mühle"
+    },
+    {
+      "start": 0.5096,
+      "marker": 0.5117,
+      "end": 0.5139,
+      "direction": 0,
+      "scale": 6,
+      "name": "Lauda-Linksknick"
+    },
+    {
+      "start": 0.5187,
+      "marker": 0.5232,
+      "end": 0.5279,
+      "direction": 1,
+      "scale": 3,
+      "name": "Bergwerk"
+    },
+    {
+      "start": 0.5561,
+      "marker": 0.5595,
+      "end": 0.5639,
+      "direction": 0,
+      "scale": 6,
+      "name": "Kesselchen"
+    },
+    {
+      "start": 0.5781,
+      "marker": 0.5829,
+      "end": 0.5891,
+      "name": "Klostertal"
+    },
+    {
+      "start": 0.595,
+      "marker": 0.598,
+      "end": 0.6033,
+      "direction": 0,
+      "scale": 5,
+      "name": "Mutkurve"
+    },
+    {
+      "start": 0.6254,
+      "marker": 0.6277,
+      "end": 0.6332,
+      "direction": 1,
+      "scale": 2,
+      "name": "Steilstrecke"
+    },
+    {
+      "start": 0.6425,
+      "marker": 0.6454,
+      "end": 0.6481,
+      "direction": 0,
+      "scale": 1,
+      "name": "Caracciola-Karussell"
+    },
+    {
+      "start": 0.6814,
+      "marker": 0.6844,
+      "end": 0.6871,
+      "direction": 1,
+      "scale": 4,
+      "name": "Hohe Acht"
+    },
+    {
+      "start": 0.6879,
+      "marker": 0.6964,
+      "end": 0.6983,
+      "name": "Hedwigshöhe"
+    },
+    {
+      "start": 0.6994,
+      "marker": 0.7041,
+      "end": 0.7089,
+      "name": "Wippermann"
+    },
+    {
+      "start": 0.7188,
+      "marker": 0.7229,
+      "end": 0.728,
+      "direction": 0,
+      "scale": 4,
+      "name": "Eschbach"
+    },
+    {
+      "start": 0.7286,
+      "marker": 0.7398,
+      "end": 0.7452,
+      "direction": 1,
+      "scale": 4,
+      "name": "Brünnchen"
+    },
+    {
+      "start": 0.7475,
+      "marker": 0.7512,
+      "end": 0.7526,
+      "direction": 0,
+      "scale": 4,
+      "name": "Eiskurve"
+    },
+    {
+      "start": 0.7717,
+      "marker": 0.7739,
+      "end": 0.7798,
+      "direction": 1,
+      "scale": 5,
+      "name": "Pflanzgarten I"
+    },
+    {
+      "start": 0.7808,
+      "marker": 0.7871,
+      "end": 0.7944,
+      "name": "Pflanzgarten II"
+    },
+    {
+      "start": 0.7963,
+      "marker": 0.8043,
+      "end": 0.8122,
+      "name": "Stefan-Bellof-S"
+    },
+    {
+      "start": 0.8152,
+      "marker": 0.8251,
+      "end": 0.8331,
+      "name": "Schwalbenschwanz"
+    },
+    {
+      "start": 0.836,
+      "marker": 0.8389,
+      "end": 0.8455,
+      "direction": 0,
+      "scale": 3,
+      "name": "Kleines Karussell"
+    },
+    {
+      "start": 0.8489,
+      "marker": 0.8637,
+      "end": 0.8709,
+      "direction": 1,
+      "scale": 4,
+      "name": "Galgenkopf"
+    },
+    {
+      "start": 0.9391,
+      "marker": 0.9492,
+      "end": 0.958,
+      "name": "Antoniusbuche"
+    },
+    {
+      "start": 0.9641,
+      "marker": 0.9711,
+      "end": 0.9751,
+      "name": "Tiergarten"
+    },
+    {
+      "start": 0.9793,
+      "marker": 0.9811,
+      "end": 0.9822,
+      "direction": 1,
+      "scale": 2,
+      "name": "Hohenrain-Schikane"
+    },
+    {
+      "start": 0.9827,
+      "marker": 0.9834,
+      "end": 0.9861,
+      "direction": 0,
+      "scale": 4,
+      "name": "Hohenrain-Schikane"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.3823
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.6497
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

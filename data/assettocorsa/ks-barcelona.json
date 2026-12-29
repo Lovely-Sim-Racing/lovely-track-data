@@ -1,0 +1,162 @@
+{
+  "name": "Circuit de Barcelona-Catalunya",
+  "trackId": "ks_barcelona",
+  "country": "ES",
+  "length": 4592,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.173,
+      "marker": 0.19,
+      "end": 0.198,
+      "direction": 1,
+      "scale": 3,
+      "name": "Elf"
+    },
+    {
+      "number": 2,
+      "start": 0.2,
+      "marker": 0.207,
+      "end": 0.224,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "number": 3,
+      "start": 0.227,
+      "marker": 0.257,
+      "end": 0.319,
+      "direction": 1,
+      "scale": 5,
+      "name": "Renault"
+    },
+    {
+      "number": 4,
+      "start": 0.359,
+      "marker": 0.378,
+      "end": 0.426,
+      "direction": 1,
+      "scale": 3,
+      "name": "Repsol"
+    },
+    {
+      "number": 5,
+      "start": 0.448,
+      "marker": 0.466,
+      "end": 0.481,
+      "direction": 0,
+      "scale": 2,
+      "name": "Seat"
+    },
+    {
+      "number": 6,
+      "start": 0.501,
+      "marker": 0.512,
+      "end": 0.533,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 7,
+      "start": 0.539,
+      "marker": 0.556,
+      "end": 0.567,
+      "direction": 0,
+      "scale": 3,
+      "name": "Würth"
+    },
+    {
+      "number": 8,
+      "start": 0.57,
+      "marker": 0.575,
+      "end": 0.587,
+      "direction": 1,
+      "scale": 5
+    },
+    {
+      "number": 9,
+      "start": 0.61,
+      "marker": 0.634,
+      "end": 0.655,
+      "direction": 1,
+      "scale": 5,
+      "name": "Campsa"
+    },
+    {
+      "number": 10,
+      "start": 0.745,
+      "marker": 0.759,
+      "end": 0.771,
+      "direction": 0,
+      "scale": 1,
+      "name": "La Caixa"
+    },
+    {
+      "number": 11,
+      "start": 0.775,
+      "marker": 0.785,
+      "end": 0.793,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "number": 12,
+      "start": 0.795,
+      "marker": 0.816,
+      "end": 0.841,
+      "direction": 1,
+      "scale": 3,
+      "name": "Banc Sabadell"
+    },
+    {
+      "number": 13,
+      "start": 0.856,
+      "marker": 0.869,
+      "end": 0.883,
+      "direction": 1,
+      "scale": 3,
+      "name": "Europcar"
+    },
+    {
+      "number": 14,
+      "start": 0.886,
+      "marker": 0.897,
+      "end": 0.901,
+      "direction": 0,
+      "scale": 1,
+      "name": "Chicane RACC"
+    },
+    {
+      "number": 15,
+      "start": 0.902,
+      "marker": 0.906,
+      "end": 0.915,
+      "direction": 1,
+      "scale": 1,
+      "name": "Chicane RACC"
+    },
+    {
+      "number": 16,
+      "start": 0.915,
+      "marker": 0.943,
+      "end": 0.963,
+      "direction": 1,
+      "scale": 1,
+      "name": "New Holland"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.359
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.737
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}
