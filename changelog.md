@@ -11,6 +11,7 @@
 #### v2.0.0
 1. Add `trackId`
 2. New File Format
+3. Add `open` (optional), for tracks that aren't a closed circuit
 
 #### v1.1.0
 1. Add `turn->number` as Int

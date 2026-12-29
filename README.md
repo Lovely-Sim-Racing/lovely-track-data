@@ -93,6 +93,7 @@ Every file is formatted as follows:
 # country       (String) - (OPTIONAL) The track's country code (ISO 3166 Alpha 2)
 # year          (Int)    - (OPTIONAL) The track's active year
 # length        (Int)    - (OPTIONAL) Length of the track in meters
+# open          (Bool)   - (OPTIONAL) true for a track that isn't a closed circuit (hillclimb, point to point): the Pit Wall keeps the normal map instead of the Round Map
 # pitentry      (Int)    - (OPTIONAL) The percentage point of the pit entry
 # pitexit       (Int)    - (OPTIONAL) The percentage point of the pit exit
 # turn                   - An array of all the Turn data
