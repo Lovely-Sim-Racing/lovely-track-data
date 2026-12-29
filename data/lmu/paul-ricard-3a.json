@@ -1,0 +1,92 @@
+{
+  "name": "Circuit Paul Ricard (3A)",
+  "trackId": "paul ricard - 3a",
+  "country": "FR",
+  "length": 3734,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.122,
+      "marker": 0.137,
+      "end": 0.149,
+      "direction": 1,
+      "scale": 1
+    },
+    {
+      "number": 2,
+      "start": 0.162,
+      "marker": 0.169,
+      "end": 0.191,
+      "direction": 1,
+      "scale": 4
+    },
+    {
+      "number": 3,
+      "start": 0.462,
+      "marker": 0.493,
+      "end": 0.533,
+      "direction": 1,
+      "scale": 6,
+      "name": "Courbe de Signes"
+    },
+    {
+      "number": 4,
+      "start": 0.57,
+      "marker": 0.651,
+      "end": 0.68,
+      "direction": 1,
+      "scale": 4,
+      "name": "Double Droite du Beausset"
+    },
+    {
+      "number": 5,
+      "start": 0.69,
+      "marker": 0.74,
+      "end": 0.758,
+      "direction": 0,
+      "scale": 3,
+      "name": "Virage de Bendor"
+    },
+    {
+      "number": 6,
+      "start": 0.762,
+      "marker": 0.784,
+      "end": 0.834,
+      "direction": 1,
+      "scale": 6,
+      "name": "Courbe du Garlaban"
+    },
+    {
+      "number": 7,
+      "start": 0.843,
+      "marker": 0.886,
+      "end": 0.899,
+      "direction": 0,
+      "scale": 4,
+      "name": "Virage de la Tour"
+    },
+    {
+      "number": 8,
+      "start": 0.901,
+      "marker": 0.914,
+      "end": 0.93,
+      "direction": 1,
+      "scale": 1,
+      "name": "Virage du Pont"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.212
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.685
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "name": "Silverstone Circuit (National)",
+  "trackId": "silverstone national circuit",
+  "country": "GB",
+  "length": 2605,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.105,
+      "marker": 0.141,
+      "end": 0.203,
+      "direction": 1,
+      "scale": 5,
+      "name": "Copse"
+    },
+    {
+      "number": 2,
+      "start": 0.308,
+      "marker": 0.327,
+      "end": 0.346,
+      "direction": 0,
+      "scale": 6,
+      "name": "Maggotts"
+    },
+    {
+      "number": 3,
+      "start": 0.365,
+      "marker": 0.403,
+      "end": 0.467,
+      "direction": 1,
+      "scale": 3,
+      "name": "Becketts"
+    },
+    {
+      "number": 4,
+      "start": 0.679,
+      "marker": 0.732,
+      "end": 0.757,
+      "direction": 0,
+      "scale": 4,
+      "name": "Brooklands"
+    },
+    {
+      "number": 5,
+      "start": 0.761,
+      "marker": 0.794,
+      "end": 0.86,
+      "direction": 1,
+      "scale": 2,
+      "name": "Luffield"
+    },
+    {
+      "number": 6,
+      "start": 0.874,
+      "marker": 0.947,
+      "end": 0.987,
+      "direction": 1,
+      "scale": 6,
+      "name": "Woodcote"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.285
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.68
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

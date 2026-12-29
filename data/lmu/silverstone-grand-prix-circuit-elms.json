@@ -1,0 +1,184 @@
+{
+  "name": "Silverstone Circuit (ELMS)",
+  "trackId": "silverstone grand prix circuit - elms",
+  "country": "GB",
+  "length": 5816,
+  "turn": [
+    {
+      "number": 9,
+      "start": 0.046,
+      "marker": 0.063,
+      "end": 0.091,
+      "direction": 1,
+      "scale": 5,
+      "name": "Copse"
+    },
+    {
+      "number": 10,
+      "start": 0.136,
+      "marker": 0.141,
+      "end": 0.148,
+      "direction": 0,
+      "scale": 6,
+      "name": "Maggotts"
+    },
+    {
+      "number": 11,
+      "start": 0.164,
+      "marker": 0.178,
+      "end": 0.183,
+      "direction": 1,
+      "scale": 5,
+      "name": "Maggotts"
+    },
+    {
+      "number": 12,
+      "start": 0.185,
+      "marker": 0.197,
+      "end": 0.209,
+      "direction": 0,
+      "scale": 5,
+      "name": "Becketts"
+    },
+    {
+      "number": 13,
+      "start": 0.211,
+      "marker": 0.219,
+      "end": 0.242,
+      "direction": 1,
+      "scale": 4,
+      "name": "Becketts"
+    },
+    {
+      "number": 14,
+      "start": 0.246,
+      "marker": 0.256,
+      "end": 0.266,
+      "direction": 0,
+      "scale": 6,
+      "name": "Chapel"
+    },
+    {
+      "number": 15,
+      "start": 0.379,
+      "marker": 0.396,
+      "end": 0.423,
+      "direction": 1,
+      "scale": 4,
+      "name": "Stowe"
+    },
+    {
+      "number": 16,
+      "start": 0.47,
+      "marker": 0.479,
+      "end": 0.483,
+      "direction": 0,
+      "scale": 2,
+      "name": "Vale"
+    },
+    {
+      "number": 17,
+      "start": 0.484,
+      "marker": 0.487,
+      "end": 0.502,
+      "direction": 1,
+      "scale": 2,
+      "name": "Vale"
+    },
+    {
+      "number": 18,
+      "start": 0.503,
+      "marker": 0.521,
+      "end": 0.535,
+      "direction": 1,
+      "scale": 4,
+      "name": "Club"
+    },
+    {
+      "number": 1,
+      "start": 0.595,
+      "marker": 0.622,
+      "end": 0.63,
+      "direction": 1,
+      "scale": 5,
+      "name": "Abbey"
+    },
+    {
+      "number": 2,
+      "start": 0.632,
+      "marker": 0.65,
+      "end": 0.667,
+      "direction": 0,
+      "scale": 6,
+      "name": "Farm"
+    },
+    {
+      "number": 3,
+      "start": 0.681,
+      "marker": 0.693,
+      "end": 0.706,
+      "direction": 1,
+      "scale": 2,
+      "name": "Village"
+    },
+    {
+      "number": 4,
+      "start": 0.707,
+      "marker": 0.717,
+      "end": 0.734,
+      "direction": 0,
+      "scale": 1,
+      "name": "The Loop"
+    },
+    {
+      "number": 5,
+      "start": 0.734,
+      "marker": 0.751,
+      "end": 0.77,
+      "direction": 0,
+      "scale": 4,
+      "name": "Aintree"
+    },
+    {
+      "number": 6,
+      "start": 0.858,
+      "marker": 0.883,
+      "end": 0.892,
+      "direction": 0,
+      "scale": 4,
+      "name": "Brooklands"
+    },
+    {
+      "number": 7,
+      "start": 0.893,
+      "marker": 0.915,
+      "end": 0.935,
+      "direction": 1,
+      "scale": 2,
+      "name": "Luffield"
+    },
+    {
+      "number": 8,
+      "start": 0.948,
+      "marker": 0.97,
+      "end": 0.992,
+      "direction": 1,
+      "scale": 6,
+      "name": "Woodcote"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.27
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.562
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

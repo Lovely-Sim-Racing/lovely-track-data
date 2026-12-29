@@ -1,0 +1,124 @@
+{
+  "name": "Daytona International Speedway (Road Course)",
+  "trackId": "daytona international speedway road course",
+  "country": "US",
+  "length": 5710,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.058,
+      "marker": 0.08,
+      "end": 0.098,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 2,
+      "start": 0.112,
+      "marker": 0.127,
+      "end": 0.135,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 3,
+      "start": 0.154,
+      "marker": 0.167,
+      "end": 0.19,
+      "direction": 1,
+      "scale": 1,
+      "name": "International Horseshoe"
+    },
+    {
+      "number": 4,
+      "start": 0.235,
+      "marker": 0.25,
+      "end": 0.272,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 5,
+      "start": 0.286,
+      "marker": 0.301,
+      "end": 0.332,
+      "direction": 1,
+      "scale": 2,
+      "name": "West Horseshoe"
+    },
+    {
+      "number": 6,
+      "start": 0.365,
+      "marker": 0.374,
+      "end": 0.395,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 7,
+      "start": 0.41,
+      "marker": 0.451,
+      "end": 0.5,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 8,
+      "start": 0.656,
+      "marker": 0.665,
+      "end": 0.672,
+      "direction": 0,
+      "scale": 5,
+      "name": "Le Mans Chicane"
+    },
+    {
+      "number": 9,
+      "start": 0.673,
+      "marker": 0.679,
+      "end": 0.685,
+      "direction": 1,
+      "scale": 5,
+      "name": "Le Mans Chicane"
+    },
+    {
+      "number": 10,
+      "start": 0.685,
+      "marker": 0.69,
+      "end": 0.697,
+      "direction": 1,
+      "scale": 5,
+      "name": "Le Mans Chicane"
+    },
+    {
+      "number": 11,
+      "start": 0.698,
+      "marker": 0.701,
+      "end": 0.712,
+      "direction": 0,
+      "scale": 5,
+      "name": "Le Mans Chicane"
+    },
+    {
+      "number": 12,
+      "start": 0.744,
+      "marker": 0.81,
+      "end": 0.861,
+      "direction": 0,
+      "scale": 6
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.211
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.645
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

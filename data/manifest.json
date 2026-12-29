@@ -1109,6 +1109,11 @@
         "path": "lmu/bahrain-paddock-circuit.json"
       },
       {
+        "trackName": "Circuit de Barcelona-Catalunya",
+        "trackId": "circuit de barcelona",
+        "path": "lmu/circuit-de-barcelona.json"
+      },
+      {
         "trackName": "Circuit de la Sarthe (Mulsanne)",
         "trackId": "circuit de la sarthe mulsanne",
         "path": "lmu/circuit-de-la-sarthe-mulsanne.json"
@@ -1139,6 +1144,11 @@
         "path": "lmu/cota-national-circuit.json"
       },
       {
+        "trackName": "Daytona International Speedway (Road Course)",
+        "trackId": "daytona international speedway road course",
+        "path": "lmu/daytona-international-speedway-road-course.json"
+      },
+      {
         "trackName": "Fuji International Speedway (Classic)",
         "trackId": "fuji speedway classic",
         "path": "lmu/fuji-speedway-classic.json"
@@ -1147,6 +1157,11 @@
         "trackName": "Fuji International Speedway",
         "trackId": "fuji speedway",
         "path": "lmu/fuji-speedway.json"
+      },
+      {
+        "trackName": "Grand Prix of Long Beach",
+        "trackId": "grand prix of long beach",
+        "path": "lmu/grand-prix-of-long-beach.json"
       },
       {
         "trackName": "Lusail International Circuit",
@@ -1159,9 +1174,39 @@
         "path": "lmu/lusail-short-circuit.json"
       },
       {
+        "trackName": "Michelin Raceway Road Atlanta",
+        "trackId": "michelin raceway road atlanta",
+        "path": "lmu/michelin-raceway-road-atlanta.json"
+      },
+      {
         "trackName": "Autodromo Nazionale Monza (Curva Grande)",
         "trackId": "monza curva grande circuit",
         "path": "lmu/monza-curva-grande-circuit.json"
+      },
+      {
+        "trackName": "Circuit Paul Ricard (1A-V2 Short)",
+        "trackId": "paul ricard - 1a-v2-short",
+        "path": "lmu/paul-ricard-1a-v2-short.json"
+      },
+      {
+        "trackName": "Circuit Paul Ricard (1A-V2)",
+        "trackId": "paul ricard - 1a-v2",
+        "path": "lmu/paul-ricard-1a-v2.json"
+      },
+      {
+        "trackName": "Circuit Paul Ricard (1A)",
+        "trackId": "paul ricard - 1a",
+        "path": "lmu/paul-ricard-1a.json"
+      },
+      {
+        "trackName": "Circuit Paul Ricard (3A)",
+        "trackId": "paul ricard - 3a",
+        "path": "lmu/paul-ricard-3a.json"
+      },
+      {
+        "trackName": "Circuit Paul Ricard (ELMS)",
+        "trackId": "paul ricard - elms",
+        "path": "lmu/paul-ricard-elms.json"
       },
       {
         "trackName": "Sebring International Raceway",
@@ -1172,6 +1217,36 @@
         "trackName": "Sebring International Raceway (School)",
         "trackId": "sebring school circuit",
         "path": "lmu/sebring-school-circuit.json"
+      },
+      {
+        "trackName": "Silverstone Circuit (ELMS)",
+        "trackId": "silverstone grand prix circuit - elms",
+        "path": "lmu/silverstone-grand-prix-circuit-elms.json"
+      },
+      {
+        "trackName": "Silverstone Circuit (WEC)",
+        "trackId": "silverstone grand prix circuit - wec",
+        "path": "lmu/silverstone-grand-prix-circuit-wec.json"
+      },
+      {
+        "trackName": "Silverstone Circuit (International)",
+        "trackId": "silverstone international circuit",
+        "path": "lmu/silverstone-international-circuit.json"
+      },
+      {
+        "trackName": "Silverstone Circuit (National)",
+        "trackId": "silverstone national circuit",
+        "path": "lmu/silverstone-national-circuit.json"
+      },
+      {
+        "trackName": "Watkins Glen International",
+        "trackId": "watkins glen international",
+        "path": "lmu/watkins-glen-international.json"
+      },
+      {
+        "trackName": "WeatherTech Raceway Laguna Seca",
+        "trackId": "weathertech raceway laguna seca",
+        "path": "lmu/weathertech-raceway-laguna-seca.json"
       }
     ]
   }

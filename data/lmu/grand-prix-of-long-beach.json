@@ -1,0 +1,112 @@
+{
+  "name": "Grand Prix of Long Beach",
+  "trackId": "grand prix of long beach",
+  "country": "US",
+  "length": 3146,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.21,
+      "marker": 0.23,
+      "end": 0.242,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 2,
+      "start": 0.275,
+      "marker": 0.286,
+      "end": 0.294,
+      "direction": 1,
+      "scale": 1,
+      "name": "Fountain"
+    },
+    {
+      "number": 3,
+      "start": 0.297,
+      "marker": 0.3,
+      "end": 0.312,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "number": 4,
+      "start": 0.315,
+      "marker": 0.327,
+      "end": 0.345,
+      "direction": 1,
+      "scale": 3
+    },
+    {
+      "number": 5,
+      "start": 0.36,
+      "marker": 0.374,
+      "end": 0.404,
+      "direction": 1,
+      "scale": 4
+    },
+    {
+      "number": 6,
+      "start": 0.488,
+      "marker": 0.506,
+      "end": 0.547,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 7,
+      "start": 0.558,
+      "marker": 0.563,
+      "end": 0.569,
+      "direction": 1,
+      "scale": 6
+    },
+    {
+      "number": 8,
+      "start": 0.58,
+      "marker": 0.598,
+      "end": 0.621,
+      "direction": 1,
+      "scale": 3
+    },
+    {
+      "number": 9,
+      "start": 0.777,
+      "marker": 0.803,
+      "end": 0.818,
+      "direction": 1,
+      "scale": 3
+    },
+    {
+      "number": 10,
+      "start": 0.82,
+      "marker": 0.844,
+      "end": 0.87,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 11,
+      "start": 0.871,
+      "marker": 0.883,
+      "end": 0.895,
+      "direction": 1,
+      "scale": 1,
+      "name": "Hairpin"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.36
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.714
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "name": "Circuit Paul Ricard (ELMS)",
+  "trackId": "paul ricard - elms",
+  "country": "FR",
+  "length": 5751,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.065,
+      "marker": 0.082,
+      "end": 0.087,
+      "direction": 0,
+      "scale": 4,
+      "name": "S de la Verrerie"
+    },
+    {
+      "number": 2,
+      "start": 0.089,
+      "marker": 0.104,
+      "end": 0.121,
+      "direction": 1,
+      "scale": 4,
+      "name": "S de la Verrerie"
+    },
+    {
+      "number": 3,
+      "start": 0.181,
+      "marker": 0.196,
+      "end": 0.2,
+      "direction": 1,
+      "scale": 3,
+      "name": "Virage de l'Hôtel"
+    },
+    {
+      "number": 4,
+      "start": 0.201,
+      "marker": 0.208,
+      "end": 0.219,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 5,
+      "start": 0.221,
+      "marker": 0.23,
+      "end": 0.243,
+      "direction": 1,
+      "scale": 1,
+      "name": "Virage du Camp"
+    },
+    {
+      "number": 6,
+      "start": 0.243,
+      "marker": 0.254,
+      "end": 0.276,
+      "direction": 1,
+      "scale": 4
+    },
+    {
+      "number": 7,
+      "start": 0.282,
+      "marker": 0.298,
+      "end": 0.314,
+      "direction": 0,
+      "scale": 6,
+      "name": "Virage de la Sainte-Beaume"
+    },
+    {
+      "number": 8,
+      "start": 0.47,
+      "marker": 0.478,
+      "end": 0.483,
+      "direction": 0,
+      "scale": 3,
+      "name": "Chicane Mistral"
+    },
+    {
+      "number": 9,
+      "start": 0.485,
+      "marker": 0.492,
+      "end": 0.502,
+      "direction": 1,
+      "scale": 2,
+      "name": "Chicane Mistral"
+    },
+    {
+      "number": 10,
+      "start": 0.62,
+      "marker": 0.641,
+      "end": 0.665,
+      "direction": 1,
+      "scale": 6,
+      "name": "Courbe de Signes"
+    },
+    {
+      "number": 11,
+      "start": 0.692,
+      "marker": 0.729,
+      "end": 0.759,
+      "direction": 1,
+      "scale": 4,
+      "name": "Double Droite du Beausset"
+    },
+    {
+      "number": 12,
+      "start": 0.777,
+      "marker": 0.798,
+      "end": 0.814,
+      "direction": 0,
+      "scale": 3,
+      "name": "Virage de Bendor"
+    },
+    {
+      "number": 13,
+      "start": 0.817,
+      "marker": 0.822,
+      "end": 0.863,
+      "direction": 1,
+      "scale": 5,
+      "name": "Courbe du Garlaban"
+    },
+    {
+      "number": 14,
+      "start": 0.868,
+      "marker": 0.896,
+      "end": 0.903,
+      "direction": 0,
+      "scale": 3,
+      "name": "Virage de la Tour"
+    },
+    {
+      "number": 15,
+      "start": 0.907,
+      "marker": 0.912,
+      "end": 0.925,
+      "direction": 1,
+      "scale": 1,
+      "name": "Virage du Pont"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.245
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.575
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

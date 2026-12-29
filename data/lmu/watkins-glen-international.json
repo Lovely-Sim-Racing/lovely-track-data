@@ -1,0 +1,124 @@
+{
+  "name": "Watkins Glen International",
+  "trackId": "watkins glen international",
+  "country": "US",
+  "length": 5406,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.05,
+      "marker": 0.064,
+      "end": 0.082,
+      "direction": 1,
+      "scale": 3,
+      "name": "The 90"
+    },
+    {
+      "number": 2,
+      "start": 0.107,
+      "marker": 0.136,
+      "end": 0.153,
+      "direction": 1,
+      "scale": 6,
+      "name": "The Esses"
+    },
+    {
+      "number": 3,
+      "start": 0.16,
+      "marker": 0.18,
+      "end": 0.193,
+      "direction": 0,
+      "scale": 6,
+      "name": "The Esses"
+    },
+    {
+      "number": 4,
+      "start": 0.205,
+      "marker": 0.218,
+      "end": 0.249,
+      "direction": 1,
+      "scale": 6,
+      "name": "The Esses"
+    },
+    {
+      "start": 0.338,
+      "marker": 0.36,
+      "end": 0.379,
+      "name": "Inner Loop"
+    },
+    {
+      "number": 5,
+      "start": 0.381,
+      "marker": 0.425,
+      "end": 0.463,
+      "direction": 1,
+      "scale": 5,
+      "name": "Outer Loop"
+    },
+    {
+      "number": 6,
+      "start": 0.492,
+      "marker": 0.51,
+      "end": 0.542,
+      "direction": 0,
+      "scale": 4,
+      "name": "Chute"
+    },
+    {
+      "number": 7,
+      "start": 0.584,
+      "marker": 0.606,
+      "end": 0.636,
+      "direction": 1,
+      "scale": 3,
+      "name": "Toe"
+    },
+    {
+      "number": 8,
+      "start": 0.72,
+      "marker": 0.734,
+      "end": 0.757,
+      "direction": 1,
+      "scale": 3,
+      "name": "Heel"
+    },
+    {
+      "number": 9,
+      "start": 0.777,
+      "marker": 0.795,
+      "end": 0.817,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "number": 10,
+      "start": 0.851,
+      "marker": 0.872,
+      "end": 0.893,
+      "direction": 0,
+      "scale": 5
+    },
+    {
+      "number": 11,
+      "start": 0.905,
+      "marker": 0.924,
+      "end": 0.948,
+      "direction": 1,
+      "scale": 4
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.399
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.647
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

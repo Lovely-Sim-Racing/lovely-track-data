@@ -1,0 +1,137 @@
+{
+  "name": "Circuit Paul Ricard (1A)",
+  "trackId": "paul ricard - 1a",
+  "country": "FR",
+  "length": 5669,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.101,
+      "marker": 0.115,
+      "end": 0.129,
+      "direction": 0,
+      "scale": 6,
+      "name": "S de la Verrerie"
+    },
+    {
+      "number": 2,
+      "start": 0.136,
+      "marker": 0.144,
+      "end": 0.161,
+      "direction": 1,
+      "scale": 6,
+      "name": "S de la Verrerie"
+    },
+    {
+      "number": 3,
+      "start": 0.21,
+      "marker": 0.223,
+      "end": 0.229,
+      "direction": 1,
+      "scale": 4,
+      "name": "Virage de l'Hôtel"
+    },
+    {
+      "number": 4,
+      "start": 0.231,
+      "marker": 0.239,
+      "end": 0.249,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 5,
+      "start": 0.25,
+      "marker": 0.259,
+      "end": 0.272,
+      "direction": 1,
+      "scale": 1,
+      "name": "Virage du Camp"
+    },
+    {
+      "number": 6,
+      "start": 0.272,
+      "marker": 0.283,
+      "end": 0.305,
+      "direction": 1,
+      "scale": 4
+    },
+    {
+      "number": 7,
+      "start": 0.31,
+      "marker": 0.315,
+      "end": 0.336,
+      "direction": 0,
+      "scale": 5,
+      "name": "Virage de la Sainte-Beaume"
+    },
+    {
+      "number": 8,
+      "start": 0.647,
+      "marker": 0.666,
+      "end": 0.692,
+      "direction": 1,
+      "scale": 6,
+      "name": "Courbe de Signes"
+    },
+    {
+      "number": 9,
+      "start": 0.718,
+      "marker": 0.77,
+      "end": 0.791,
+      "direction": 1,
+      "scale": 4,
+      "name": "Double Droite du Beausset"
+    },
+    {
+      "number": 10,
+      "start": 0.798,
+      "marker": 0.828,
+      "end": 0.84,
+      "direction": 0,
+      "scale": 3,
+      "name": "Virage de Bendor"
+    },
+    {
+      "number": 11,
+      "start": 0.843,
+      "marker": 0.856,
+      "end": 0.891,
+      "direction": 1,
+      "scale": 6,
+      "name": "Courbe du Garlaban"
+    },
+    {
+      "number": 12,
+      "start": 0.897,
+      "marker": 0.924,
+      "end": 0.933,
+      "direction": 0,
+      "scale": 4,
+      "name": "Virage de la Tour"
+    },
+    {
+      "number": 13,
+      "start": 0.935,
+      "marker": 0.943,
+      "end": 0.954,
+      "direction": 1,
+      "scale": 1,
+      "name": "Virage du Pont"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.274
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.6
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}
