@@ -127,6 +127,27 @@ function Format-PrLinks($List) {
     return " " + (($List | ForEach-Object { "[#$($_.Number)]($($_.Url))" }) -join " ")
 }
 
+# One section: a line per track while that fits in a Discord field (1024 characters), otherwise a field per sim with its
+# count and its tracks on one line. All of a section's sims share 3600 characters (an embed holds 6000).
+function Get-SectionFields([string]$Title, $Entries) {
+    $all = ($Entries | ForEach-Object { "$($_.SimName) $dot $($_.Name)$(Format-PrLinks $_.Prs)" }) -join "`n"
+    if ($all.Length -le 1024) { return [ordered]@{ name = $Title; value = $all; inline = $false } }
+    $groups = @($Entries | Group-Object SimName | Sort-Object Name)
+    $max = [Math]::Min(1024, [Math]::Floor(3600 / $groups.Count))
+    foreach ($group in $groups) {
+        $links = Format-PrLinks @($group.Group | ForEach-Object { $_.Prs } | Sort-Object Number -Unique)
+        $names = ($group.Group | ForEach-Object { $_.Name }) -join ", "
+        $room = $max - $links.Length
+        if ($names.Length -gt $room) {
+            $cut = $names.Substring(0, $room - 3)
+            $comma = $cut.LastIndexOf(", ")
+            if ($comma -gt 0) { $cut = $cut.Substring(0, $comma) }
+            $names = "$cut, $ellipsis"
+        }
+        [ordered]@{ name = "$Title $dot $($group.Name) ($($group.Count))"; value = "$names$links"; inline = $false }
+    }
+}
+
 # Sort each change into the sections. A file the pit loss PR touched is a pit loss update; anything else a contributor
 # (or a direct commit) changed is a new track, a fix or a removal.
 $newLines = @(); $fixLines = @(); $removedLines = @(); $pitChanges = @(); $pitPrs = @()
@@ -136,7 +157,7 @@ foreach ($c in ($changes | Sort-Object SimName, Name)) {
     $other = @($touching | Where-Object { -not $_.PitLoss })
     if ($pit.Count -gt 0) { $pitChanges += $c; $pitPrs += $pit }
     if ($pit.Count -gt 0 -and $other.Count -eq 0) { continue }
-    $line = "$($c.SimName) $dot $($c.Name)$(Format-PrLinks $other)"
+    $line = [pscustomobject]@{ SimName = $c.SimName; Name = $c.Name; Prs = $other }
     switch ($c.Status) {
         "A" { $newLines += $line }
         "D" { $removedLines += $line }
@@ -147,10 +168,10 @@ foreach ($c in ($changes | Sort-Object SimName, Name)) {
 $fields = @()
 if ($newLines.Count -gt 0) {
     $title = if ($newLines.Count -eq 1) { "New track" } else { "New tracks" }
-    $fields += [ordered]@{ name = $title; value = (Limit-Text ($newLines -join "`n") 1024); inline = $false }
+    $fields += @(Get-SectionFields $title $newLines)
 }
 if ($fixLines.Count -gt 0) {
-    $fields += [ordered]@{ name = "Fixes"; value = (Limit-Text ($fixLines -join "`n") 1024); inline = $false }
+    $fields += @(Get-SectionFields "Fixes" $fixLines)
 }
 if ($pitChanges.Count -gt 0) {
     $bySim = $pitChanges | Group-Object SimName | Sort-Object Name
@@ -162,7 +183,7 @@ if ($pitChanges.Count -gt 0) {
     $fields += [ordered]@{ name = $title; value = $value; inline = $false }
 }
 if ($removedLines.Count -gt 0) {
-    $fields += [ordered]@{ name = "Removed"; value = (Limit-Text ($removedLines -join "`n") 1024); inline = $false }
+    $fields += @(Get-SectionFields "Removed" $removedLines)
 }
 $thanks = @($prs | Where-Object { $_.Fork -and -not $_.IsBot } | Sort-Object Login -Unique |
     ForEach-Object { "[$($_.Login)]($($_.Profile))" })
