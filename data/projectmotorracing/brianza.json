@@ -1,0 +1,121 @@
+{
+  "name": "Brianza (Monza)",
+  "trackId": "brianza",
+  "country": "IT",
+  "length": 5757,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.1,
+      "marker": 0.108,
+      "end": 0.11,
+      "direction": 1,
+      "scale": 1,
+      "name": "Variante del Rettifilo"
+    },
+    {
+      "number": 2,
+      "start": 0.111,
+      "marker": 0.115,
+      "end": 0.122,
+      "direction": 0,
+      "scale": 1,
+      "name": "Variante del Rettifilo"
+    },
+    {
+      "number": 3,
+      "start": 0.165,
+      "marker": 0.193,
+      "end": 0.242,
+      "direction": 1,
+      "scale": 6,
+      "name": "Curva Grande"
+    },
+    {
+      "number": 4,
+      "start": 0.31,
+      "marker": 0.317,
+      "end": 0.32,
+      "direction": 0,
+      "scale": 2,
+      "name": "Variante della Roggia"
+    },
+    {
+      "number": 5,
+      "start": 0.321,
+      "marker": 0.324,
+      "end": 0.332,
+      "direction": 1,
+      "scale": 3,
+      "name": "Variante della Roggia"
+    },
+    {
+      "number": 6,
+      "start": 0.372,
+      "marker": 0.389,
+      "end": 0.406,
+      "direction": 1,
+      "scale": 4,
+      "name": "Curve di Lesmo"
+    },
+    {
+      "number": 7,
+      "start": 0.434,
+      "marker": 0.444,
+      "end": 0.456,
+      "direction": 1,
+      "scale": 4,
+      "name": "Curve di Lesmo"
+    },
+    {
+      "number": 8,
+      "start": 0.62,
+      "marker": 0.629,
+      "end": 0.636,
+      "direction": 0,
+      "scale": 4,
+      "name": "Variante Ascari"
+    },
+    {
+      "number": 9,
+      "start": 0.638,
+      "marker": 0.647,
+      "end": 0.654,
+      "direction": 1,
+      "scale": 5,
+      "name": "Variante Ascari"
+    },
+    {
+      "number": 10,
+      "start": 0.656,
+      "marker": 0.664,
+      "end": 0.677,
+      "direction": 0,
+      "scale": 5,
+      "name": "Variante Ascari"
+    },
+    {
+      "number": 11,
+      "start": 0.825,
+      "marker": 0.842,
+      "end": 0.897,
+      "direction": 1,
+      "scale": 4,
+      "name": "Curva Parabolica"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.334
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.667
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

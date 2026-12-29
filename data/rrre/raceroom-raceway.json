@@ -1,0 +1,86 @@
+{
+  "name": "RaceRoom Raceway",
+  "trackId": "raceroom raceway",
+  "country": "DE",
+  "length": 3328,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.135,
+      "marker": 0.152,
+      "end": 0.16,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 2,
+      "start": 0.162,
+      "marker": 0.168,
+      "end": 0.192,
+      "direction": 1,
+      "scale": 4
+    },
+    {
+      "number": 3,
+      "start": 0.255,
+      "marker": 0.273,
+      "end": 0.284,
+      "direction": 0,
+      "scale": 5
+    },
+    {
+      "number": 4,
+      "start": 0.288,
+      "marker": 0.378,
+      "end": 0.406,
+      "direction": 1,
+      "scale": 3
+    },
+    {
+      "number": 5,
+      "start": 0.417,
+      "marker": 0.489,
+      "end": 0.522,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 6,
+      "start": 0.553,
+      "marker": 0.583,
+      "end": 0.643,
+      "direction": 1,
+      "scale": 4
+    },
+    {
+      "number": 7,
+      "start": 0.656,
+      "marker": 0.669,
+      "end": 0.686,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 8,
+      "start": 0.873,
+      "marker": 0.896,
+      "end": 0.925,
+      "direction": 1,
+      "scale": 2
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.238
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.687
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

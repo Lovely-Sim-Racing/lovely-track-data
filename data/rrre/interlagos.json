@@ -1,0 +1,156 @@
+{
+  "name": "Autódromo José Carlos Pace",
+  "trackId": "interlagos",
+  "country": "BR",
+  "length": 4225,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.047,
+      "marker": 0.067,
+      "end": 0.074,
+      "direction": 0,
+      "scale": 3,
+      "name": "Senna 'S'"
+    },
+    {
+      "number": 2,
+      "start": 0.08,
+      "marker": 0.086,
+      "end": 0.092,
+      "direction": 1,
+      "scale": 3,
+      "name": "Senna 'S'"
+    },
+    {
+      "number": 3,
+      "start": 0.097,
+      "marker": 0.128,
+      "end": 0.162,
+      "direction": 0,
+      "scale": 5,
+      "name": "Curva do Sol"
+    },
+    {
+      "number": 4,
+      "start": 0.295,
+      "marker": 0.31,
+      "end": 0.32,
+      "direction": 0,
+      "scale": 2,
+      "name": "Descida do Lago"
+    },
+    {
+      "number": 5,
+      "start": 0.336,
+      "marker": 0.355,
+      "end": 0.371,
+      "direction": 0,
+      "scale": 3,
+      "name": "Descida do Lago"
+    },
+    {
+      "number": 6,
+      "start": 0.444,
+      "marker": 0.452,
+      "end": 0.461,
+      "direction": 1,
+      "scale": 3,
+      "name": "Ferradura"
+    },
+    {
+      "number": 7,
+      "start": 0.473,
+      "marker": 0.482,
+      "end": 0.492,
+      "direction": 1,
+      "scale": 3,
+      "name": "Laranjinha"
+    },
+    {
+      "number": 8,
+      "start": 0.513,
+      "marker": 0.524,
+      "end": 0.534,
+      "direction": 1,
+      "scale": 1,
+      "name": "Esse"
+    },
+    {
+      "number": 9,
+      "start": 0.54,
+      "marker": 0.553,
+      "end": 0.571,
+      "direction": 0,
+      "scale": 2,
+      "name": "Pinheirinho"
+    },
+    {
+      "number": 10,
+      "start": 0.612,
+      "marker": 0.623,
+      "end": 0.632,
+      "direction": 1,
+      "scale": 1,
+      "name": "Bico de Pato"
+    },
+    {
+      "number": 11,
+      "start": 0.652,
+      "marker": 0.677,
+      "end": 0.695,
+      "direction": 0,
+      "scale": 3,
+      "name": "Mergulho"
+    },
+    {
+      "number": 12,
+      "start": 0.73,
+      "marker": 0.738,
+      "end": 0.747,
+      "direction": 0,
+      "scale": 2,
+      "name": "Junção"
+    },
+    {
+      "number": 13,
+      "start": 0.76,
+      "marker": 0.766,
+      "end": 0.775,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "number": 14,
+      "start": 0.818,
+      "marker": 0.834,
+      "end": 0.845,
+      "direction": 0,
+      "scale": 5,
+      "name": "Subida dos Boxes"
+    },
+    {
+      "number": 15,
+      "start": 0.896,
+      "marker": 0.922,
+      "end": 0.945,
+      "direction": 0,
+      "scale": 5,
+      "name": "Arquibancadas"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.277
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.655
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

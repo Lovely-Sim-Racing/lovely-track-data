@@ -1,0 +1,118 @@
+{
+  "name": "Sachsenring",
+  "trackId": "sachsenring",
+  "country": "DE",
+  "length": 3616,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.075,
+      "marker": 0.1,
+      "end": 0.117,
+      "direction": 1,
+      "scale": 1,
+      "name": "Coca-Cola-Kurve"
+    },
+    {
+      "number": 2,
+      "start": 0.121,
+      "marker": 0.158,
+      "end": 0.169,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "number": 3,
+      "start": 0.172,
+      "marker": 0.196,
+      "end": 0.23,
+      "direction": 1,
+      "scale": 2,
+      "name": "Omega-Kurve"
+    },
+    {
+      "start": 0.234,
+      "marker": 0.302,
+      "end": 0.329,
+      "direction": 0,
+      "scale": 2,
+      "name": "Kleine-Kuppe-Kurve"
+    },
+    {
+      "start": 0.352,
+      "marker": 0.378,
+      "end": 0.41,
+      "direction": 0,
+      "scale": 2,
+      "name": "Karthallen-Kurve"
+    },
+    {
+      "number": 8,
+      "start": 0.451,
+      "marker": 0.467,
+      "end": 0.503,
+      "direction": 0,
+      "scale": 4,
+      "name": "Volkswagen-Kurve"
+    },
+    {
+      "number": 9,
+      "start": 0.521,
+      "marker": 0.535,
+      "end": 0.548,
+      "direction": 0,
+      "scale": 5,
+      "name": "Große-Kuppe-Kurve"
+    },
+    {
+      "number": 10,
+      "start": 0.552,
+      "marker": 0.577,
+      "end": 0.605,
+      "direction": 0,
+      "scale": 5,
+      "name": "Nordkurve"
+    },
+    {
+      "number": 11,
+      "start": 0.618,
+      "marker": 0.636,
+      "end": 0.665,
+      "direction": 1,
+      "scale": 5,
+      "name": "Ralf-Waldmann-Kurve"
+    },
+    {
+      "number": 12,
+      "start": 0.749,
+      "marker": 0.78,
+      "end": 0.824,
+      "direction": 0,
+      "scale": 4,
+      "name": "Sachsenkurve"
+    },
+    {
+      "number": 13,
+      "start": 0.861,
+      "marker": 0.882,
+      "end": 0.912,
+      "direction": 0,
+      "scale": 3,
+      "name": "Queckenberg-Kurve"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.255
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.603
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

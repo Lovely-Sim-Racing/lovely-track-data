@@ -1,0 +1,134 @@
+{
+  "name": "Circuit Zandvoort (Reverse)",
+  "trackId": "zandvoort reverse",
+  "country": "NL",
+  "length": 4258,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.085,
+      "marker": 0.117,
+      "end": 0.147,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "number": 2,
+      "start": 0.163,
+      "marker": 0.174,
+      "end": 0.185,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 3,
+      "start": 0.242,
+      "marker": 0.252,
+      "end": 0.266,
+      "direction": 1,
+      "scale": 1
+    },
+    {
+      "number": 4,
+      "start": 0.269,
+      "marker": 0.272,
+      "end": 0.275,
+      "direction": 0,
+      "scale": 2
+    },
+    {
+      "number": 5,
+      "start": 0.394,
+      "marker": 0.406,
+      "end": 0.442,
+      "direction": 1,
+      "scale": 1
+    },
+    {
+      "number": 6,
+      "start": 0.449,
+      "marker": 0.469,
+      "end": 0.476,
+      "direction": 0,
+      "scale": 2
+    },
+    {
+      "number": 7,
+      "start": 0.519,
+      "marker": 0.523,
+      "end": 0.528,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 8,
+      "start": 0.575,
+      "marker": 0.6,
+      "end": 0.628,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 9,
+      "start": 0.654,
+      "marker": 0.664,
+      "end": 0.674,
+      "direction": 0,
+      "scale": 5
+    },
+    {
+      "number": 10,
+      "start": 0.686,
+      "marker": 0.703,
+      "end": 0.723,
+      "direction": 1,
+      "scale": 4
+    },
+    {
+      "number": 11,
+      "start": 0.734,
+      "marker": 0.742,
+      "end": 0.751,
+      "direction": 0,
+      "scale": 5
+    },
+    {
+      "number": 12,
+      "start": 0.786,
+      "marker": 0.799,
+      "end": 0.812,
+      "direction": 1,
+      "scale": 1
+    },
+    {
+      "number": 13,
+      "start": 0.827,
+      "marker": 0.836,
+      "end": 0.841,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 14,
+      "start": 0.895,
+      "marker": 0.91,
+      "end": 0.926,
+      "direction": 0,
+      "scale": 1
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.303
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.65
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

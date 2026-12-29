@@ -275,6 +275,11 @@
         "path": "f12025/abu-dhabi.json"
       },
       {
+        "trackName": "Red Bull Ring (Reverse)",
+        "trackId": "austria reverse",
+        "path": "f12025/austria-reverse.json"
+      },
+      {
         "trackName": "Red Bull Ring",
         "trackId": "austria",
         "path": "f12025/austria.json"
@@ -365,6 +370,11 @@
         "path": "f12025/shanghai.json"
       },
       {
+        "trackName": "Silverstone Circuit (Reverse)",
+        "trackId": "silverstone reverse",
+        "path": "f12025/silverstone-reverse.json"
+      },
+      {
         "trackName": "Silverstone Circuit",
         "trackId": "silverstone",
         "path": "f12025/silverstone.json"
@@ -388,6 +398,11 @@
         "trackName": "Circuit of the Americas",
         "trackId": "texas",
         "path": "f12025/texas.json"
+      },
+      {
+        "trackName": "Circuit Zandvoort (Reverse)",
+        "trackId": "zandvoort reverse",
+        "path": "f12025/zandvoort-reverse.json"
       },
       {
         "trackName": "Circuit Zandvoort",
@@ -1247,6 +1262,115 @@
         "trackName": "WeatherTech Raceway Laguna Seca",
         "trackId": "weathertech raceway laguna seca",
         "path": "lmu/weathertech-raceway-laguna-seca.json"
+      }
+    ],
+    "projectmotorracing": [
+      {
+        "trackName": "Brianza (Monza)",
+        "trackId": "brianza",
+        "path": "projectmotorracing/brianza.json"
+      },
+      {
+        "trackName": "Daytona International Speedway",
+        "trackId": "daytona",
+        "path": "projectmotorracing/daytona.json"
+      },
+      {
+        "trackName": "Northampton (Silverstone)",
+        "trackId": "northampton",
+        "path": "projectmotorracing/northampton.json"
+      }
+    ],
+    "rrre": [
+      {
+        "trackName": "Mount Panorama Circuit",
+        "trackId": "bathurst circuit",
+        "path": "rrre/bathurst-circuit.json"
+      },
+      {
+        "trackName": "Bilster Berg",
+        "trackId": "bilster berg",
+        "path": "rrre/bilster-berg.json"
+      },
+      {
+        "trackName": "Circuit de Spa-Francorchamps",
+        "trackId": "circuit de spa-francorchamps",
+        "path": "rrre/circuit-de-spa-francorchamps.json"
+      },
+      {
+        "trackName": "Circuit Zolder",
+        "trackId": "circuit zolder",
+        "path": "rrre/circuit-zolder.json"
+      },
+      {
+        "trackName": "Daytona International Speedway",
+        "trackId": "daytona international speedway",
+        "path": "rrre/daytona-international-speedway.json"
+      },
+      {
+        "trackName": "Hockenheimring",
+        "trackId": "hockenheimring",
+        "path": "rrre/hockenheimring.json"
+      },
+      {
+        "trackName": "Autodromo Enzo e Dino Ferrari",
+        "trackId": "imola",
+        "path": "rrre/imola.json"
+      },
+      {
+        "trackName": "Indianapolis Motor Speedway",
+        "trackId": "indianapolis motor speedway",
+        "path": "rrre/indianapolis-motor-speedway.json"
+      },
+      {
+        "trackName": "Autódromo José Carlos Pace",
+        "trackId": "interlagos",
+        "path": "rrre/interlagos.json"
+      },
+      {
+        "trackName": "Circuito da Guia",
+        "trackId": "macau",
+        "path": "rrre/macau.json"
+      },
+      {
+        "trackName": "Autodromo Nazionale Monza",
+        "trackId": "monza circuit",
+        "path": "rrre/monza-circuit.json"
+      },
+      {
+        "trackName": "Nürburgring Nordschleife",
+        "trackId": "nordschleife",
+        "path": "rrre/nordschleife.json"
+      },
+      {
+        "trackName": "Norisring",
+        "trackId": "norisring",
+        "path": "rrre/norisring.json"
+      },
+      {
+        "trackName": "Nürburgring",
+        "trackId": "nurburgring",
+        "path": "rrre/nurburgring.json"
+      },
+      {
+        "trackName": "Autódromo Internacional do Algarve",
+        "trackId": "portimao circuit",
+        "path": "rrre/portimao-circuit.json"
+      },
+      {
+        "trackName": "RaceRoom Raceway",
+        "trackId": "raceroom raceway",
+        "path": "rrre/raceroom-raceway.json"
+      },
+      {
+        "trackName": "Sachsenring",
+        "trackId": "sachsenring",
+        "path": "rrre/sachsenring.json"
+      },
+      {
+        "trackName": "WeatherTech Raceway Laguna Seca",
+        "trackId": "weathertech raceway laguna seca",
+        "path": "rrre/weathertech-raceway-laguna-seca.json"
       }
     ]
   }

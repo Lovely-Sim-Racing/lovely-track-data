@@ -1,0 +1,145 @@
+{
+  "name": "Circuit Zolder",
+  "trackId": "circuit zolder",
+  "country": "BE",
+  "length": 3973,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.047,
+      "marker": 0.074,
+      "end": 0.1,
+      "direction": 0,
+      "scale": 4,
+      "name": "Earste"
+    },
+    {
+      "number": 2,
+      "start": 0.126,
+      "marker": 0.154,
+      "end": 0.174,
+      "direction": 1,
+      "scale": 3,
+      "name": "Sterrenwachtbocht"
+    },
+    {
+      "number": 3,
+      "start": 0.177,
+      "marker": 0.199,
+      "end": 0.235,
+      "direction": 1,
+      "scale": 3,
+      "name": "Kanaalbocht"
+    },
+    {
+      "number": 4,
+      "start": 0.256,
+      "marker": 0.284,
+      "end": 0.308,
+      "direction": 1,
+      "scale": 5,
+      "name": "Lucien Bianchibocht"
+    },
+    {
+      "number": 5,
+      "start": 0.425,
+      "marker": 0.435,
+      "end": 0.442,
+      "direction": 0,
+      "scale": 3,
+      "name": "Kleine Chicane"
+    },
+    {
+      "start": 0.444,
+      "marker": 0.45,
+      "end": 0.457,
+      "direction": 1,
+      "scale": 5,
+      "name": "Kleine Chicane"
+    },
+    {
+      "number": 6,
+      "start": 0.505,
+      "marker": 0.521,
+      "end": 0.557,
+      "direction": 0,
+      "scale": 6,
+      "name": "Sacramentshelling"
+    },
+    {
+      "number": 7,
+      "start": 0.565,
+      "marker": 0.577,
+      "end": 0.581,
+      "direction": 1,
+      "scale": 2,
+      "name": "Villeneuve Chicane"
+    },
+    {
+      "start": 0.582,
+      "marker": 0.589,
+      "end": 0.593,
+      "direction": 0,
+      "scale": 2,
+      "name": "Villeneuve Chicane"
+    },
+    {
+      "start": 0.594,
+      "marker": 0.601,
+      "end": 0.615,
+      "direction": 1,
+      "scale": 3,
+      "name": "Villeneuve Chicane"
+    },
+    {
+      "number": 8,
+      "start": 0.618,
+      "marker": 0.64,
+      "end": 0.668,
+      "direction": 1,
+      "scale": 3,
+      "name": "Terlamenbocht"
+    },
+    {
+      "number": 9,
+      "start": 0.747,
+      "marker": 0.76,
+      "end": 0.771,
+      "direction": 1,
+      "scale": 1,
+      "name": "Bolderbergbocht"
+    },
+    {
+      "number": 10,
+      "start": 0.773,
+      "marker": 0.776,
+      "end": 0.79,
+      "direction": 0,
+      "scale": 5,
+      "name": "Jochen Rindtbocht"
+    },
+    {
+      "number": 11,
+      "start": 0.892,
+      "marker": 0.901,
+      "end": 0.935,
+      "direction": 1,
+      "scale": 6,
+      "name": "Jacky Ickxbocht"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.325
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.667
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

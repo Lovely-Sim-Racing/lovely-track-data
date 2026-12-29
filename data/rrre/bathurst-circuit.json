@@ -1,0 +1,225 @@
+{
+  "name": "Mount Panorama Circuit",
+  "trackId": "bathurst circuit",
+  "country": "AU",
+  "length": 6146,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.028,
+      "marker": 0.037,
+      "end": 0.048,
+      "direction": 0,
+      "scale": 3,
+      "name": "Hell Corner"
+    },
+    {
+      "number": 2,
+      "start": 0.207,
+      "marker": 0.219,
+      "end": 0.242,
+      "direction": 1,
+      "scale": 4,
+      "name": "Griffins Bend"
+    },
+    {
+      "number": 3,
+      "start": 0.27,
+      "marker": 0.283,
+      "end": 0.291,
+      "direction": 0,
+      "scale": 1,
+      "name": "The Cutting"
+    },
+    {
+      "number": 4,
+      "start": 0.291,
+      "marker": 0.3,
+      "end": 0.309,
+      "direction": 0,
+      "scale": 1,
+      "name": "The Cutting"
+    },
+    {
+      "number": 5,
+      "start": 0.312,
+      "marker": 0.322,
+      "end": 0.337,
+      "direction": 1,
+      "scale": 5,
+      "name": "Quarry Corner"
+    },
+    {
+      "number": 6,
+      "start": 0.34,
+      "marker": 0.352,
+      "end": 0.361,
+      "direction": 1,
+      "scale": 5,
+      "name": "Reid Park"
+    },
+    {
+      "number": 7,
+      "start": 0.364,
+      "marker": 0.368,
+      "end": 0.376,
+      "direction": 0,
+      "scale": 6,
+      "name": "Reid Park"
+    },
+    {
+      "number": 8,
+      "start": 0.378,
+      "marker": 0.395,
+      "end": 0.405,
+      "direction": 0,
+      "scale": 5,
+      "name": "Sulman Park"
+    },
+    {
+      "number": 9,
+      "start": 0.405,
+      "marker": 0.415,
+      "end": 0.427,
+      "direction": 0,
+      "scale": 5,
+      "name": "Sulman Park"
+    },
+    {
+      "number": 10,
+      "start": 0.446,
+      "marker": 0.456,
+      "end": 0.478,
+      "direction": 0,
+      "scale": 5,
+      "name": "McPhillamy Park"
+    },
+    {
+      "number": 11,
+      "start": 0.501,
+      "marker": 0.511,
+      "end": 0.514,
+      "direction": 1,
+      "scale": 6,
+      "name": "Brock's Skyline"
+    },
+    {
+      "number": 12,
+      "start": 0.517,
+      "marker": 0.522,
+      "end": 0.525,
+      "direction": 0,
+      "scale": 5,
+      "name": "The Esses"
+    },
+    {
+      "number": 13,
+      "start": 0.527,
+      "marker": 0.533,
+      "end": 0.539,
+      "direction": 1,
+      "scale": 3,
+      "name": "The Esses"
+    },
+    {
+      "number": 14,
+      "start": 0.54,
+      "marker": 0.545,
+      "end": 0.548,
+      "direction": 0,
+      "scale": 2,
+      "name": "The Dipper"
+    },
+    {
+      "number": 15,
+      "start": 0.549,
+      "marker": 0.553,
+      "end": 0.56,
+      "direction": 1,
+      "scale": 4
+    },
+    {
+      "number": 16,
+      "start": 0.564,
+      "marker": 0.57,
+      "end": 0.574,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 17,
+      "start": 0.576,
+      "marker": 0.583,
+      "end": 0.592,
+      "direction": 1,
+      "scale": 5
+    },
+    {
+      "number": 18,
+      "start": 0.595,
+      "marker": 0.605,
+      "end": 0.614,
+      "direction": 0,
+      "scale": 1,
+      "name": "Forrest's Elbow"
+    },
+    {
+      "number": 19,
+      "start": 0.633,
+      "marker": 0.639,
+      "end": 0.647,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 20,
+      "start": 0.81,
+      "marker": 0.819,
+      "end": 0.833,
+      "direction": 1,
+      "scale": 6,
+      "name": "The Chase"
+    },
+    {
+      "number": 21,
+      "start": 0.856,
+      "marker": 0.865,
+      "end": 0.872,
+      "direction": 0,
+      "scale": 3,
+      "name": "The Chase"
+    },
+    {
+      "number": 22,
+      "start": 0.874,
+      "marker": 0.878,
+      "end": 0.894,
+      "direction": 1,
+      "scale": 5,
+      "name": "The Chase"
+    },
+    {
+      "number": 23,
+      "start": 0.948,
+      "marker": 0.956,
+      "end": 0.967,
+      "direction": 0,
+      "scale": 3,
+      "name": "Murray's Corner"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.274
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.565
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

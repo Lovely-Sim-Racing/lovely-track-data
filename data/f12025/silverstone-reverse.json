@@ -1,0 +1,184 @@
+{
+  "name": "Silverstone Circuit (Reverse)",
+  "trackId": "silverstone reverse",
+  "country": "GB",
+  "length": 5890,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.059,
+      "marker": 0.061,
+      "end": 0.064,
+      "direction": 0,
+      "scale": 2,
+      "name": "Club"
+    },
+    {
+      "number": 2,
+      "start": 0.088,
+      "marker": 0.091,
+      "end": 0.096,
+      "direction": 0,
+      "scale": 2,
+      "name": "Vale Chicane"
+    },
+    {
+      "number": 3,
+      "start": 0.1,
+      "marker": 0.104,
+      "end": 0.107,
+      "direction": 1,
+      "scale": 2,
+      "name": "Vale Chicane"
+    },
+    {
+      "number": 4,
+      "start": 0.166,
+      "marker": 0.181,
+      "end": 0.197,
+      "direction": 0,
+      "scale": 3,
+      "name": "Stowe"
+    },
+    {
+      "number": 5,
+      "start": 0.325,
+      "marker": 0.33,
+      "end": 0.336,
+      "direction": 1,
+      "scale": 5,
+      "name": "Chapel Curve"
+    },
+    {
+      "number": 6,
+      "start": 0.348,
+      "marker": 0.356,
+      "end": 0.369,
+      "direction": 0,
+      "scale": 3,
+      "name": "Becketts"
+    },
+    {
+      "number": 7,
+      "start": 0.375,
+      "marker": 0.381,
+      "end": 0.393,
+      "direction": 1,
+      "scale": 3,
+      "name": "Becketts"
+    },
+    {
+      "number": 8,
+      "start": 0.405,
+      "marker": 0.41,
+      "end": 0.415,
+      "direction": 0,
+      "scale": 3,
+      "name": "Maggots"
+    },
+    {
+      "number": 9,
+      "start": 0.419,
+      "marker": 0.426,
+      "end": 0.432,
+      "direction": 1,
+      "scale": 5,
+      "name": "Maggots"
+    },
+    {
+      "number": 10,
+      "start": 0.502,
+      "marker": 0.517,
+      "end": 0.526,
+      "direction": 0,
+      "scale": 2,
+      "name": "Copse"
+    },
+    {
+      "number": 11,
+      "start": 0.595,
+      "marker": 0.606,
+      "end": 0.632,
+      "direction": 0,
+      "scale": 4,
+      "name": "Woodcote"
+    },
+    {
+      "number": 12,
+      "start": 0.653,
+      "marker": 0.665,
+      "end": 0.686,
+      "direction": 0,
+      "scale": 1,
+      "name": "Luffield"
+    },
+    {
+      "number": 13,
+      "start": 0.696,
+      "marker": 0.704,
+      "end": 0.718,
+      "direction": 1,
+      "scale": 3,
+      "name": "Brooklands"
+    },
+    {
+      "number": 14,
+      "start": 0.826,
+      "marker": 0.829,
+      "end": 0.833,
+      "direction": 1,
+      "scale": 3,
+      "name": "Aintree"
+    },
+    {
+      "number": 15,
+      "start": 0.859,
+      "marker": 0.862,
+      "end": 0.869,
+      "direction": 1,
+      "scale": 2,
+      "name": "The Loop"
+    },
+    {
+      "number": 16,
+      "start": 0.885,
+      "marker": 0.889,
+      "end": 0.894,
+      "direction": 0,
+      "scale": 2,
+      "name": "Village"
+    },
+    {
+      "number": 17,
+      "start": 0.924,
+      "marker": 0.937,
+      "end": 0.945,
+      "direction": 1,
+      "scale": 4,
+      "name": "Farm Curve"
+    },
+    {
+      "number": 18,
+      "start": 0.96,
+      "marker": 0.972,
+      "end": 0.977,
+      "direction": 0,
+      "scale": 3,
+      "name": "Abbey"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.315
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.736
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "name": "Autódromo Internacional do Algarve",
+  "trackId": "portimao circuit",
+  "country": "PT",
+  "length": 4592,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.07,
+      "marker": 0.091,
+      "end": 0.105,
+      "direction": 1,
+      "scale": 1,
+      "name": "Primeira"
+    },
+    {
+      "number": 2,
+      "start": 0.108,
+      "marker": 0.121,
+      "end": 0.133,
+      "direction": 1,
+      "scale": 1
+    },
+    {
+      "number": 3,
+      "start": 0.143,
+      "marker": 0.157,
+      "end": 0.17,
+      "direction": 1,
+      "scale": 1,
+      "name": "Lagos"
+    },
+    {
+      "number": 4,
+      "start": 0.171,
+      "marker": 0.182,
+      "end": 0.208,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "number": 5,
+      "start": 0.301,
+      "marker": 0.314,
+      "end": 0.327,
+      "direction": 0,
+      "scale": 1,
+      "name": "Torre Vip"
+    },
+    {
+      "number": 6,
+      "start": 0.351,
+      "marker": 0.369,
+      "end": 0.382,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 7,
+      "start": 0.395,
+      "marker": 0.418,
+      "end": 0.432,
+      "direction": 1,
+      "scale": 2
+    },
+    {
+      "number": 8,
+      "start": 0.434,
+      "marker": 0.446,
+      "end": 0.464,
+      "direction": 1,
+      "scale": 2,
+      "name": "Samsung"
+    },
+    {
+      "number": 9,
+      "start": 0.502,
+      "marker": 0.53,
+      "end": 0.55,
+      "direction": 0,
+      "scale": 5,
+      "name": "Craig Jones"
+    },
+    {
+      "number": 10,
+      "start": 0.56,
+      "marker": 0.581,
+      "end": 0.59,
+      "direction": 1,
+      "scale": 3,
+      "name": "Portimão"
+    },
+    {
+      "number": 11,
+      "start": 0.591,
+      "marker": 0.601,
+      "end": 0.614,
+      "direction": 1,
+      "scale": 3,
+      "name": "Portimão"
+    },
+    {
+      "number": 12,
+      "start": 0.618,
+      "marker": 0.639,
+      "end": 0.664,
+      "direction": 0,
+      "scale": 5
+    },
+    {
+      "number": 13,
+      "start": 0.671,
+      "marker": 0.691,
+      "end": 0.711,
+      "direction": 0,
+      "scale": 1
+    },
+    {
+      "number": 14,
+      "start": 0.714,
+      "marker": 0.738,
+      "end": 0.775,
+      "direction": 1,
+      "scale": 3,
+      "name": "Sagres"
+    },
+    {
+      "number": 15,
+      "start": 0.795,
+      "marker": 0.828,
+      "end": 0.882,
+      "direction": 1,
+      "scale": 5,
+      "name": "Galp"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.244
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.512
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

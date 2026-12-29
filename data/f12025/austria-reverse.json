@@ -1,0 +1,109 @@
+{
+  "name": "Red Bull Ring (Reverse)",
+  "trackId": "austria reverse",
+  "country": "AT",
+  "length": 4323,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.069,
+      "marker": 0.073,
+      "end": 0.076,
+      "direction": 0,
+      "scale": 2,
+      "name": "Red Bull Mobile"
+    },
+    {
+      "number": 2,
+      "start": 0.11,
+      "marker": 0.12,
+      "end": 0.132,
+      "direction": 0,
+      "scale": 3,
+      "name": "Rindt"
+    },
+    {
+      "number": 3,
+      "start": 0.233,
+      "marker": 0.249,
+      "end": 0.274,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "number": 4,
+      "start": 0.274,
+      "marker": 0.292,
+      "end": 0.31,
+      "direction": 1,
+      "scale": 3,
+      "name": "Würth"
+    },
+    {
+      "number": 5,
+      "start": 0.344,
+      "marker": 0.364,
+      "end": 0.385,
+      "direction": 1,
+      "scale": 3,
+      "name": "Rauch"
+    },
+    {
+      "number": 6,
+      "start": 0.421,
+      "marker": 0.442,
+      "end": 0.472,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "number": 7,
+      "start": 0.478,
+      "marker": 0.485,
+      "end": 0.493,
+      "direction": 0,
+      "scale": 2,
+      "name": "Schlossgold"
+    },
+    {
+      "number": 8,
+      "start": 0.673,
+      "marker": 0.675,
+      "end": 0.679,
+      "direction": 0,
+      "scale": 1,
+      "name": "Remus"
+    },
+    {
+      "number": 9,
+      "start": 0.722,
+      "marker": 0.744,
+      "end": 0.762,
+      "direction": 1,
+      "scale": 6
+    },
+    {
+      "number": 10,
+      "start": 0.891,
+      "marker": 0.893,
+      "end": 0.896,
+      "direction": 0,
+      "scale": 2,
+      "name": "Niki Lauda Curve"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.32
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.721
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

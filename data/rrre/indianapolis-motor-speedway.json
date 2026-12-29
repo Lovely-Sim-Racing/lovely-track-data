@@ -1,0 +1,126 @@
+{
+  "name": "Indianapolis Motor Speedway",
+  "trackId": "indianapolis motor speedway",
+  "country": "US",
+  "length": 3997,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.149,
+      "marker": 0.164,
+      "end": 0.171,
+      "direction": 1,
+      "scale": 1
+    },
+    {
+      "number": 2,
+      "start": 0.173,
+      "marker": 0.185,
+      "end": 0.201,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 3,
+      "start": 0.204,
+      "marker": 0.226,
+      "end": 0.243,
+      "direction": 1,
+      "scale": 3
+    },
+    {
+      "number": 4,
+      "start": 0.245,
+      "marker": 0.26,
+      "end": 0.285,
+      "direction": 1,
+      "scale": 3
+    },
+    {
+      "number": 5,
+      "start": 0.3,
+      "marker": 0.317,
+      "end": 0.336,
+      "direction": 1,
+      "scale": 3
+    },
+    {
+      "number": 6,
+      "start": 0.345,
+      "marker": 0.374,
+      "end": 0.403,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 7,
+      "start": 0.405,
+      "marker": 0.417,
+      "end": 0.445,
+      "direction": 1,
+      "scale": 3
+    },
+    {
+      "number": 8,
+      "start": 0.552,
+      "marker": 0.57,
+      "end": 0.591,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "number": 9,
+      "start": 0.594,
+      "marker": 0.603,
+      "end": 0.615,
+      "direction": 1,
+      "scale": 4
+    },
+    {
+      "number": 10,
+      "start": 0.617,
+      "marker": 0.628,
+      "end": 0.64,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "number": 11,
+      "start": 0.643,
+      "marker": 0.655,
+      "end": 0.686,
+      "direction": 1,
+      "scale": 3
+    },
+    {
+      "number": 12,
+      "start": 0.703,
+      "marker": 0.736,
+      "end": 0.776,
+      "direction": 1,
+      "scale": 6
+    },
+    {
+      "number": 13,
+      "start": 0.822,
+      "marker": 0.883,
+      "end": 0.927,
+      "direction": 1,
+      "scale": 6
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.484
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.799
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

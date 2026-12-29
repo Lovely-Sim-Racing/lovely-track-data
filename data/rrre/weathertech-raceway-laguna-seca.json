@@ -1,0 +1,111 @@
+{
+  "name": "WeatherTech Raceway Laguna Seca",
+  "trackId": "weathertech raceway laguna seca",
+  "country": "US",
+  "length": 3557,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.042,
+      "marker": 0.057,
+      "end": 0.074,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 2,
+      "start": 0.101,
+      "marker": 0.129,
+      "end": 0.16,
+      "direction": 0,
+      "scale": 1,
+      "name": "Andretti Hairpin"
+    },
+    {
+      "number": 3,
+      "start": 0.168,
+      "marker": 0.214,
+      "end": 0.237,
+      "direction": 1,
+      "scale": 4
+    },
+    {
+      "number": 4,
+      "start": 0.265,
+      "marker": 0.286,
+      "end": 0.325,
+      "direction": 1,
+      "scale": 4
+    },
+    {
+      "number": 5,
+      "start": 0.4,
+      "marker": 0.42,
+      "end": 0.457,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "number": 6,
+      "start": 0.518,
+      "marker": 0.535,
+      "end": 0.585,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "number": 7,
+      "start": 0.641,
+      "marker": 0.651,
+      "end": 0.661,
+      "scale": 6
+    },
+    {
+      "number": 8,
+      "start": 0.666,
+      "marker": 0.68,
+      "end": 0.714,
+      "direction": 0,
+      "scale": 1,
+      "name": "The Corkscrew"
+    },
+    {
+      "number": 9,
+      "start": 0.718,
+      "marker": 0.751,
+      "end": 0.788,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "number": 10,
+      "start": 0.799,
+      "marker": 0.828,
+      "end": 0.855,
+      "direction": 1,
+      "scale": 4
+    },
+    {
+      "number": 11,
+      "start": 0.892,
+      "marker": 0.907,
+      "end": 0.924,
+      "direction": 0,
+      "scale": 1
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.336
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.711
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

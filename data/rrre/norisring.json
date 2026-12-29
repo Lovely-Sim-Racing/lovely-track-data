@@ -1,0 +1,90 @@
+{
+  "name": "Norisring",
+  "trackId": "norisring",
+  "country": "DE",
+  "length": 2172,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.107,
+      "marker": 0.147,
+      "end": 0.187,
+      "direction": 1,
+      "scale": 6
+    },
+    {
+      "number": 2,
+      "start": 0.202,
+      "marker": 0.223,
+      "end": 0.258,
+      "direction": 0,
+      "scale": 1,
+      "name": "Grundig-Kehre"
+    },
+    {
+      "number": 3,
+      "start": 0.3,
+      "marker": 0.325,
+      "end": 0.338,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 4,
+      "start": 0.38,
+      "marker": 0.412,
+      "end": 0.427,
+      "direction": 1,
+      "scale": 2,
+      "name": "Schöller-S"
+    },
+    {
+      "number": 5,
+      "start": 0.43,
+      "marker": 0.448,
+      "end": 0.492,
+      "direction": 0,
+      "scale": 3,
+      "name": "Schöller-S"
+    },
+    {
+      "number": 6,
+      "start": 0.621,
+      "marker": 0.654,
+      "end": 0.67,
+      "direction": 1,
+      "scale": 6
+    },
+    {
+      "number": 7,
+      "start": 0.703,
+      "marker": 0.732,
+      "end": 0.79,
+      "direction": 0,
+      "scale": 1,
+      "name": "Dutzendteich-Kehre"
+    },
+    {
+      "number": 8,
+      "start": 0.8,
+      "marker": 0.845,
+      "end": 0.887,
+      "direction": 0,
+      "scale": 1
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.325
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.638
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

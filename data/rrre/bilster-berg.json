@@ -1,0 +1,193 @@
+{
+  "name": "Bilster Berg",
+  "trackId": "bilster berg",
+  "country": "DE",
+  "length": 4139,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.037,
+      "marker": 0.054,
+      "end": 0.063,
+      "direction": 1,
+      "scale": 1,
+      "name": "Kugelkopf"
+    },
+    {
+      "number": 2,
+      "start": 0.066,
+      "marker": 0.069,
+      "end": 0.085,
+      "direction": 0,
+      "scale": 4,
+      "name": "Fledermaushügel"
+    },
+    {
+      "number": 3,
+      "start": 0.094,
+      "marker": 0.11,
+      "end": 0.123,
+      "direction": 1,
+      "scale": 4,
+      "name": "Pumpenhaus"
+    },
+    {
+      "number": 4,
+      "start": 0.125,
+      "marker": 0.131,
+      "end": 0.16,
+      "direction": 0,
+      "scale": 4,
+      "name": "Munitionsfeld"
+    },
+    {
+      "number": 5,
+      "start": 0.183,
+      "marker": 0.192,
+      "end": 0.206,
+      "direction": 1,
+      "scale": 3,
+      "name": "Jägerbuche"
+    },
+    {
+      "number": 6,
+      "start": 0.208,
+      "marker": 0.213,
+      "end": 0.227,
+      "direction": 0,
+      "scale": 4,
+      "name": "Driburger Lichtung"
+    },
+    {
+      "number": 7,
+      "start": 0.229,
+      "marker": 0.236,
+      "end": 0.25,
+      "direction": 1,
+      "scale": 5,
+      "name": "Hermannsschneise"
+    },
+    {
+      "number": 8,
+      "start": 0.255,
+      "marker": 0.27,
+      "end": 0.292,
+      "direction": 1,
+      "scale": 5,
+      "name": "Sauwechsel"
+    },
+    {
+      "number": 9,
+      "start": 0.297,
+      "marker": 0.315,
+      "end": 0.328,
+      "direction": 0,
+      "scale": 3,
+      "name": "Telegrafenbogen"
+    },
+    {
+      "number": 10,
+      "start": 0.331,
+      "marker": 0.349,
+      "end": 0.353,
+      "direction": 1,
+      "scale": 5,
+      "name": "Kommandatur"
+    },
+    {
+      "number": 11,
+      "start": 0.355,
+      "marker": 0.378,
+      "end": 0.39,
+      "direction": 0,
+      "scale": 2,
+      "name": "Mausefalle"
+    },
+    {
+      "number": 12,
+      "start": 0.392,
+      "marker": 0.405,
+      "end": 0.425,
+      "direction": 0,
+      "scale": 2,
+      "name": "Steilwand"
+    },
+    {
+      "number": 13,
+      "start": 0.428,
+      "marker": 0.432,
+      "end": 0.478,
+      "direction": 1,
+      "scale": 5,
+      "name": "Bilster Kuppe"
+    },
+    {
+      "number": 14,
+      "start": 0.489,
+      "marker": 0.517,
+      "end": 0.527,
+      "direction": 0,
+      "scale": 4,
+      "name": "Hochsitz"
+    },
+    {
+      "number": 15,
+      "start": 0.529,
+      "marker": 0.537,
+      "end": 0.541,
+      "direction": 1,
+      "scale": 4,
+      "name": "Clubhaus-S"
+    },
+    {
+      "number": 16,
+      "start": 0.543,
+      "marker": 0.549,
+      "end": 0.563,
+      "direction": 0,
+      "scale": 5,
+      "name": "Clubhaus-S"
+    },
+    {
+      "number": 17,
+      "start": 0.692,
+      "marker": 0.716,
+      "end": 0.772,
+      "direction": 0,
+      "scale": 5,
+      "name": "Mutkurve"
+    },
+    {
+      "number": 18,
+      "start": 0.846,
+      "marker": 0.864,
+      "end": 0.866,
+      "direction": 1,
+      "scale": 6,
+      "name": "Hügelgrab"
+    },
+    {
+      "number": 19,
+      "start": 0.869,
+      "marker": 0.906,
+      "end": 0.927,
+      "direction": 0,
+      "scale": 2,
+      "name": "Oeynhausen-Kehre"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.293
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.626
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

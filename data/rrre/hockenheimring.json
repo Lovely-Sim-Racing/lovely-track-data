@@ -1,0 +1,118 @@
+{
+  "name": "Hockenheimring",
+  "trackId": "hockenheimring",
+  "country": "DE",
+  "length": 4525,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.043,
+      "marker": 0.057,
+      "end": 0.079,
+      "direction": 1,
+      "scale": 5,
+      "name": "Nordkurve"
+    },
+    {
+      "number": 2,
+      "start": 0.171,
+      "marker": 0.184,
+      "end": 0.201,
+      "direction": 1,
+      "scale": 1,
+      "name": "Einfahrt Parabolika"
+    },
+    {
+      "number": 3,
+      "start": 0.202,
+      "marker": 0.209,
+      "end": 0.236,
+      "direction": 0,
+      "scale": 5,
+      "name": "Einfahrt Parabolika"
+    },
+    {
+      "start": 0.24,
+      "marker": 0.31,
+      "end": 0.39,
+      "direction": 0,
+      "scale": 6,
+      "name": "Parabolika"
+    },
+    {
+      "number": 6,
+      "start": 0.449,
+      "marker": 0.46,
+      "end": 0.473,
+      "direction": 1,
+      "scale": 1,
+      "name": "Spitzkehre"
+    },
+    {
+      "start": 0.607,
+      "marker": 0.621,
+      "end": 0.64,
+      "direction": 0,
+      "scale": 1,
+      "name": "Mercedes"
+    },
+    {
+      "start": 0.643,
+      "marker": 0.654,
+      "end": 0.685,
+      "direction": 1,
+      "scale": 4,
+      "name": "Mercedes"
+    },
+    {
+      "number": 12,
+      "start": 0.735,
+      "marker": 0.76,
+      "end": 0.782,
+      "direction": 1,
+      "scale": 5,
+      "name": "Mobil 1 Kurve"
+    },
+    {
+      "number": 13,
+      "start": 0.812,
+      "marker": 0.831,
+      "end": 0.873,
+      "direction": 0,
+      "scale": 2,
+      "name": "Sachs-Kurve"
+    },
+    {
+      "number": 16,
+      "start": 0.877,
+      "marker": 0.904,
+      "end": 0.922,
+      "direction": 1,
+      "scale": 4,
+      "name": "Südkurve"
+    },
+    {
+      "number": 17,
+      "start": 0.924,
+      "marker": 0.94,
+      "end": 0.962,
+      "direction": 1,
+      "scale": 4,
+      "name": "Südkurve"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.225
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.707
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

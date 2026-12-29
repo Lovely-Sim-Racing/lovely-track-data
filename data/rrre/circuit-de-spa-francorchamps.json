@@ -1,0 +1,199 @@
+{
+  "name": "Circuit de Spa-Francorchamps",
+  "trackId": "circuit de spa-francorchamps",
+  "country": "BE",
+  "length": 6973,
+  "turn": [
+    {
+      "number": 2,
+      "start": 0.024,
+      "marker": 0.03,
+      "end": 0.034,
+      "direction": 0,
+      "scale": 6,
+      "name": "Eau Rouge"
+    },
+    {
+      "number": 3,
+      "start": 0.036,
+      "marker": 0.043,
+      "end": 0.06,
+      "direction": 1,
+      "scale": 5,
+      "name": "Raidillon"
+    },
+    {
+      "number": 4,
+      "start": 0.061,
+      "marker": 0.068,
+      "end": 0.075,
+      "direction": 0,
+      "scale": 5
+    },
+    {
+      "start": 0.107,
+      "marker": 0.11,
+      "end": 0.113,
+      "direction": 1,
+      "scale": 6,
+      "name": "Kemmel"
+    },
+    {
+      "number": 5,
+      "start": 0.217,
+      "marker": 0.228,
+      "end": 0.232,
+      "direction": 1,
+      "scale": 4,
+      "name": "Les Combes"
+    },
+    {
+      "number": 6,
+      "start": 0.233,
+      "marker": 0.237,
+      "end": 0.249,
+      "direction": 0,
+      "scale": 3,
+      "name": "Les Combes"
+    },
+    {
+      "number": 7,
+      "start": 0.251,
+      "marker": 0.263,
+      "end": 0.269,
+      "direction": 1,
+      "scale": 4,
+      "name": "Les Combes"
+    },
+    {
+      "number": 8,
+      "start": 0.302,
+      "marker": 0.317,
+      "end": 0.336,
+      "direction": 1,
+      "scale": 2,
+      "name": "Bruxelles"
+    },
+    {
+      "number": 9,
+      "start": 0.339,
+      "marker": 0.349,
+      "end": 0.362,
+      "direction": 0,
+      "scale": 4,
+      "name": "Speaker's Corner"
+    },
+    {
+      "number": 10,
+      "start": 0.415,
+      "marker": 0.425,
+      "end": 0.442,
+      "direction": 0,
+      "scale": 5,
+      "name": "Pouhon"
+    },
+    {
+      "number": 11,
+      "start": 0.442,
+      "marker": 0.458,
+      "end": 0.48,
+      "direction": 0,
+      "scale": 5,
+      "name": "Pouhon"
+    },
+    {
+      "number": 12,
+      "start": 0.513,
+      "marker": 0.528,
+      "end": 0.536,
+      "direction": 1,
+      "scale": 4,
+      "name": "Les Fagnes"
+    },
+    {
+      "number": 13,
+      "start": 0.538,
+      "marker": 0.548,
+      "end": 0.563,
+      "direction": 0,
+      "scale": 4,
+      "name": "Les Fagnes"
+    },
+    {
+      "number": 14,
+      "start": 0.579,
+      "marker": 0.59,
+      "end": 0.6,
+      "direction": 1,
+      "scale": 3,
+      "name": "Campus"
+    },
+    {
+      "number": 15,
+      "start": 0.607,
+      "marker": 0.616,
+      "end": 0.647,
+      "direction": 1,
+      "scale": 5,
+      "name": "Stavelot"
+    },
+    {
+      "number": 16,
+      "start": 0.714,
+      "marker": 0.734,
+      "end": 0.739,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 17,
+      "start": 0.753,
+      "marker": 0.771,
+      "end": 0.782,
+      "direction": 0,
+      "scale": 6,
+      "name": "Blanchimont"
+    },
+    {
+      "number": 18,
+      "start": 0.839,
+      "marker": 0.845,
+      "end": 0.848,
+      "direction": 1,
+      "scale": 1,
+      "name": "Chicane"
+    },
+    {
+      "number": 19,
+      "start": 0.849,
+      "marker": 0.852,
+      "end": 0.86,
+      "direction": 0,
+      "scale": 1,
+      "name": "Chicane"
+    },
+    {
+      "number": 1,
+      "start": 0.929,
+      "marker": 0.936,
+      "end": 0.939,
+      "direction": 1,
+      "scale": 1,
+      "name": "La Source"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.208
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.633
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

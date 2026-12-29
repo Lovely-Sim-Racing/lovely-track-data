@@ -1,0 +1,191 @@
+{
+  "name": "Circuito da Guia",
+  "trackId": "macau",
+  "country": "MO",
+  "length": 6084,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.026,
+      "marker": 0.039,
+      "end": 0.049,
+      "direction": 0,
+      "scale": 6,
+      "name": "Reservoir"
+    },
+    {
+      "number": 2,
+      "start": 0.16,
+      "marker": 0.172,
+      "end": 0.183,
+      "direction": 1,
+      "scale": 6,
+      "name": "Mandarin Oriental"
+    },
+    {
+      "number": 3,
+      "start": 0.297,
+      "marker": 0.306,
+      "end": 0.314,
+      "direction": 1,
+      "scale": 2,
+      "name": "Lisboa"
+    },
+    {
+      "number": 4,
+      "start": 0.324,
+      "marker": 0.329,
+      "end": 0.341,
+      "direction": 1,
+      "scale": 3,
+      "name": "San Francisco Hill"
+    },
+    {
+      "number": 5,
+      "start": 0.403,
+      "marker": 0.414,
+      "end": 0.419,
+      "direction": 1,
+      "scale": 5
+    },
+    {
+      "number": 6,
+      "start": 0.423,
+      "marker": 0.432,
+      "end": 0.436,
+      "direction": 0,
+      "scale": 2,
+      "name": "Maternity"
+    },
+    {
+      "number": 7,
+      "start": 0.437,
+      "marker": 0.445,
+      "end": 0.457,
+      "direction": 1,
+      "scale": 1,
+      "name": "Maternity"
+    },
+    {
+      "number": 8,
+      "start": 0.473,
+      "marker": 0.486,
+      "end": 0.496,
+      "direction": 0,
+      "scale": 3,
+      "name": "Teddy Yip"
+    },
+    {
+      "number": 9,
+      "start": 0.503,
+      "marker": 0.513,
+      "end": 0.521,
+      "direction": 1,
+      "scale": 4,
+      "name": "Solitude Esses"
+    },
+    {
+      "number": 10,
+      "start": 0.524,
+      "marker": 0.534,
+      "end": 0.539,
+      "direction": 0,
+      "scale": 4,
+      "name": "Solitude Esses"
+    },
+    {
+      "number": 11,
+      "start": 0.54,
+      "marker": 0.546,
+      "end": 0.551,
+      "direction": 1,
+      "scale": 4,
+      "name": "Solitude Esses"
+    },
+    {
+      "start": 0.568,
+      "marker": 0.581,
+      "end": 0.584,
+      "direction": 0,
+      "scale": 2,
+      "name": "Paiol"
+    },
+    {
+      "start": 0.585,
+      "marker": 0.588,
+      "end": 0.595,
+      "direction": 1,
+      "scale": 4,
+      "name": "Paiol"
+    },
+    {
+      "start": 0.631,
+      "marker": 0.637,
+      "end": 0.643,
+      "direction": 1,
+      "scale": 2,
+      "name": "Police"
+    },
+    {
+      "start": 0.656,
+      "marker": 0.662,
+      "end": 0.67,
+      "direction": 1,
+      "scale": 1,
+      "name": "Moorish"
+    },
+    {
+      "start": 0.677,
+      "marker": 0.69,
+      "end": 0.7,
+      "direction": 0,
+      "scale": 1,
+      "name": "Dona Maria"
+    },
+    {
+      "start": 0.701,
+      "marker": 0.709,
+      "end": 0.722,
+      "direction": 0,
+      "scale": 1,
+      "name": "Dona Maria II"
+    },
+    {
+      "number": 16,
+      "start": 0.747,
+      "marker": 0.754,
+      "end": 0.758,
+      "direction": 1,
+      "scale": 1,
+      "name": "Melco"
+    },
+    {
+      "number": 17,
+      "start": 0.853,
+      "marker": 0.862,
+      "end": 0.874,
+      "direction": 1,
+      "scale": 4,
+      "name": "Fisherman's Bend"
+    },
+    {
+      "number": 18,
+      "start": 0.942,
+      "marker": 0.956,
+      "end": 0.97,
+      "direction": 1,
+      "scale": 4,
+      "name": "R Bend"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.78
+    },
+    {
+      "name": "Sector 2",
+      "marker": 1.0
+    }
+  ]
+}
