@@ -29,6 +29,8 @@ $simNames = @{
     "f12025"                   = "F1 25"
     "iracing"                  = "iRacing"
     "lmu"                      = "LMU"
+    "projectmotorracing"       = "PMR"
+    "rrre"                     = "RaceRoom"
 }
 
 function Invoke-Git([string[]]$GitArgs) {
