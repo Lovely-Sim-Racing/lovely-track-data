@@ -3,8 +3,8 @@
   "trackId": "bahrain outer circuit",
   "country": "BH",
   "length": 3511,
-  "pitentry": 0.99,
-  "pitexit": 0.11,
+  "pitentry": 0.989,
+  "pitexit": 0.108,
   "turn": [
     {
       "number": 1,
@@ -121,11 +121,11 @@
       "gt3": [
         {
           "name": "dt",
-          "time": 25
+          "time": 19
         },
         {
           "name": "pit",
-          "time": 79
+          "time": 66
         }
       ],
       "gte": [
@@ -141,11 +141,11 @@
       "lmp2": [
         {
           "name": "dt",
-          "time": 25
+          "time": 19
         },
         {
           "name": "pit",
-          "time": 83
+          "time": 65
         }
       ],
       "hyp": [

@@ -168,11 +168,11 @@
       "gte": [
         {
           "name": "dt",
-          "time": 25
+          "time": 19
         },
         {
           "name": "pit",
-          "time": 71
+          "time": 62
         }
       ],
       "lmp2": [

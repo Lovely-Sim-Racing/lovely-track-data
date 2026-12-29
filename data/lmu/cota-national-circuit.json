@@ -3,8 +3,8 @@
   "trackId": "cota national circuit",
   "country": "US",
   "length": 3706,
-  "pitentry": 0.99,
-  "pitexit": 0.11,
+  "pitentry": 0.992,
+  "pitexit": 0.109,
   "turn": [
     {
       "number": 1,
@@ -228,6 +228,16 @@
         {
           "name": "pit",
           "time": 80
+        }
+      ],
+      "inv": [
+        {
+          "name": "pit",
+          "time": 68
+        },
+        {
+          "name": "dt",
+          "time": 18
         }
       ]
     }

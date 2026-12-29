@@ -133,5 +133,21 @@
       "name": "Sector 3",
       "marker": 1.0
     }
-  ]
+  ],
+  "time": [
+    {
+      "gt3": [
+        {
+          "name": "pit",
+          "time": 45
+        },
+        {
+          "name": "dt",
+          "time": 20
+        }
+      ]
+    }
+  ],
+  "pitentry": 0.947,
+  "pitexit": 0.048
 }
