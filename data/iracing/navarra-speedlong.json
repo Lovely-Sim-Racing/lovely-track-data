@@ -3,8 +3,8 @@
   "trackId": "navarra speedlong",
   "country": "ES",
   "length": 3890,
-  "pitentry": 0.802,
-  "pitexit": 0.029,
+  "pitentry": 0.92,
+  "pitexit": 0.007,
   "turn": [
     {
       "start": 0.089,
@@ -98,6 +98,30 @@
     {
       "marker": 1.0,
       "name": "4"
+    }
+  ],
+  "time": [
+    {
+      "m2": [
+        {
+          "name": "pit",
+          "time": 48
+        },
+        {
+          "name": "dt",
+          "time": 12
+        }
+      ],
+      "mx5": [
+        {
+          "name": "pit",
+          "time": 61
+        },
+        {
+          "name": "dt",
+          "time": 12
+        }
+      ]
     }
   ]
 }

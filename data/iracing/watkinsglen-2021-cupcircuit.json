@@ -3,8 +3,8 @@
   "trackId": "watkinsglen 2021 cupcircuit",
   "country": "US",
   "length": 3940,
-  "pitentry": 0.928,
-  "pitexit": 0.107,
+  "pitentry": 0.935,
+  "pitexit": 0.056,
   "sector": [
     {
       "marker": 0.415,
@@ -24,7 +24,11 @@
       "sup": [
         {
           "name": "pit",
-          "time": 35
+          "time": 39
+        },
+        {
+          "name": "dt",
+          "time": 18
         }
       ]
     }

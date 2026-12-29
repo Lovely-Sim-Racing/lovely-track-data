@@ -124,6 +124,16 @@
           "name": "dt",
           "time": 8
         }
+      ],
+      "cup": [
+        {
+          "name": "pit",
+          "time": 48
+        },
+        {
+          "name": "dt",
+          "time": 8
+        }
       ]
     }
   ]

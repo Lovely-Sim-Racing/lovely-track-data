@@ -3,8 +3,8 @@
   "trackId": "oran gp",
   "country": "AU",
   "length": 2600,
-  "pitentry": 0.965,
-  "pitexit": 0.138,
+  "pitentry": 0.98,
+  "pitexit": 0.136,
   "turn": [
     {
       "start": 0.147,
@@ -72,6 +72,20 @@
     {
       "marker": 1.0,
       "name": "5"
+    }
+  ],
+  "time": [
+    {
+      "mx5": [
+        {
+          "name": "pit",
+          "time": 66
+        },
+        {
+          "name": "dt",
+          "time": 24
+        }
+      ]
     }
   ]
 }

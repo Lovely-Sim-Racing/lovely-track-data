@@ -151,5 +151,31 @@
       "name": "Sector 3",
       "marker": 1.0
     }
-  ]
+  ],
+  "time": [
+    {
+      "gt3": [
+        {
+          "name": "pit",
+          "time": 62
+        },
+        {
+          "name": "dt",
+          "time": 20
+        }
+      ],
+      "hyp": [
+        {
+          "name": "pit",
+          "time": 58
+        },
+        {
+          "name": "dt",
+          "time": 21
+        }
+      ]
+    }
+  ],
+  "pitentry": 0.947,
+  "pitexit": 0.047
 }

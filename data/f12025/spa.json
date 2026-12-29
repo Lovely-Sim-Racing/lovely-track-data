@@ -4,8 +4,8 @@
   "country": "Belgium",
   "year": 2022,
   "length": 7007,
-  "pitentry": 0.9713,
-  "pitexit": 0.234,
+  "pitentry": 0.988,
+  "pitexit": 0.043,
   "sector": [
     {
       "marker": 0.3317,
@@ -172,6 +172,20 @@
       "direction": 0,
       "scale": 2,
       "name": "Chicane"
+    }
+  ],
+  "time": [
+    {
+      "f1": [
+        {
+          "name": "pit",
+          "time": 16
+        },
+        {
+          "name": "dt",
+          "time": 10
+        }
+      ]
     }
   ]
 }

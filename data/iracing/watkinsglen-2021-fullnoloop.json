@@ -46,6 +46,16 @@
           "name": "dt",
           "time": 19
         }
+      ],
+      "gt3": [
+        {
+          "name": "pit",
+          "time": 38
+        },
+        {
+          "name": "dt",
+          "time": 18
+        }
       ]
     }
   ],

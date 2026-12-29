@@ -140,5 +140,51 @@
       "name": "Sector 3",
       "marker": 1.0
     }
-  ]
+  ],
+  "time": [
+    {
+      "gt3": [
+        {
+          "name": "pit",
+          "time": 66
+        },
+        {
+          "name": "dt",
+          "time": 17
+        }
+      ],
+      "hyp": [
+        {
+          "name": "pit",
+          "time": 63
+        },
+        {
+          "name": "dt",
+          "time": 18
+        }
+      ],
+      "lmp2": [
+        {
+          "name": "pit",
+          "time": 74
+        },
+        {
+          "name": "dt",
+          "time": 18
+        }
+      ],
+      "lmp3": [
+        {
+          "name": "pit",
+          "time": 86
+        },
+        {
+          "name": "dt",
+          "time": 17
+        }
+      ]
+    }
+  ],
+  "pitentry": 0.986,
+  "pitexit": 0.07
 }
