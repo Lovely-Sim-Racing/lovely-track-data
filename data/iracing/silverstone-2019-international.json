@@ -1,0 +1,101 @@
+{
+  "name": "Silverstone Circuit - International",
+  "trackId": "silverstone 2019 international",
+  "country": "GB",
+  "length": 2933,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.113,
+      "marker": 0.15,
+      "end": 0.179,
+      "direction": 1,
+      "scale": 5,
+      "name": "Abbey"
+    },
+    {
+      "number": 2,
+      "start": 0.186,
+      "marker": 0.228,
+      "end": 0.256,
+      "direction": 0,
+      "scale": 6,
+      "name": "Farm"
+    },
+    {
+      "number": 3,
+      "start": 0.276,
+      "marker": 0.31,
+      "end": 0.329,
+      "direction": 1,
+      "scale": 2,
+      "name": "Village"
+    },
+    {
+      "number": 4,
+      "start": 0.333,
+      "marker": 0.347,
+      "end": 0.369,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "number": 5,
+      "start": 0.377,
+      "marker": 0.404,
+      "end": 0.433,
+      "direction": 1,
+      "scale": 3
+    },
+    {
+      "number": 6,
+      "start": 0.682,
+      "marker": 0.72,
+      "end": 0.772,
+      "direction": 1,
+      "scale": 4,
+      "name": "Stowe"
+    },
+    {
+      "number": 7,
+      "start": 0.863,
+      "marker": 0.884,
+      "end": 0.893,
+      "direction": 0,
+      "scale": 2,
+      "name": "Vale"
+    },
+    {
+      "number": 8,
+      "start": 0.896,
+      "marker": 0.904,
+      "end": 0.924,
+      "direction": 1,
+      "scale": 3,
+      "name": "Vale"
+    },
+    {
+      "number": 9,
+      "start": 0.924,
+      "marker": 0.961,
+      "end": 0.994,
+      "direction": 1,
+      "scale": 4,
+      "name": "Club"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.266
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.666
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

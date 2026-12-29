@@ -1,0 +1,134 @@
+{
+  "name": "Hungaroring",
+  "trackId": "hungaroring",
+  "country": "HU",
+  "length": 4324,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.14,
+      "marker": 0.149,
+      "end": 0.157,
+      "direction": 1,
+      "scale": 1
+    },
+    {
+      "number": 2,
+      "start": 0.248,
+      "marker": 0.265,
+      "end": 0.28,
+      "direction": 0,
+      "scale": 1
+    },
+    {
+      "number": 3,
+      "start": 0.302,
+      "marker": 0.306,
+      "end": 0.316,
+      "direction": 1,
+      "scale": 3
+    },
+    {
+      "number": 4,
+      "start": 0.413,
+      "marker": 0.417,
+      "end": 0.423,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 5,
+      "start": 0.456,
+      "marker": 0.477,
+      "end": 0.509,
+      "direction": 1,
+      "scale": 3
+    },
+    {
+      "number": 6,
+      "start": 0.543,
+      "marker": 0.549,
+      "end": 0.552,
+      "direction": 1,
+      "scale": 2
+    },
+    {
+      "number": 7,
+      "start": 0.554,
+      "marker": 0.557,
+      "end": 0.56,
+      "direction": 0,
+      "scale": 2
+    },
+    {
+      "number": 8,
+      "start": 0.59,
+      "marker": 0.597,
+      "end": 0.602,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 9,
+      "start": 0.617,
+      "marker": 0.626,
+      "end": 0.636,
+      "direction": 1,
+      "scale": 2
+    },
+    {
+      "number": 10,
+      "start": 0.665,
+      "marker": 0.676,
+      "end": 0.685,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 11,
+      "start": 0.705,
+      "marker": 0.714,
+      "end": 0.725,
+      "direction": 1,
+      "scale": 2
+    },
+    {
+      "number": 12,
+      "start": 0.806,
+      "marker": 0.812,
+      "end": 0.816,
+      "direction": 1,
+      "scale": 2
+    },
+    {
+      "number": 13,
+      "start": 0.858,
+      "marker": 0.871,
+      "end": 0.886,
+      "direction": 0,
+      "scale": 1
+    },
+    {
+      "number": 14,
+      "start": 0.912,
+      "marker": 0.939,
+      "end": 0.958,
+      "direction": 1,
+      "scale": 1
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.393
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.783
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

@@ -422,6 +422,11 @@
         "path": "iracing/algarve-gp.json"
       },
       {
+        "trackName": "Barber Motorsports Park - 2026",
+        "trackId": "barber 2026",
+        "path": "iracing/barber-2026.json"
+      },
+      {
         "trackName": "Circuit de Barcelona-Catalunya - GP",
         "trackId": "barcelona gp",
         "path": "iracing/barcelona-gp.json"
@@ -437,9 +442,19 @@
         "path": "iracing/bathurst.json"
       },
       {
+        "trackName": "The Raceway on Belle Isle",
+        "trackId": "belleisle",
+        "path": "iracing/belleisle.json"
+      },
+      {
         "trackName": "Brands Hatch GP",
         "trackId": "brandshatch grandprix",
         "path": "iracing/brandshatch-grandprix.json"
+      },
+      {
+        "trackName": "Brands Hatch Circuit - Indy",
+        "trackId": "brandshatch indy",
+        "path": "iracing/brandshatch-indy.json"
       },
       {
         "trackName": "Cadwell Park Circuit - Club",
@@ -485,6 +500,16 @@
         "trackName": "Donington Park Racing Circuit - National",
         "trackId": "donington national",
         "path": "iracing/donington-national.json"
+      },
+      {
+        "trackName": "Fuji International Speedway - Grand Prix",
+        "trackId": "fuji gp",
+        "path": "iracing/fuji-gp.json"
+      },
+      {
+        "trackName": "Fuji International Speedway - No Chicane",
+        "trackId": "fuji nochicane",
+        "path": "iracing/fuji-nochicane.json"
       },
       {
         "trackName": "Hockenheimring - GP",
@@ -537,6 +562,16 @@
         "path": "iracing/hockenheim-shortb.json"
       },
       {
+        "trackName": "Homestead Miami Speedway - Road Course A",
+        "trackId": "homestead roada",
+        "path": "iracing/homestead-roada.json"
+      },
+      {
+        "trackName": "Hungaroring",
+        "trackId": "hungaroring",
+        "path": "iracing/hungaroring.json"
+      },
+      {
         "trackName": "Imola",
         "trackId": "imola gp",
         "path": "iracing/imola-gp.json"
@@ -560,6 +595,11 @@
         "trackName": "Circuito de Jerez - Moto",
         "trackId": "jerez moto",
         "path": "iracing/jerez-moto.json"
+      },
+      {
+        "trackName": "Knockhill Racing Circuit - International",
+        "trackId": "knockhill international",
+        "path": "iracing/knockhill-international.json"
       },
       {
         "trackName": "Laguna Seca - School",
@@ -622,9 +662,19 @@
         "path": "iracing/magnycours-gp.json"
       },
       {
+        "trackName": "Autódromo Hermanos Rodríguez - EV",
+        "trackId": "mexicocity ev",
+        "path": "iracing/mexicocity-ev.json"
+      },
+      {
         "trackName": "Autódromo Hermanos Rodríguez - Grand Prix",
         "trackId": "mexicocity gp",
         "path": "iracing/mexicocity-gp.json"
+      },
+      {
+        "trackName": "Miami International Autodrome - Grand Prix",
+        "trackId": "miami gp",
+        "path": "iracing/miami-gp.json"
       },
       {
         "trackName": "Misano Grand Prix",
@@ -647,6 +697,16 @@
         "path": "iracing/monza-full.json"
       },
       {
+        "trackName": "Autodromo Nazionale Monza - GP without first chicane",
+        "trackId": "monza gpsecondchicane",
+        "path": "iracing/monza-gpsecondchicane.json"
+      },
+      {
+        "trackName": "Autodromo Nazionale Monza - Historic",
+        "trackId": "monza historic",
+        "path": "iracing/monza-historic.json"
+      },
+      {
         "trackName": "Autodromo Nazionale Monza - Junior",
         "trackId": "monza junior",
         "path": "iracing/monza-junior.json"
@@ -655,6 +715,11 @@
         "trackName": "Autodromo Nazionale Monza - GP without chicanes",
         "trackId": "monza nochicane",
         "path": "iracing/monza-nochicane.json"
+      },
+      {
+        "trackName": "Canadian Tire Motorsports Park",
+        "trackId": "mosport",
+        "path": "iracing/mosport.json"
       },
       {
         "trackName": "Mugello Grand Prix",
@@ -687,6 +752,21 @@
         "path": "iracing/nurburgring-combined.json"
       },
       {
+        "trackName": "Nuerburgring Gesamtstrecke Langstrecke",
+        "trackId": "nurburgring combinedlong",
+        "path": "iracing/nurburgring-combinedlong.json"
+      },
+      {
+        "trackName": "Nuerburgring Gesamtstrecke Short w/out Arena",
+        "trackId": "nurburgring combinedshorta",
+        "path": "iracing/nurburgring-combinedshorta.json"
+      },
+      {
+        "trackName": "Nuerburgring Gesamtstrecke Short with Arena",
+        "trackId": "nurburgring combinedshortb",
+        "path": "iracing/nurburgring-combinedshortb.json"
+      },
+      {
         "trackName": "Nuerburgring Grand-Prix-Strecke - Grand Prix",
         "trackId": "nurburgring gp",
         "path": "iracing/nurburgring-gp.json"
@@ -705,6 +785,16 @@
         "trackName": "Nuerburgring Nordschleife",
         "trackId": "nurburgring nordschleife",
         "path": "iracing/nurburgring-nordschleife.json"
+      },
+      {
+        "trackName": "Nuerburgring Nordschleife - Touristenfahrten",
+        "trackId": "nurburgring nordschleifetourist",
+        "path": "iracing/nurburgring-nordschleifetourist.json"
+      },
+      {
+        "trackName": "Nuerburgring Grand-Prix-Strecke - Sprint with chicane",
+        "trackId": "nurburgring sprintchicane",
+        "path": "iracing/nurburgring-sprintchicane.json"
       },
       {
         "trackName": "Okayama Full Course",
@@ -797,19 +887,24 @@
         "path": "iracing/oulton-intnochicane.json"
       },
       {
+        "trackName": "Oulton Park Circuit - Island",
+        "trackId": "oulton island",
+        "path": "iracing/oulton-island.json"
+      },
+      {
         "trackName": "Oulton Park Circuit - Island Historic",
         "trackId": "oulton islandhistoric",
         "path": "iracing/oulton-islandhistoric.json"
       },
       {
-        "trackName": "Oulton Park Circuit - Island",
-        "trackId": "oulton island",
-        "path": "iracing/outlon-island.json"
-      },
-      {
         "trackName": "Phillip Island Circuit",
         "trackId": "phillipisland",
         "path": "iracing/phillipisland.json"
+      },
+      {
+        "trackName": "Phoenix Raceway - Road Course",
+        "trackId": "phoenix road",
+        "path": "iracing/phoenix-road.json"
       },
       {
         "trackName": "Road America 2026 Bend",
@@ -820,6 +915,11 @@
         "trackName": "Road America 2026 Full Course",
         "trackId": "roadamerica 2026 full",
         "path": "iracing/roadamerica-2026-full.json"
+      },
+      {
+        "trackName": "Road America 2026 West",
+        "trackId": "roadamerica 2026 west",
+        "path": "iracing/roadamerica-2026-west.json"
       },
       {
         "trackName": "Road America Bend",
@@ -867,6 +967,11 @@
         "path": "iracing/silverstone-2019-gp.json"
       },
       {
+        "trackName": "Silverstone Circuit - International",
+        "trackId": "silverstone 2019 international",
+        "path": "iracing/silverstone-2019-international.json"
+      },
+      {
         "trackName": "Snetterton Circuit - 100",
         "trackId": "snetterton 100",
         "path": "iracing/snetterton-100.json"
@@ -880,6 +985,11 @@
         "trackName": "Snetterton 300 Circuit",
         "trackId": "snetterton 300",
         "path": "iracing/snetterton-300.json"
+      },
+      {
+        "trackName": "Sonoma Raceway - Cup Historic",
+        "trackId": "sonoma cup",
+        "path": "iracing/sonoma-cup.json"
       },
       {
         "trackName": "Spa Endurance",
@@ -927,6 +1037,11 @@
         "path": "iracing/spielberg-north.json"
       },
       {
+        "trackName": "St. Petersburg Grand Prix",
+        "trackId": "stpete",
+        "path": "iracing/stpete.json"
+      },
+      {
         "trackName": "Summit Point Raceway - Jefferson Circuit Reverse",
         "trackId": "summit jefferson rev",
         "path": "iracing/summit-jefferson-rev.json"
@@ -955,6 +1070,16 @@
         "trackName": "Suzuka Int Racing Course - GP",
         "trackId": "suzuka grandprix",
         "path": "iracing/suzuka-grandprix.json"
+      },
+      {
+        "trackName": "The Bend Motorsport Park - International",
+        "trackId": "thebend international",
+        "path": "iracing/thebend-international.json"
+      },
+      {
+        "trackName": "Thruxton Circuit",
+        "trackId": "thruxton",
+        "path": "iracing/thruxton.json"
       },
       {
         "trackName": "Tsukuba Circuit - 1000 Chicane",

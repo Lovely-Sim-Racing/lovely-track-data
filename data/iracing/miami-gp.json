@@ -1,0 +1,174 @@
+{
+  "name": "Miami International Autodrome - Grand Prix",
+  "trackId": "miami gp",
+  "country": "US",
+  "length": 5334,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.064,
+      "marker": 0.077,
+      "end": 0.084,
+      "direction": 1,
+      "scale": 1
+    },
+    {
+      "number": 2,
+      "start": 0.086,
+      "marker": 0.092,
+      "end": 0.099,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "number": 3,
+      "start": 0.101,
+      "marker": 0.112,
+      "end": 0.163,
+      "direction": 1,
+      "scale": 4
+    },
+    {
+      "number": 4,
+      "start": 0.197,
+      "marker": 0.211,
+      "end": 0.226,
+      "direction": 0,
+      "scale": 5
+    },
+    {
+      "number": 5,
+      "start": 0.229,
+      "marker": 0.239,
+      "end": 0.254,
+      "direction": 1,
+      "scale": 5
+    },
+    {
+      "number": 6,
+      "start": 0.256,
+      "marker": 0.261,
+      "end": 0.285,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 7,
+      "start": 0.285,
+      "marker": 0.308,
+      "end": 0.32,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 8,
+      "start": 0.322,
+      "marker": 0.325,
+      "end": 0.329,
+      "direction": 1,
+      "scale": 6
+    },
+    {
+      "number": 9,
+      "start": 0.4,
+      "marker": 0.407,
+      "end": 0.414,
+      "direction": 1,
+      "scale": 6
+    },
+    {
+      "number": 10,
+      "start": 0.454,
+      "marker": 0.478,
+      "end": 0.486,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 11,
+      "start": 0.571,
+      "marker": 0.584,
+      "end": 0.591,
+      "direction": 0,
+      "scale": 1
+    },
+    {
+      "number": 12,
+      "start": 0.592,
+      "marker": 0.61,
+      "end": 0.617,
+      "direction": 1,
+      "scale": 2
+    },
+    {
+      "number": 13,
+      "start": 0.619,
+      "marker": 0.625,
+      "end": 0.634,
+      "direction": 0,
+      "scale": 1
+    },
+    {
+      "number": 14,
+      "start": 0.634,
+      "marker": 0.641,
+      "end": 0.644,
+      "direction": 0,
+      "scale": 1
+    },
+    {
+      "number": 15,
+      "start": 0.645,
+      "marker": 0.649,
+      "end": 0.654,
+      "direction": 1,
+      "scale": 2
+    },
+    {
+      "number": 16,
+      "start": 0.655,
+      "marker": 0.661,
+      "end": 0.671,
+      "direction": 0,
+      "scale": 1
+    },
+    {
+      "number": 17,
+      "start": 0.9,
+      "marker": 0.91,
+      "end": 0.93,
+      "direction": 0,
+      "scale": 1
+    },
+    {
+      "number": 18,
+      "start": 0.93,
+      "marker": 0.94,
+      "end": 0.95,
+      "direction": 0,
+      "scale": 1
+    },
+    {
+      "number": 19,
+      "start": 0.956,
+      "marker": 0.976,
+      "end": 0.996,
+      "direction": 1,
+      "scale": 6
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.331
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.679
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

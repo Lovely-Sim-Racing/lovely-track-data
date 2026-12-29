@@ -1,0 +1,135 @@
+{
+  "name": "Barber Motorsports Park - 2026",
+  "trackId": "barber 2026",
+  "country": "US",
+  "length": 3663,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.039,
+      "marker": 0.06,
+      "end": 0.081,
+      "direction": 0,
+      "scale": 5
+    },
+    {
+      "number": 2,
+      "start": 0.086,
+      "marker": 0.121,
+      "end": 0.134,
+      "direction": 1,
+      "scale": 2
+    },
+    {
+      "number": 3,
+      "start": 0.134,
+      "marker": 0.147,
+      "end": 0.181,
+      "direction": 1,
+      "scale": 2
+    },
+    {
+      "number": 4,
+      "start": 0.19,
+      "marker": 0.194,
+      "end": 0.213,
+      "direction": 1,
+      "scale": 6
+    },
+    {
+      "number": 5,
+      "start": 0.283,
+      "marker": 0.302,
+      "end": 0.338,
+      "direction": 0,
+      "scale": 1,
+      "name": "Charlotte's Web"
+    },
+    {
+      "number": 7,
+      "start": 0.439,
+      "marker": 0.457,
+      "end": 0.472,
+      "direction": 1,
+      "scale": 5
+    },
+    {
+      "number": 8,
+      "start": 0.481,
+      "marker": 0.49,
+      "end": 0.527,
+      "direction": 1,
+      "scale": 1
+    },
+    {
+      "number": 9,
+      "start": 0.567,
+      "marker": 0.576,
+      "end": 0.596,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 10,
+      "start": 0.599,
+      "marker": 0.605,
+      "end": 0.641,
+      "direction": 1,
+      "scale": 5
+    },
+    {
+      "number": 11,
+      "start": 0.705,
+      "marker": 0.724,
+      "end": 0.738,
+      "direction": 0,
+      "scale": 5
+    },
+    {
+      "number": 12,
+      "start": 0.742,
+      "marker": 0.748,
+      "end": 0.775,
+      "direction": 1,
+      "scale": 2
+    },
+    {
+      "number": 13,
+      "start": 0.775,
+      "marker": 0.804,
+      "end": 0.855,
+      "direction": 1,
+      "scale": 2
+    },
+    {
+      "number": 14,
+      "start": 0.855,
+      "marker": 0.872,
+      "end": 0.885,
+      "direction": 1,
+      "scale": 2
+    },
+    {
+      "number": 15,
+      "start": 0.892,
+      "marker": 0.903,
+      "end": 0.932,
+      "direction": 0,
+      "scale": 3
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.375
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.701
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

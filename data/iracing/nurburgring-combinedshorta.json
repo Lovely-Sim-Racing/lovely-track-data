@@ -1,0 +1,370 @@
+{
+  "name": "Nuerburgring Gesamtstrecke Short w/out Arena",
+  "trackId": "nurburgring combinedshorta",
+  "country": "DE",
+  "length": 23639,
+  "turn": [
+    {
+      "start": 0.0246,
+      "marker": 0.0273,
+      "end": 0.0281,
+      "direction": 1,
+      "scale": 1,
+      "name": "Yokohama-S"
+    },
+    {
+      "start": 0.0283,
+      "marker": 0.0295,
+      "end": 0.0343,
+      "direction": 0,
+      "scale": 1,
+      "name": "Yokohama-S"
+    },
+    {
+      "start": 0.0424,
+      "marker": 0.0465,
+      "end": 0.0507,
+      "direction": 1,
+      "scale": 1,
+      "name": "Kurzanbindung"
+    },
+    {
+      "start": 0.0531,
+      "marker": 0.0573,
+      "end": 0.0608,
+      "direction": 0,
+      "scale": 3,
+      "name": "Michelin-Kurve"
+    },
+    {
+      "start": 0.0619,
+      "marker": 0.0658,
+      "end": 0.0722,
+      "direction": 1,
+      "scale": 4,
+      "name": "Warsteiner-Kurve"
+    },
+    {
+      "start": 0.0797,
+      "marker": 0.0844,
+      "end": 0.0902,
+      "direction": 1,
+      "scale": 6,
+      "name": "ADVAN-Bogen"
+    },
+    {
+      "start": 0.0988,
+      "marker": 0.107,
+      "end": 0.1105,
+      "direction": 1,
+      "scale": 4,
+      "name": "NGK-Schikane"
+    },
+    {
+      "start": 0.1115,
+      "marker": 0.1163,
+      "end": 0.1203,
+      "direction": 0,
+      "scale": 3,
+      "name": "T13"
+    },
+    {
+      "start": 0.1309,
+      "marker": 0.1387,
+      "end": 0.1746,
+      "direction": 1,
+      "scale": 5,
+      "name": "Hatzenbach"
+    },
+    {
+      "start": 0.1767,
+      "marker": 0.1778,
+      "end": 0.2023,
+      "direction": 1,
+      "scale": 4,
+      "name": "Hoheneichen"
+    },
+    {
+      "start": 0.2034,
+      "marker": 0.213,
+      "end": 0.2171,
+      "direction": 1,
+      "scale": 5,
+      "name": "Quiddelbacher Hoehe"
+    },
+    {
+      "start": 0.2171,
+      "marker": 0.2238,
+      "end": 0.2565,
+      "direction": 0,
+      "scale": 6,
+      "name": "Flugplatz"
+    },
+    {
+      "start": 0.2597,
+      "marker": 0.2659,
+      "end": 0.2725,
+      "direction": 0,
+      "scale": 6,
+      "name": "Schwedenkreuz"
+    },
+    {
+      "start": 0.2736,
+      "marker": 0.2781,
+      "end": 0.2989,
+      "direction": 1,
+      "scale": 3,
+      "name": "Aremberg"
+    },
+    {
+      "start": 0.2999,
+      "marker": 0.3234,
+      "end": 0.3245,
+      "direction": 0,
+      "scale": 6,
+      "name": "Fuchsroehre"
+    },
+    {
+      "start": 0.3278,
+      "marker": 0.3348,
+      "end": 0.3585,
+      "direction": 0,
+      "scale": 2,
+      "name": "Adenauer Forst"
+    },
+    {
+      "start": 0.3595,
+      "marker": 0.3759,
+      "end": 0.3777,
+      "direction": 0,
+      "scale": 3,
+      "name": "Metzgesfeld"
+    },
+    {
+      "start": 0.38,
+      "marker": 0.3882,
+      "end": 0.3925,
+      "direction": 1,
+      "scale": 3,
+      "name": "Kallenhard"
+    },
+    {
+      "start": 0.3935,
+      "marker": 0.3999,
+      "end": 0.4012,
+      "direction": 0,
+      "scale": 5,
+      "name": "Spiegelkurve"
+    },
+    {
+      "start": 0.4022,
+      "marker": 0.4117,
+      "end": 0.4189,
+      "direction": 1,
+      "scale": 5,
+      "name": "Dreifach-Rechts"
+    },
+    {
+      "start": 0.42,
+      "marker": 0.4275,
+      "end": 0.4382,
+      "direction": 0,
+      "scale": 1,
+      "name": "Wehrseifen"
+    },
+    {
+      "start": 0.4543,
+      "marker": 0.4571,
+      "end": 0.4733,
+      "direction": 1,
+      "scale": 3,
+      "name": "ExMuehle"
+    },
+    {
+      "start": 0.483,
+      "marker": 0.4914,
+      "end": 0.5052,
+      "direction": 1,
+      "scale": 3,
+      "name": "Bergwerk"
+    },
+    {
+      "start": 0.5318,
+      "marker": 0.5398,
+      "end": 0.5478,
+      "name": "Kesselchen"
+    },
+    {
+      "start": 0.5488,
+      "marker": 0.5565,
+      "end": 0.5594,
+      "direction": 1,
+      "scale": 6,
+      "name": "Klostertal"
+    },
+    {
+      "start": 0.5605,
+      "marker": 0.5712,
+      "end": 0.5797,
+      "direction": 0,
+      "scale": 5,
+      "name": "Mutkurve"
+    },
+    {
+      "start": 0.616,
+      "marker": 0.6212,
+      "end": 0.6276,
+      "direction": 0,
+      "scale": 1,
+      "name": "Caracciola-Karussell"
+    },
+    {
+      "start": 0.6541,
+      "marker": 0.663,
+      "end": 0.6648,
+      "direction": 1,
+      "scale": 4,
+      "name": "Hohe Acht"
+    },
+    {
+      "start": 0.6659,
+      "marker": 0.6806,
+      "end": 0.6829,
+      "direction": 0,
+      "scale": 5,
+      "name": "Hedwigshoehe"
+    },
+    {
+      "start": 0.684,
+      "marker": 0.6938,
+      "end": 0.6977,
+      "direction": 1,
+      "scale": 4,
+      "name": "Wippermann"
+    },
+    {
+      "start": 0.6987,
+      "marker": 0.7036,
+      "end": 0.7128,
+      "direction": 0,
+      "scale": 4,
+      "name": "Eschbach"
+    },
+    {
+      "start": 0.7138,
+      "marker": 0.7217,
+      "end": 0.7445,
+      "direction": 1,
+      "scale": 4,
+      "name": "Bruennchen"
+    },
+    {
+      "start": 0.7456,
+      "marker": 0.7576,
+      "end": 0.7848,
+      "direction": 1,
+      "scale": 5,
+      "name": "Pflanzgarten"
+    },
+    {
+      "start": 0.7859,
+      "marker": 0.7915,
+      "end": 0.8081,
+      "direction": 1,
+      "scale": 6,
+      "name": "Stefan-Bellof-S"
+    },
+    {
+      "start": 0.8092,
+      "marker": 0.8272,
+      "end": 0.8354,
+      "direction": 0,
+      "scale": 3,
+      "name": "Schwalbenschwanz"
+    },
+    {
+      "start": 0.8385,
+      "marker": 0.8421,
+      "end": 0.8562,
+      "direction": 1,
+      "scale": 5,
+      "name": "Galgenkopf"
+    },
+    {
+      "start": 0.8573,
+      "marker": 0.8945,
+      "end": 0.9318,
+      "name": "Doettinger Hoehe"
+    },
+    {
+      "start": 0.9361,
+      "marker": 0.9441,
+      "end": 0.9521,
+      "name": "Antoniusbuche"
+    },
+    {
+      "start": 0.9564,
+      "marker": 0.9596,
+      "end": 0.9628,
+      "name": "Tiergarten"
+    },
+    {
+      "start": 0.9639,
+      "marker": 0.979,
+      "end": 0.9883,
+      "direction": 1,
+      "scale": 3,
+      "name": "Hohenrain"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.0393
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.0956
+    },
+    {
+      "name": "Sector 3",
+      "marker": 0.2034
+    },
+    {
+      "name": "Sector 4",
+      "marker": 0.3167
+    },
+    {
+      "name": "Sector 5",
+      "marker": 0.3835
+    },
+    {
+      "name": "Sector 6",
+      "marker": 0.4722
+    },
+    {
+      "name": "Sector 7",
+      "marker": 0.5556
+    },
+    {
+      "name": "Sector 8",
+      "marker": 0.6367
+    },
+    {
+      "name": "Sector 9",
+      "marker": 0.717
+    },
+    {
+      "name": "Sector 10",
+      "marker": 0.8026
+    },
+    {
+      "name": "Sector 11",
+      "marker": 0.9455
+    },
+    {
+      "name": "Sector 12",
+      "marker": 1.0
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Road America 2026 West",
+  "trackId": "roadamerica 2026 west",
+  "country": "US",
+  "length": 3420,
+  "turn": [
+    {
+      "number": 12,
+      "start": 0.106,
+      "marker": 0.124,
+      "end": 0.186,
+      "direction": 1,
+      "scale": 3,
+      "name": "Canada Corner"
+    },
+    {
+      "number": 13,
+      "start": 0.196,
+      "marker": 0.226,
+      "end": 0.236,
+      "direction": 0,
+      "scale": 4,
+      "name": "Bill Mitchell Bend"
+    },
+    {
+      "number": 6,
+      "start": 0.377,
+      "marker": 0.394,
+      "end": 0.423,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 7,
+      "start": 0.436,
+      "marker": 0.461,
+      "end": 0.492,
+      "direction": 1,
+      "scale": 5
+    },
+    {
+      "number": 8,
+      "start": 0.567,
+      "marker": 0.585,
+      "end": 0.612,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 9,
+      "start": 0.618,
+      "marker": 0.663,
+      "end": 0.777,
+      "direction": 1,
+      "scale": 5,
+      "name": "The Carousel"
+    },
+    {
+      "number": 11,
+      "start": 0.846,
+      "marker": 0.88,
+      "end": 0.918,
+      "direction": 1,
+      "scale": 6,
+      "name": "The Kink"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.372
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.643
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

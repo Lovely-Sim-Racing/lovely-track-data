@@ -1,0 +1,159 @@
+{
+  "name": "Fuji International Speedway - Grand Prix",
+  "trackId": "fuji gp",
+  "country": "JP",
+  "length": 4479,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.152,
+      "marker": 0.171,
+      "end": 0.182,
+      "direction": 1,
+      "scale": 1,
+      "name": "1st"
+    },
+    {
+      "number": 2,
+      "start": 0.192,
+      "marker": 0.202,
+      "end": 0.223,
+      "direction": 1,
+      "scale": 6
+    },
+    {
+      "number": 3,
+      "start": 0.283,
+      "marker": 0.292,
+      "end": 0.302,
+      "direction": 0,
+      "scale": 5,
+      "name": "Coca Cola"
+    },
+    {
+      "number": 4,
+      "start": 0.313,
+      "marker": 0.343,
+      "end": 0.372,
+      "direction": 1,
+      "scale": 4,
+      "name": "100 R"
+    },
+    {
+      "number": 5,
+      "start": 0.372,
+      "marker": 0.392,
+      "end": 0.412,
+      "direction": 1,
+      "scale": 5
+    },
+    {
+      "number": 6,
+      "start": 0.432,
+      "marker": 0.442,
+      "end": 0.461,
+      "direction": 0,
+      "scale": 1,
+      "name": "Hairpin"
+    },
+    {
+      "number": 7,
+      "start": 0.461,
+      "marker": 0.472,
+      "end": 0.493,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 8,
+      "start": 0.503,
+      "marker": 0.523,
+      "end": 0.543,
+      "direction": 1,
+      "scale": 6
+    },
+    {
+      "number": 9,
+      "start": 0.543,
+      "marker": 0.563,
+      "end": 0.583,
+      "direction": 1,
+      "scale": 6,
+      "name": "300 R"
+    },
+    {
+      "number": 10,
+      "start": 0.616,
+      "marker": 0.628,
+      "end": 0.634,
+      "direction": 1,
+      "scale": 1,
+      "name": "Dunlop"
+    },
+    {
+      "number": 11,
+      "start": 0.636,
+      "marker": 0.641,
+      "end": 0.65,
+      "direction": 0,
+      "scale": 2
+    },
+    {
+      "number": 12,
+      "start": 0.652,
+      "marker": 0.659,
+      "end": 0.67,
+      "direction": 1,
+      "scale": 5
+    },
+    {
+      "number": 13,
+      "start": 0.68,
+      "marker": 0.7,
+      "end": 0.711,
+      "direction": 1,
+      "scale": 3,
+      "name": "13th"
+    },
+    {
+      "number": 14,
+      "start": 0.711,
+      "marker": 0.72,
+      "end": 0.739,
+      "direction": 0,
+      "scale": 5
+    },
+    {
+      "number": 15,
+      "start": 0.739,
+      "marker": 0.749,
+      "end": 0.758,
+      "direction": 0,
+      "scale": 1,
+      "name": "Netz"
+    },
+    {
+      "number": 16,
+      "start": 0.789,
+      "marker": 0.819,
+      "end": 0.829,
+      "direction": 1,
+      "scale": 1,
+      "name": "Panasonic"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.314
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.678
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

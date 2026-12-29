@@ -1,0 +1,74 @@
+{
+  "name": "Brands Hatch Circuit - Indy",
+  "trackId": "brandshatch indy",
+  "country": "GB",
+  "length": 1916,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.058,
+      "marker": 0.13,
+      "end": 0.211,
+      "direction": 1,
+      "scale": 5,
+      "name": "Paddock Hill Bend"
+    },
+    {
+      "number": 2,
+      "start": 0.272,
+      "marker": 0.318,
+      "end": 0.366,
+      "direction": 1,
+      "scale": 1,
+      "name": "Druids"
+    },
+    {
+      "number": 3,
+      "start": 0.376,
+      "marker": 0.455,
+      "end": 0.488,
+      "direction": 0,
+      "scale": 4,
+      "name": "Graham Hill Bend"
+    },
+    {
+      "number": 4,
+      "start": 0.574,
+      "marker": 0.614,
+      "end": 0.654,
+      "direction": 0,
+      "scale": 5,
+      "name": "Surtees"
+    },
+    {
+      "start": 0.662,
+      "marker": 0.735,
+      "end": 0.762,
+      "direction": 1,
+      "scale": 3,
+      "name": "Clearways"
+    },
+    {
+      "start": 0.762,
+      "marker": 0.79,
+      "end": 0.902,
+      "direction": 1,
+      "scale": 3,
+      "name": "Clark Curve"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.245
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.565
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

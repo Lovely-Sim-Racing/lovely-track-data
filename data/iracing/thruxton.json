@@ -1,0 +1,122 @@
+{
+  "name": "Thruxton Circuit",
+  "trackId": "thruxton",
+  "country": "GB",
+  "length": 3739,
+  "turn": [
+    {
+      "start": 0.023,
+      "marker": 0.044,
+      "end": 0.084,
+      "direction": 1,
+      "scale": 5,
+      "name": "Allard"
+    },
+    {
+      "start": 0.165,
+      "marker": 0.187,
+      "end": 0.208,
+      "direction": 1,
+      "scale": 3,
+      "name": "Campbell"
+    },
+    {
+      "start": 0.21,
+      "marker": 0.213,
+      "end": 0.23,
+      "direction": 0,
+      "scale": 1,
+      "name": "Cobb"
+    },
+    {
+      "start": 0.238,
+      "marker": 0.243,
+      "end": 0.292,
+      "direction": 1,
+      "scale": 4,
+      "name": "Segrave"
+    },
+    {
+      "start": 0.356,
+      "marker": 0.383,
+      "end": 0.417,
+      "direction": 0,
+      "scale": 5,
+      "name": "Noble"
+    },
+    {
+      "start": 0.423,
+      "marker": 0.446,
+      "end": 0.47,
+      "direction": 1,
+      "scale": 5,
+      "name": "Goodwood"
+    },
+    {
+      "start": 0.47,
+      "marker": 0.478,
+      "end": 0.551,
+      "direction": 1,
+      "scale": 5,
+      "name": "Village"
+    },
+    {
+      "start": 0.64,
+      "marker": 0.659,
+      "end": 0.676,
+      "direction": 1,
+      "scale": 4,
+      "name": "Church"
+    },
+    {
+      "start": 0.843,
+      "marker": 0.846,
+      "end": 0.851,
+      "direction": 0,
+      "scale": 6,
+      "name": "Brooklands"
+    },
+    {
+      "start": 0.887,
+      "marker": 0.918,
+      "end": 0.921,
+      "direction": 1,
+      "scale": 3,
+      "name": "Club"
+    },
+    {
+      "start": 0.922,
+      "marker": 0.928,
+      "end": 0.932,
+      "direction": 0,
+      "scale": 1,
+      "name": "Club"
+    },
+    {
+      "start": 0.934,
+      "marker": 0.936,
+      "end": 0.967,
+      "direction": 1,
+      "scale": 1,
+      "name": "Club"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.25
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.5
+    },
+    {
+      "name": "Sector 3",
+      "marker": 0.751
+    },
+    {
+      "name": "Sector 4",
+      "marker": 1.0
+    }
+  ]
+}

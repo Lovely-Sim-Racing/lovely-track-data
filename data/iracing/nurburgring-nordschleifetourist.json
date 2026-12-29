@@ -1,0 +1,267 @@
+{
+  "name": "Nuerburgring Nordschleife - Touristenfahrten",
+  "trackId": "nurburgring nordschleifetourist",
+  "country": "DE",
+  "length": 19100,
+  "open": true,
+  "turn": [
+    {
+      "start": 0.076,
+      "marker": 0.1064,
+      "end": 0.1275,
+      "direction": 1,
+      "scale": 1,
+      "name": "Hatzenbach"
+    },
+    {
+      "start": 0.1302,
+      "marker": 0.1319,
+      "end": 0.1623,
+      "direction": 1,
+      "scale": 4,
+      "name": "Hoheneichen"
+    },
+    {
+      "start": 0.1637,
+      "marker": 0.1756,
+      "end": 0.1809,
+      "direction": 1,
+      "scale": 5,
+      "name": "Quiddelbacher Hoehe"
+    },
+    {
+      "start": 0.1809,
+      "marker": 0.1813,
+      "end": 0.2301,
+      "direction": 1,
+      "scale": 5,
+      "name": "Flugplatz"
+    },
+    {
+      "start": 0.2341,
+      "marker": 0.2423,
+      "end": 0.2501,
+      "direction": 0,
+      "scale": 6,
+      "name": "Schwedenkreuz"
+    },
+    {
+      "start": 0.2515,
+      "marker": 0.2575,
+      "end": 0.2833,
+      "direction": 1,
+      "scale": 3,
+      "name": "Aremberg"
+    },
+    {
+      "start": 0.2846,
+      "marker": 0.3121,
+      "end": 0.3154,
+      "direction": 0,
+      "scale": 5,
+      "name": "Fuchsroehre"
+    },
+    {
+      "start": 0.3193,
+      "marker": 0.3288,
+      "end": 0.3578,
+      "direction": 0,
+      "scale": 4,
+      "name": "Adenauer Forst"
+    },
+    {
+      "start": 0.3591,
+      "marker": 0.3704,
+      "end": 0.3817,
+      "name": "Metzgesfeld"
+    },
+    {
+      "start": 0.3846,
+      "marker": 0.3957,
+      "end": 0.4003,
+      "direction": 1,
+      "scale": 3,
+      "name": "Kallenhard"
+    },
+    {
+      "start": 0.4016,
+      "marker": 0.4086,
+      "end": 0.411,
+      "direction": 0,
+      "scale": 5,
+      "name": "Spiegelkurve"
+    },
+    {
+      "start": 0.4124,
+      "marker": 0.4241,
+      "end": 0.4334,
+      "direction": 1,
+      "scale": 4,
+      "name": "Dreifach-Rechts"
+    },
+    {
+      "start": 0.4347,
+      "marker": 0.4444,
+      "end": 0.4574,
+      "direction": 0,
+      "scale": 1,
+      "name": "Wehrseifen"
+    },
+    {
+      "start": 0.4776,
+      "marker": 0.4812,
+      "end": 0.5013,
+      "direction": 1,
+      "scale": 3,
+      "name": "ExMuehle"
+    },
+    {
+      "start": 0.5134,
+      "marker": 0.5239,
+      "end": 0.5413,
+      "direction": 1,
+      "scale": 3,
+      "name": "Bergwerk"
+    },
+    {
+      "start": 0.5746,
+      "marker": 0.5845,
+      "end": 0.5945,
+      "name": "Kesselchen"
+    },
+    {
+      "start": 0.5957,
+      "marker": 0.6049,
+      "end": 0.6092,
+      "direction": 1,
+      "scale": 6,
+      "name": "Klostertal"
+    },
+    {
+      "start": 0.6106,
+      "marker": 0.6239,
+      "end": 0.6345,
+      "direction": 0,
+      "scale": 5,
+      "name": "Mutkurve"
+    },
+    {
+      "start": 0.6801,
+      "marker": 0.6869,
+      "end": 0.6943,
+      "direction": 0,
+      "scale": 1,
+      "name": "Caracciola-Karussell"
+    },
+    {
+      "start": 0.7276,
+      "marker": 0.7387,
+      "end": 0.7409,
+      "direction": 1,
+      "scale": 3,
+      "name": "Hohe Acht"
+    },
+    {
+      "start": 0.7423,
+      "marker": 0.7586,
+      "end": 0.7635,
+      "direction": 0,
+      "scale": 5,
+      "name": "Hedwigshoehe"
+    },
+    {
+      "start": 0.7649,
+      "marker": 0.7772,
+      "end": 0.7824,
+      "direction": 1,
+      "scale": 4,
+      "name": "Wippermann"
+    },
+    {
+      "start": 0.7836,
+      "marker": 0.7897,
+      "end": 0.801,
+      "direction": 0,
+      "scale": 4,
+      "name": "Eschbach"
+    },
+    {
+      "start": 0.8024,
+      "marker": 0.8121,
+      "end": 0.841,
+      "direction": 1,
+      "scale": 4,
+      "name": "Bruennchen"
+    },
+    {
+      "start": 0.8423,
+      "marker": 0.8563,
+      "end": 0.8914,
+      "direction": 1,
+      "scale": 4,
+      "name": "Pflanzgarten"
+    },
+    {
+      "start": 0.8928,
+      "marker": 0.899,
+      "end": 0.9205,
+      "direction": 1,
+      "scale": 5,
+      "name": "Stefan-Bellof-S"
+    },
+    {
+      "start": 0.9219,
+      "marker": 0.9333,
+      "end": 0.9542,
+      "direction": 0,
+      "scale": 4,
+      "name": "Schwalbenschwanz"
+    },
+    {
+      "start": 0.958,
+      "marker": 0.976,
+      "end": 0.9806,
+      "direction": 1,
+      "scale": 5,
+      "name": "Galgenkopf"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.1633
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.3052
+    },
+    {
+      "name": "Sector 3",
+      "marker": 0.3886
+    },
+    {
+      "name": "Sector 4",
+      "marker": 0.4995
+    },
+    {
+      "name": "Sector 5",
+      "marker": 0.6038
+    },
+    {
+      "name": "Sector 6",
+      "marker": 0.7053
+    },
+    {
+      "name": "Sector 7",
+      "marker": 0.8058
+    },
+    {
+      "name": "Sector 8",
+      "marker": 0.9128
+    },
+    {
+      "name": "Sector 9",
+      "marker": 1.0
+    }
+  ]
+}

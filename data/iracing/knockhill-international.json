@@ -1,0 +1,102 @@
+{
+  "name": "Knockhill Racing Circuit - International",
+  "trackId": "knockhill international",
+  "country": "GB",
+  "length": 2012,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.162,
+      "marker": 0.184,
+      "end": 0.218,
+      "direction": 1,
+      "scale": 5,
+      "name": "Duffus Dip"
+    },
+    {
+      "number": 2,
+      "start": 0.222,
+      "marker": 0.232,
+      "end": 0.263,
+      "direction": 0,
+      "scale": 4,
+      "name": "Leslie's"
+    },
+    {
+      "number": 3,
+      "start": 0.271,
+      "marker": 0.301,
+      "end": 0.327,
+      "direction": 1,
+      "scale": 3,
+      "name": "McIntyre's"
+    },
+    {
+      "number": 4,
+      "start": 0.327,
+      "marker": 0.348,
+      "end": 0.376,
+      "direction": 1,
+      "scale": 3,
+      "name": "Butcher's"
+    },
+    {
+      "number": 5,
+      "start": 0.382,
+      "marker": 0.392,
+      "end": 0.402,
+      "direction": 0,
+      "scale": 5,
+      "name": "The Chicane"
+    },
+    {
+      "number": 6,
+      "start": 0.408,
+      "marker": 0.43,
+      "end": 0.464,
+      "direction": 1,
+      "scale": 5,
+      "name": "The Chicane"
+    },
+    {
+      "number": 7,
+      "start": 0.53,
+      "marker": 0.568,
+      "end": 0.602,
+      "direction": 1,
+      "scale": 4,
+      "name": "Clark's"
+    },
+    {
+      "number": 8,
+      "start": 0.61,
+      "marker": 0.622,
+      "end": 0.678,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 9,
+      "start": 0.839,
+      "marker": 0.865,
+      "end": 0.897,
+      "direction": 1,
+      "scale": 1,
+      "name": "Taylor's Hairpin"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.339
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.513
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

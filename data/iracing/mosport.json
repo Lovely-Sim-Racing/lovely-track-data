@@ -1,0 +1,90 @@
+{
+  "name": "Canadian Tire Motorsports Park",
+  "trackId": "mosport",
+  "country": "CA",
+  "length": 3911,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.022,
+      "marker": 0.049,
+      "end": 0.104,
+      "direction": 1,
+      "scale": 5
+    },
+    {
+      "number": 2,
+      "start": 0.145,
+      "marker": 0.189,
+      "end": 0.247,
+      "direction": 0,
+      "scale": 5,
+      "name": "Clayton Corner"
+    },
+    {
+      "number": 3,
+      "start": 0.265,
+      "marker": 0.291,
+      "end": 0.355,
+      "direction": 1,
+      "scale": 4,
+      "name": "Quebec Corner"
+    },
+    {
+      "number": 4,
+      "start": 0.397,
+      "marker": 0.447,
+      "end": 0.461,
+      "direction": 0,
+      "scale": 5
+    },
+    {
+      "number": 5,
+      "start": 0.472,
+      "marker": 0.51,
+      "end": 0.525,
+      "direction": 1,
+      "scale": 2,
+      "name": "Moss Corner"
+    },
+    {
+      "number": 8,
+      "start": 0.807,
+      "marker": 0.855,
+      "end": 0.884,
+      "direction": 1,
+      "scale": 5
+    },
+    {
+      "number": 9,
+      "start": 0.888,
+      "marker": 0.905,
+      "end": 0.925,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "number": 10,
+      "start": 0.928,
+      "marker": 0.944,
+      "end": 0.97,
+      "direction": 1,
+      "scale": 4,
+      "name": "Whites Corner"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.387
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.778
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

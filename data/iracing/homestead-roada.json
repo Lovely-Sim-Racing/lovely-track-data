@@ -1,0 +1,134 @@
+{
+  "name": "Homestead Miami Speedway - Road Course A",
+  "trackId": "homestead roada",
+  "country": "US",
+  "length": 3460,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.04,
+      "marker": 0.059,
+      "end": 0.087,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 2,
+      "start": 0.103,
+      "marker": 0.126,
+      "end": 0.15,
+      "direction": 0,
+      "scale": 1
+    },
+    {
+      "number": 3,
+      "start": 0.15,
+      "marker": 0.177,
+      "end": 0.191,
+      "direction": 0,
+      "scale": 1
+    },
+    {
+      "number": 4,
+      "start": 0.193,
+      "marker": 0.21,
+      "end": 0.224,
+      "direction": 1,
+      "scale": 2
+    },
+    {
+      "number": 5,
+      "start": 0.227,
+      "marker": 0.237,
+      "end": 0.255,
+      "direction": 0,
+      "scale": 5
+    },
+    {
+      "number": 6,
+      "start": 0.351,
+      "marker": 0.37,
+      "end": 0.393,
+      "direction": 1,
+      "scale": 2
+    },
+    {
+      "number": 7,
+      "start": 0.393,
+      "marker": 0.415,
+      "end": 0.444,
+      "direction": 1,
+      "scale": 2
+    },
+    {
+      "number": 8,
+      "start": 0.568,
+      "marker": 0.588,
+      "end": 0.612,
+      "direction": 0,
+      "scale": 1
+    },
+    {
+      "number": 9,
+      "start": 0.619,
+      "marker": 0.628,
+      "end": 0.633,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 11,
+      "start": 0.748,
+      "marker": 0.792,
+      "end": 0.813,
+      "direction": 0,
+      "scale": 5
+    },
+    {
+      "number": 12,
+      "start": 0.832,
+      "marker": 0.851,
+      "end": 0.868,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "number": 13,
+      "start": 0.871,
+      "marker": 0.886,
+      "end": 0.893,
+      "direction": 1,
+      "scale": 4
+    },
+    {
+      "number": 14,
+      "start": 0.896,
+      "marker": 0.903,
+      "end": 0.935,
+      "direction": 0,
+      "scale": 2
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.153
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.323
+    },
+    {
+      "name": "Sector 3",
+      "marker": 0.541
+    },
+    {
+      "name": "Sector 4",
+      "marker": 0.74
+    },
+    {
+      "name": "Sector 5",
+      "marker": 1.0
+    }
+  ]
+}

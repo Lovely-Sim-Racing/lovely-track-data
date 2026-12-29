@@ -1,0 +1,131 @@
+{
+  "name": "Sonoma Raceway - Cup Historic",
+  "trackId": "sonoma cup",
+  "country": "US",
+  "length": 3158,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.028,
+      "marker": 0.092,
+      "end": 0.112,
+      "direction": 0,
+      "scale": 2
+    },
+    {
+      "number": 2,
+      "start": 0.117,
+      "marker": 0.132,
+      "end": 0.175,
+      "direction": 1,
+      "scale": 3
+    },
+    {
+      "number": 3,
+      "start": 0.201,
+      "marker": 0.226,
+      "end": 0.234,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "start": 0.236,
+      "marker": 0.248,
+      "end": 0.273,
+      "direction": 1,
+      "scale": 4,
+      "name": "Turn 3A"
+    },
+    {
+      "start": 0.325,
+      "marker": 0.346,
+      "end": 0.363,
+      "direction": 1,
+      "scale": 4,
+      "name": "Turn 4A"
+    },
+    {
+      "number": 7,
+      "start": 0.416,
+      "marker": 0.437,
+      "end": 0.451,
+      "direction": 1,
+      "scale": 1
+    },
+    {
+      "number": 8,
+      "start": 0.496,
+      "marker": 0.51,
+      "end": 0.515,
+      "direction": 1,
+      "scale": 6,
+      "name": "Esses"
+    },
+    {
+      "start": 0.52,
+      "marker": 0.535,
+      "end": 0.553,
+      "direction": 0,
+      "scale": 5,
+      "name": "Esses"
+    },
+    {
+      "start": 0.558,
+      "marker": 0.565,
+      "end": 0.611,
+      "direction": 1,
+      "scale": 5,
+      "name": "Turn 8A"
+    },
+    {
+      "number": 9,
+      "start": 0.622,
+      "marker": 0.633,
+      "end": 0.696,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 10,
+      "start": 0.709,
+      "marker": 0.743,
+      "end": 0.769,
+      "direction": 1,
+      "scale": 5
+    },
+    {
+      "number": 11,
+      "start": 0.846,
+      "marker": 0.867,
+      "end": 0.895,
+      "direction": 1,
+      "scale": 1
+    },
+    {
+      "number": 12,
+      "start": 0.917,
+      "marker": 0.942,
+      "end": 0.972,
+      "direction": 0,
+      "scale": 6
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.191
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.409
+    },
+    {
+      "name": "Sector 3",
+      "marker": 0.687
+    },
+    {
+      "name": "Sector 4",
+      "marker": 1.0
+    }
+  ]
+}

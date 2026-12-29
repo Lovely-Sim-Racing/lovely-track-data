@@ -1,0 +1,102 @@
+{
+  "name": "Autodromo Nazionale Monza - GP without first chicane",
+  "trackId": "monza gpsecondchicane",
+  "country": "IT",
+  "length": 5726,
+  "turn": [
+    {
+      "start": 0.216,
+      "marker": 0.247,
+      "end": 0.289,
+      "direction": 1,
+      "scale": 6,
+      "name": "Curva Biassono"
+    },
+    {
+      "start": 0.36,
+      "marker": 0.367,
+      "end": 0.371,
+      "direction": 0,
+      "scale": 2,
+      "name": "Seconda Variante"
+    },
+    {
+      "start": 0.372,
+      "marker": 0.374,
+      "end": 0.383,
+      "direction": 1,
+      "scale": 4,
+      "name": "Seconda Variante"
+    },
+    {
+      "start": 0.422,
+      "marker": 0.432,
+      "end": 0.457,
+      "direction": 1,
+      "scale": 4,
+      "name": "Prima Curva di Lesmo"
+    },
+    {
+      "start": 0.484,
+      "marker": 0.492,
+      "end": 0.51,
+      "direction": 1,
+      "scale": 4,
+      "name": "Seconda Curva di Lesmo"
+    },
+    {
+      "start": 0.672,
+      "marker": 0.682,
+      "end": 0.688,
+      "direction": 0,
+      "scale": 4,
+      "name": "Variante Ascari"
+    },
+    {
+      "start": 0.69,
+      "marker": 0.698,
+      "end": 0.706,
+      "direction": 1,
+      "scale": 5,
+      "name": "Variante Ascari"
+    },
+    {
+      "start": 0.709,
+      "marker": 0.714,
+      "end": 0.73,
+      "direction": 0,
+      "scale": 5,
+      "name": "Variante Ascari"
+    },
+    {
+      "start": 0.879,
+      "marker": 0.898,
+      "end": 0.951,
+      "direction": 1,
+      "scale": 4,
+      "name": "Curva Parabolica"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.343
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.474
+    },
+    {
+      "name": "Sector 3",
+      "marker": 0.656
+    },
+    {
+      "name": "Sector 4",
+      "marker": 0.852
+    },
+    {
+      "name": "Sector 5",
+      "marker": 1.0
+    }
+  ]
+}

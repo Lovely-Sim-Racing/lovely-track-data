@@ -1,0 +1,110 @@
+{
+  "name": "Nuerburgring Grand-Prix-Strecke - Sprint with chicane",
+  "trackId": "nurburgring sprintchicane",
+  "country": "DE",
+  "length": 3563,
+  "turn": [
+    {
+      "start": 0.161,
+      "marker": 0.181,
+      "end": 0.201,
+      "direction": 1,
+      "scale": 1,
+      "name": "Mercedes-Arena"
+    },
+    {
+      "start": 0.203,
+      "marker": 0.232,
+      "end": 0.267,
+      "direction": 0,
+      "scale": 2,
+      "name": "Mercedes-Arena"
+    },
+    {
+      "start": 0.267,
+      "marker": 0.303,
+      "end": 0.317,
+      "direction": 0,
+      "scale": 2,
+      "name": "Mercedes-Arena"
+    },
+    {
+      "start": 0.319,
+      "marker": 0.333,
+      "end": 0.355,
+      "direction": 1,
+      "scale": 2,
+      "name": "Mercedes-Arena"
+    },
+    {
+      "start": 0.421,
+      "marker": 0.451,
+      "end": 0.479,
+      "direction": 1,
+      "scale": 2,
+      "name": "Kurzanbindung"
+    },
+    {
+      "start": 0.492,
+      "marker": 0.52,
+      "end": 0.547,
+      "direction": 0,
+      "scale": 4,
+      "name": "Michelin-Kurve"
+    },
+    {
+      "start": 0.551,
+      "marker": 0.582,
+      "end": 0.606,
+      "direction": 1,
+      "scale": 4,
+      "name": "Warsteiner-Kurve"
+    },
+    {
+      "start": 0.676,
+      "marker": 0.705,
+      "end": 0.722,
+      "direction": 1,
+      "scale": 6,
+      "name": "ADVAN-Bogen"
+    },
+    {
+      "start": 0.815,
+      "marker": 0.829,
+      "end": 0.834,
+      "direction": 0,
+      "scale": 2,
+      "name": "NGK-Schikane"
+    },
+    {
+      "start": 0.836,
+      "marker": 0.84,
+      "end": 0.864,
+      "direction": 1,
+      "scale": 3,
+      "name": "NGK-Schikane"
+    },
+    {
+      "start": 0.893,
+      "marker": 0.925,
+      "end": 0.95,
+      "direction": 1,
+      "scale": 3,
+      "name": "Coca-Cola-Kurve"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.403
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.776
+    },
+    {
+      "name": "Sector 3",
+      "marker": 1.0
+    }
+  ]
+}

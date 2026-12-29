@@ -1,0 +1,162 @@
+{
+  "name": "The Bend Motorsport Park - International",
+  "trackId": "thebend international",
+  "country": "AU",
+  "length": 4878,
+  "turn": [
+    {
+      "number": 1,
+      "start": 0.145,
+      "marker": 0.158,
+      "end": 0.167,
+      "direction": 1,
+      "scale": 3
+    },
+    {
+      "number": 2,
+      "start": 0.17,
+      "marker": 0.183,
+      "end": 0.19,
+      "direction": 0,
+      "scale": 4
+    },
+    {
+      "number": 3,
+      "start": 0.193,
+      "marker": 0.207,
+      "end": 0.254,
+      "direction": 1,
+      "scale": 2
+    },
+    {
+      "number": 5,
+      "start": 0.275,
+      "marker": 0.291,
+      "end": 0.318,
+      "direction": 0,
+      "scale": 6
+    },
+    {
+      "number": 6,
+      "start": 0.353,
+      "marker": 0.375,
+      "end": 0.39,
+      "direction": 0,
+      "scale": 2
+    },
+    {
+      "number": 7,
+      "start": 0.394,
+      "marker": 0.406,
+      "end": 0.428,
+      "direction": 1,
+      "scale": 5
+    },
+    {
+      "number": 8,
+      "start": 0.428,
+      "marker": 0.452,
+      "end": 0.466,
+      "direction": 1,
+      "scale": 5
+    },
+    {
+      "number": 9,
+      "start": 0.466,
+      "marker": 0.48,
+      "end": 0.495,
+      "direction": 1,
+      "scale": 5
+    },
+    {
+      "number": 10,
+      "start": 0.495,
+      "marker": 0.509,
+      "end": 0.53,
+      "direction": 1,
+      "scale": 5
+    },
+    {
+      "number": 11,
+      "start": 0.535,
+      "marker": 0.553,
+      "end": 0.563,
+      "direction": 0,
+      "scale": 5
+    },
+    {
+      "number": 12,
+      "start": 0.566,
+      "marker": 0.58,
+      "end": 0.603,
+      "direction": 1,
+      "scale": 4
+    },
+    {
+      "number": 13,
+      "start": 0.671,
+      "marker": 0.683,
+      "end": 0.709,
+      "direction": 1,
+      "scale": 4
+    },
+    {
+      "number": 14,
+      "start": 0.734,
+      "marker": 0.751,
+      "end": 0.768,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 15,
+      "start": 0.768,
+      "marker": 0.783,
+      "end": 0.794,
+      "direction": 0,
+      "scale": 3
+    },
+    {
+      "number": 16,
+      "start": 0.797,
+      "marker": 0.802,
+      "end": 0.83,
+      "direction": 1,
+      "scale": 5
+    },
+    {
+      "number": 17,
+      "start": 0.874,
+      "marker": 0.887,
+      "end": 0.899,
+      "direction": 1,
+      "scale": 1
+    },
+    {
+      "number": 18,
+      "start": 0.927,
+      "marker": 0.941,
+      "end": 0.962,
+      "direction": 1,
+      "scale": 4
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.342
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.536
+    },
+    {
+      "name": "Sector 3",
+      "marker": 0.731
+    },
+    {
+      "name": "Sector 4",
+      "marker": 1.0
+    }
+  ]
+}

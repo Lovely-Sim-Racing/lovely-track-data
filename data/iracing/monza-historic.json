@@ -1,0 +1,118 @@
+{
+  "name": "Autodromo Nazionale Monza - Historic",
+  "trackId": "monza historic",
+  "country": "IT",
+  "length": 9980,
+  "turn": [
+    {
+      "start": 0.083,
+      "marker": 0.161,
+      "end": 0.176,
+      "direction": 1,
+      "scale": 6,
+      "name": "Sopraelevata Nord"
+    },
+    {
+      "start": 0.298,
+      "marker": 0.314,
+      "end": 0.389,
+      "direction": 1,
+      "scale": 6,
+      "name": "Sopraelevata Sud"
+    },
+    {
+      "start": 0.552,
+      "marker": 0.565,
+      "end": 0.595,
+      "direction": 1,
+      "scale": 6,
+      "name": "Curva Biassono"
+    },
+    {
+      "start": 0.631,
+      "marker": 0.637,
+      "end": 0.642,
+      "direction": 0,
+      "scale": 6,
+      "name": "Curva della Roggia"
+    },
+    {
+      "start": 0.668,
+      "marker": 0.678,
+      "end": 0.688,
+      "direction": 1,
+      "scale": 4,
+      "name": "Prima Curva di Lesmo"
+    },
+    {
+      "start": 0.704,
+      "marker": 0.71,
+      "end": 0.717,
+      "direction": 1,
+      "scale": 4,
+      "name": "Seconda Curva di Lesmo"
+    },
+    {
+      "start": 0.811,
+      "marker": 0.816,
+      "end": 0.821,
+      "direction": 0,
+      "scale": 4,
+      "name": "Variante Ascari"
+    },
+    {
+      "start": 0.822,
+      "marker": 0.824,
+      "end": 0.831,
+      "direction": 1,
+      "scale": 5,
+      "name": "Variante Ascari"
+    },
+    {
+      "start": 0.833,
+      "marker": 0.836,
+      "end": 0.844,
+      "direction": 0,
+      "scale": 5,
+      "name": "Variante Ascari"
+    },
+    {
+      "start": 0.929,
+      "marker": 0.938,
+      "end": 0.971,
+      "direction": 1,
+      "scale": 4,
+      "name": "Curva Parabolica"
+    }
+  ],
+  "sector": [
+    {
+      "name": "Sector 1",
+      "marker": 0.256
+    },
+    {
+      "name": "Sector 2",
+      "marker": 0.52
+    },
+    {
+      "name": "Sector 3",
+      "marker": 0.624
+    },
+    {
+      "name": "Sector 4",
+      "marker": 0.698
+    },
+    {
+      "name": "Sector 5",
+      "marker": 0.803
+    },
+    {
+      "name": "Sector 6",
+      "marker": 0.915
+    },
+    {
+      "name": "Sector 7",
+      "marker": 1.0
+    }
+  ]
+}
